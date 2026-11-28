@@ -1,0 +1,157 @@
+{
+  "slug": "demo-explainer",
+  "title": "How Undersea Cables Power 99% of the Internet",
+  "description": "Every message, video, and bank transfer crosses oceans through hair-thin glass fibers sitting miles beneath the waves.",
+  "format": "16:9",
+  "fps": 30,
+  "theme": "editorial-dark",
+  "brandName": "EXPLAINER STUDIO",
+  "showCaptionsByDefault": true,
+  "showProgressBar": true,
+  "transitionFrames": 14,
+  "thumbnail": {
+    "eyebrow": "DEEP DIVE",
+    "headline": "THE HIDDEN WIRES UNDER THE OCEAN",
+    "highlight": "99% of global data travels right here",
+    "badge": "EXPLAINER"
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "title",
+      "chapter": "Introduction",
+      "badge": "GLOBAL INFRASTRUCTURE",
+      "title": "How 99% of the Internet Crosses the Ocean",
+      "accentWord": "99%",
+      "subtitle": "It's not satellites in orbit — it's 1.4 million kilometers of glass on the seafloor.",
+      "durationSec": 4.2,
+      "transition": "none"
+    },
+    {
+      "id": "myth",
+      "type": "kinetic_text",
+      "chapter": "The Satellite Myth",
+      "kicker": "WAIT A SECOND",
+      "lines": [
+        "Most people picture satellites",
+        "beaming data from space.",
+        "In reality, almost everything runs underwater."
+      ],
+      "highlightWords": ["satellites", "underwater"],
+      "footnote": "Less than 1% of intercontinental internet traffic uses satellites.",
+      "narration": "Most people picture satellites beaming our messages from space, yet almost all global data travels underwater.",
+      "durationSec": 4.8,
+      "transition": "slide-left"
+    },
+    {
+      "id": "scale-stat",
+      "type": "stat_callout",
+      "chapter": "By The Numbers",
+      "label": "TOTAL SUBSEA FIBER LENGTH",
+      "value": 1.4,
+      "suffix": "M km",
+      "decimals": 1,
+      "context": "Enough optical fiber to wrap around the Earth more than 35 times.",
+      "secondaryStats": [
+        { "label": "Active cable systems", "value": "550+" },
+        { "label": "Daily financial transfers", "value": "$10 Trillion" },
+        { "label": "Cable core width", "value": "Garden hose" }
+      ],
+      "narration": "Over 1.4 million kilometers of subsea cable carry ten trillion dollars in financial transactions every single day.",
+      "durationSec": 5.2,
+      "transition": "fade"
+    },
+    {
+      "id": "how-it-works",
+      "type": "diagram",
+      "chapter": "How Light Travels",
+      "heading": "From Your Phone to Another Continent",
+      "subheading": "Pulses of infrared laser light cross the Atlantic in roughly 60 milliseconds",
+      "nodes": [
+        {
+          "id": "n1",
+          "title": "Landing Station",
+          "subtitle": "Converts electrical signals into laser pulses"
+        },
+        {
+          "id": "n2",
+          "title": "Glass Fiber Core",
+          "subtitle": "Total internal reflection guides light for miles",
+          "accent": true
+        },
+        {
+          "id": "n3",
+          "title": "Optical Repeaters",
+          "subtitle": "Boost signal every 80 km using high-voltage power"
+        },
+        {
+          "id": "n4",
+          "title": "Destination Hub",
+          "subtitle": "Decodes light back into video, chat, or code"
+        }
+      ],
+      "caption": "Modern cables use Wavelength Division Multiplexing to send 100+ colors of light down a single fiber.",
+      "narration": "Landing stations convert your data into laser pulses, boosted every 80 kilometers by underwater optical repeaters.",
+      "durationSec": 5.8,
+      "transition": "slide-up"
+    },
+    {
+      "id": "speed-chart",
+      "type": "bar_chart",
+      "chapter": "Capacity Explosion",
+      "title": "Transatlantic Cable Capacity Over Time",
+      "subtitle": "Maximum throughput per cable system (Terabits per second)",
+      "unit": "Tbps",
+      "source": "TeleGeography Submarine Cable Map",
+      "bars": [
+        { "label": "TAT-8 (1988)", "value": 0.0003 },
+        { "label": "Apollo (2003)", "value": 3.2 },
+        { "label": "MAREA (2018)", "value": 200 },
+        { "label": "Grace Hopper (2022)", "value": 350 },
+        { "label": "Next-Gen 24-Pair (2026)", "value": 500, "highlight": true }
+      ],
+      "narration": "Modern 24-pair cables push over 500 terabits per second — millions of times faster than the first fiber links.",
+      "durationSec": 5.2,
+      "transition": "fade"
+    },
+    {
+      "id": "compare",
+      "type": "comparison",
+      "chapter": "Cable vs Satellite",
+      "heading": "Why Satellites Still Can't Replace Subsea Fiber",
+      "left": {
+        "title": "Satellites",
+        "tag": "Great for Reach",
+        "tone": "muted",
+        "points": [
+          "Reaches remote oceans, planes, and rural regions",
+          "Limited total bandwidth per orbital shell",
+          "Higher cost per gigabit for backbone traffic"
+        ]
+      },
+      "right": {
+        "title": "Subsea Cables",
+        "tag": "Internet Backbone",
+        "tone": "accent",
+        "points": [
+          "Massive multi-hundred terabit capacity",
+          "Ultra-consistent low latency across oceans",
+          "25-year lifespan once laid on the seabed"
+        ]
+      },
+      "narration": "Satellites shine for remote coverage, but subsea fiber remains unmatched for raw capacity and stability.",
+      "durationSec": 5.2,
+      "transition": "wipe"
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "chapter": "Outro",
+      "heading": "Curious How Else the Modern World Runs?",
+      "cta": "Subscribe for weekly visual explainers",
+      "nextVideoTitle": "How GPS Knows Your Exact Location Using Einstein's Relativity",
+      "durationSec": 4.0,
+      "transition": "fade"
+    }
+  ]
+}
