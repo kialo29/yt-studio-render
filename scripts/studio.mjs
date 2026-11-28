@@ -1573,7 +1573,7 @@ async function main() {
         speed: flags.speed ? Number(flags.speed) : 1.0,
         padSec: flags.pad ? Number(flags.pad) : 0.45,
         onlyScene: flags.only ? String(flags.only) : undefined,
-        concurrency: flags.concurrency ? Number(flags.concurrency) : 8,
+        concurrency: flags.concurrency ? Number(flags.concurrency) : 4,
       });
       break;
     case "vault":

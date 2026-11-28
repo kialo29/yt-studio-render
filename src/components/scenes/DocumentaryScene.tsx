@@ -758,26 +758,26 @@ export const DocumentaryScene: React.FC<{
                   stroke={tf.stroke}
                   strokeWidth="3.5"
                 />
-                <text x={x + 40} y="152" fontFamily={FONT_MONO} fontSize="18" fontWeight="900" fill={isDanger ? "#FACC15" : tf.text}>
+                <text x={x + 40} y="150" fontFamily={FONT_MONO} fontSize="18" fontWeight="900" fill={isDanger ? "#FACC15" : tf.text}>
                   {s.kicker}
                 </text>
-                <text x={x + 40} y="234" fontFamily={FONT_MONO} fontSize="58" fontWeight="900" fill={isDark || isDanger ? "#FFFDF9" : C.ink}>
+                <text x={x + 40} y="226" fontFamily={FONT_MONO} fontSize="54" fontWeight="900" fill={isDark || isDanger ? "#FFFDF9" : C.ink}>
                   {s.value}
                 </text>
                 {s.title && (
-                  <text x={x + 40} y="302" fontFamily={FONT_DISPLAY} fontSize="32" fontWeight="900" fill={isDark || isDanger ? "#F7F3EA" : C.ink}>
+                  <text x={x + 40} y="284" fontFamily={FONT_DISPLAY} fontSize="29" fontWeight="900" fill={isDark || isDanger ? "#F7F3EA" : C.ink}>
                     {s.title}
                   </text>
                 )}
                 {s.subValue && (
-                  <text x={x + 40} y="362" fontFamily={FONT_MONO} fontSize="42" fontWeight="900" fill={tf.text}>
+                  <text x={x + 40} y="352" fontFamily={FONT_MONO} fontSize="30" fontWeight="900" fill={tf.text}>
                     {s.subValue}
                   </text>
                 )}
                 {s.badge && (
                   <g>
-                    <rect x={x + 40} y="290" width="380" height="58" rx="12" fill="#141414" />
-                    <text x={x + 230} y="327" textAnchor="middle" fontFamily={FONT_MONO} fontSize="22" fontWeight="900" fill="#FACC15">
+                    <rect x={x + 40} y="314" width="380" height="54" rx="12" fill="#141414" />
+                    <text x={x + 230} y="348" textAnchor="middle" fontFamily={FONT_MONO} fontSize="20" fontWeight="900" fill="#FACC15">
                       {s.badge}
                     </text>
                   </g>

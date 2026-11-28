@@ -330,6 +330,10 @@ import {
   ShortNw3Twist,
   ShortNw4Loop,
 } from "./Nationwide99ShortScenes";
+import {
+  Lbo1ShellMerger,
+  Lbo2TrancheStack,
+} from "./LboMechanicsScenes";
 import { WordTiming } from "../../schema";
 
 export const CUSTOM_SCENES: Record<
@@ -642,4 +646,8 @@ export const CUSTOM_SCENES: Record<
   "short-nw-2-math": ShortNw2Math,
   "short-nw-3-twist": ShortNw3Twist,
   "short-nw-4-loop": ShortNw4Loop,
+
+  // MARGINAL V2.1 Public Ep. 05 — How Leveraged Buyouts Actually Work (Hero Schematics)
+  "lbo-1-shell-merger": Lbo1ShellMerger,
+  "lbo-2-tranche-stack": Lbo2TrancheStack,
 };
