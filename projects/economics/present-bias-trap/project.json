@@ -1,0 +1,7250 @@
+{
+  "slug": "economics/present-bias-trap",
+  "channel": "economics",
+  "title": "Present Bias: How Companies Turn Tomorrow's Regret Into Billions",
+  "subtitle": "Hyperbolic Discounting, $43.9B Buy Now Pay Later, 22.3% Credit Card Cliffs, Gym Auto-Renewals & How Commitment Devices Flip the Script",
+  "description": "Offer someone $100 today or $110 tomorrow and most grab the $100 immediately. Offer $100 in 365 days or $110 in 366 days and almost everyone waits the extra day. That single quirk in human math — present bias — is the hidden engine behind America's $43.9 billion Buy Now, Pay Later boom, $1.28 trillion in credit card debt, and auto-renewing gym contracts. Using CFPB Pay-in-4 data, Federal Reserve credit card filings, DellaVigna and Malmendier's American Economic Review gym study, and Richard Thaler's Save More Tomorrow breakthrough, here is how modern companies monetize the gap between today and tomorrow — and how to flip the exact same default in your favor.",
+  "format": "16:9",
+  "resolution": "1080p",
+  "visualStyle": "visual-first",
+  "videoType": "standard",
+  "episodeFormat": "business-paradox",
+  "depthTier": "foundations",
+  "currencyLock": "USD",
+  "pillar": "Everyday Hidden Economics",
+  "status": "draft",
+  "fps": 24,
+  "theme": "marginal",
+  "brandName": "MARGINAL.",
+  "voiceProvider": "breeze",
+  "voiceId": "voc_nzyq5mafj7db",
+  "voiceSpeed": 1.06,
+  "showCaptionsByDefault": false,
+  "showProgressBar": true,
+  "showChapterBar": true,
+  "musicFile": "music/curious-desk.mp3",
+  "musicMoodFiles": {
+    "curious": "music/curious-desk.mp3",
+    "tension": "music/tension-wire.mp3",
+    "resolve": "music/warm-resolve.mp3"
+  },
+  "musicVolume": 0.16,
+  "musicDuckVolume": 0.072,
+  "enableTransitionSfx": true,
+  "transitionSfxVolume": 0.16,
+  "transitionFrames": 6,
+  "promiseContract": {
+    "hookReceipt": "Offer someone $100 today or $110 tomorrow and most take the $100 — yet offer $100 in 365 days or $110 in 366 days and almost everyone waits the extra 24 hours.",
+    "hookParadox": "The exact same $10 gain for the exact same 24-hour wait flips completely the moment 'today' enters the equation.",
+    "mainPromise": "How present bias powers the $43.9B Buy Now Pay Later boom, $1.28T in credit card balances, and auto-renewing subscriptions — and the simple commitment rule that flips it back in your favor.",
+    "verdictSummary": "Present bias is a steep cliff between 'now' and 'later' that businesses monetize by making spending effortless today and pain invisible until next month, while winners flip the exact same default with automatic commitment devices."
+  },
+  "thumbnail": {
+    "archetype": "dark-thriller",
+    "eyebrow": "MARGINAL. · BEHAVIORAL ECONOMICS",
+    "headline": "THE $100 TODAY TRAP",
+    "accentWord": "TRAP",
+    "photoSrc": "projects/economics/present-bias-trap/media/dollar-bills-cash-wallet-2.jpg",
+    "photoStyle": "polaroid",
+    "photoCaption": "$100 NOW vs $110 TOMORROW",
+    "arrowLabel": "HOW BILLIONS ARE MADE",
+    "stampText": "22.3% APR CLIFF",
+    "stampTone": "danger"
+  },
+  "thumbnailVariants": [
+    {
+      "variant": "A",
+      "archetype": "dark-thriller",
+      "eyebrow": "MARGINAL. · BEHAVIORAL ECONOMICS",
+      "headline": "THE $100 TODAY TRAP",
+      "accentWord": "TRAP",
+      "photoSrc": "projects/economics/present-bias-trap/media/dollar-bills-cash-wallet-2.jpg",
+      "photoStyle": "polaroid",
+      "photoCaption": "$100 NOW vs $110 TOMORROW",
+      "arrowLabel": "HOW BILLIONS ARE MADE",
+      "stampText": "22.3% APR CLIFF",
+      "stampTone": "danger"
+    },
+    {
+      "variant": "B",
+      "archetype": "editorial-cream",
+      "eyebrow": "MARGINAL. · FOLLOW THE MONEY",
+      "headline": "PAY NOW OR LATER?",
+      "accentWord": "LATER?",
+      "photoSrc": "projects/economics/present-bias-trap/media/credit-card-payment-terminal-retail-1.jpg",
+      "photoCaption": "EXHIBIT A · $1.28T CARD DEBT",
+      "stampText": "63% STACK LOANS",
+      "stampTone": "danger"
+    },
+    {
+      "variant": "C",
+      "archetype": "data-split",
+      "eyebrow": "MARGINAL. · PRESENT BIAS MATH",
+      "headline": "TODAY ALWAYS WINS",
+      "accentWord": "WINS",
+      "splitLeft": {
+        "label": "TODAY'S CLICK",
+        "value": "0% APR",
+        "sub": "PAY IN 4 · INSTANT DOPAMINE",
+        "tone": "forest"
+      },
+      "splitRight": {
+        "label": "FUTURE YOU'S BILL",
+        "value": "22.3%",
+        "sub": "$1.28T US CREDIT CARD DEBT",
+        "tone": "danger"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "pb-00-cold-open",
+      "type": "shot_sequence",
+      "chapter": "00 · THE $100 PARADOX",
+      "musicMood": "curious",
+      "transition": "none",
+      "postHoldSec": 1.1,
+      "voiceSpeed": 1.06,
+      "guidanceScale": 2.2,
+      "voiceInstructions": "Crisp, authoritative investigative documentary cadence. Deliver exact US dollar figures with calm clarity.",
+      "narration": "Put five crisp twenty-dollar bills on a table and offer someone one hundred dollars today or one hundred and ten dollars tomorrow. Most people grab the hundred on the spot. Now push both dates out by one year: one hundred dollars in three hundred and sixty-five days, or one hundred and ten dollars in three hundred and sixty-six days. Almost everyone waits the extra day. It is the exact same ten-dollar bonus for the exact same twenty-four-hour wait, yet the moment today enters the choice, human logic flips upside down. Economists call that quirk present bias, and across Buy Now Pay Later apps, zero-percent credit cards, and auto-renewing subscriptions, modern companies have engineered a trillion-dollar business model around it.",
+      "sfxCues": [
+        {
+          "sound": "shutter",
+          "atSec": 0.2,
+          "volume": 0.25
+        },
+        {
+          "sound": "tick",
+          "word": "year",
+          "volume": 0.24
+        },
+        {
+          "sound": "stamp",
+          "word": "trillion-dollar",
+          "volume": 0.28
+        }
+      ],
+      "shots": [
+        {
+          "atSec": 0,
+          "transition": "cut",
+          "scene": {
+            "id": "pb-00a-photo",
+            "type": "documentary",
+            "mode": "photo_bars",
+            "headline": "$100 Today vs. $110 Tomorrow: Same 24-Hour Wait, Opposite Choice",
+            "yearPill": "BEHAVIORAL PARADOX",
+            "chartTitle": "THE IDENTICAL 24-HOUR TRADE",
+            "photo": {
+              "src": "projects/economics/present-bias-trap/media/dollar-bills-cash-wallet-2.jpg",
+              "caption": "FIVE $20 BILLS · THE CLASSIC $100 CHOICE",
+              "credit": "Photo: ccPixs.com (CC BY 2.0)",
+              "stampText": "$100 TODAY WINS",
+              "stampTone": "danger",
+              "flipStampText": "DAY 366 WINS",
+              "flipStampWord": "waits"
+            },
+            "bars": [
+              {
+                "label": "TODAY vs TOMORROW",
+                "sublabel": "+$10 FOR 24 HRS",
+                "value": 100,
+                "displayValue": "$100 NOW",
+                "badge": "MOST GRAB NOW",
+                "tone": "danger",
+                "word": "grab"
+              },
+              {
+                "label": "DAY 365 vs DAY 366",
+                "sublabel": "SAME +$10 FOR 24 HRS",
+                "value": 110,
+                "displayValue": "$110 LATER",
+                "badge": "MOST WAIT",
+                "tone": "forest",
+                "word": "waits"
+              }
+            ],
+            "source": "Ainslie (1975); Laibson (1997), Quarterly Journal of Economics",
+            "takeaway": "Identical 10% daily return — yet 'today' breaks rational patience",
+            "takeawayTone": "danger"
+          }
+        },
+        {
+          "word": "Economists",
+          "transition": "fade",
+          "scene": {
+            "id": "pb-00b-chain",
+            "type": "documentary",
+            "mode": "step_chain",
+            "headline": "How One Brain Glitch Powers Three Trillion-Dollar Industries",
+            "yearPill": "PRESENT BIAS ENGINE",
+            "steps": [
+              {
+                "kicker": "THE QUIRK",
+                "value": "NOW > LATER",
+                "title": "Present Bias Cliff",
+                "subValue": "Future pain shrinks fast",
+                "tone": "brass",
+                "word": "present"
+              },
+              {
+                "kicker": "CHECKOUT",
+                "value": "$43.9B",
+                "title": "Pay-in-4 BNPL",
+                "subValue": "20× surge in 4 years",
+                "tone": "forest",
+                "word": "Later"
+              },
+              {
+                "kicker": "THE BILL",
+                "value": "$1.28T",
+                "title": "US Card Balances",
+                "subValue": "22.3% average APR",
+                "badge": "DEBT TRAP",
+                "tone": "danger",
+                "word": "trillion-dollar"
+              }
+            ],
+            "source": "CFPB BNPL Market Report (2025); Federal Reserve Board G.19 (2025–2026)",
+            "takeaway": "Make pleasure instant today and push the bill to Future You",
+            "takeawayTone": "danger"
+          }
+        }
+      ],
+      "audioFile": "projects/economics/present-bias-trap/audio/pb-00-cold-open.mp3",
+      "durationSec": 51.07,
+      "wordTimings": [
+        {
+          "text": "Put",
+          "startSec": 0,
+          "endSec": 0.302
+        },
+        {
+          "text": "five",
+          "startSec": 0.302,
+          "endSec": 0.647
+        },
+        {
+          "text": "crisp",
+          "startSec": 0.647,
+          "endSec": 1.115
+        },
+        {
+          "text": "twenty-dollar",
+          "startSec": 1.115,
+          "endSec": 1.66
+        },
+        {
+          "text": "bills",
+          "startSec": 1.66,
+          "endSec": 1.984
+        },
+        {
+          "text": "on",
+          "startSec": 1.984,
+          "endSec": 2.137
+        },
+        {
+          "text": "a",
+          "startSec": 2.137,
+          "endSec": 2.264
+        },
+        {
+          "text": "table",
+          "startSec": 2.264,
+          "endSec": 2.648
+        },
+        {
+          "text": "and",
+          "startSec": 2.648,
+          "endSec": 3.25
+        },
+        {
+          "text": "offer",
+          "startSec": 3.25,
+          "endSec": 3.494
+        },
+        {
+          "text": "someone",
+          "startSec": 3.494,
+          "endSec": 3.916
+        },
+        {
+          "text": "one",
+          "startSec": 3.916,
+          "endSec": 4.232
+        },
+        {
+          "text": "hundred",
+          "startSec": 4.232,
+          "endSec": 4.492
+        },
+        {
+          "text": "dollars",
+          "startSec": 4.492,
+          "endSec": 4.76
+        },
+        {
+          "text": "today",
+          "startSec": 4.76,
+          "endSec": 5.274
+        },
+        {
+          "text": "or",
+          "startSec": 5.274,
+          "endSec": 5.631
+        },
+        {
+          "text": "one",
+          "startSec": 5.631,
+          "endSec": 5.774
+        },
+        {
+          "text": "hundred",
+          "startSec": 5.774,
+          "endSec": 6.047
+        },
+        {
+          "text": "and",
+          "startSec": 6.047,
+          "endSec": 6.207
+        },
+        {
+          "text": "ten",
+          "startSec": 6.207,
+          "endSec": 6.488
+        },
+        {
+          "text": "dollars",
+          "startSec": 6.488,
+          "endSec": 6.771
+        },
+        {
+          "text": "tomorrow.",
+          "startSec": 6.771,
+          "endSec": 8.088
+        },
+        {
+          "text": "Most",
+          "startSec": 8.088,
+          "endSec": 8.342
+        },
+        {
+          "text": "people",
+          "startSec": 8.342,
+          "endSec": 8.67
+        },
+        {
+          "text": "grab",
+          "startSec": 8.67,
+          "endSec": 8.976
+        },
+        {
+          "text": "the",
+          "startSec": 8.976,
+          "endSec": 9.119
+        },
+        {
+          "text": "hundred",
+          "startSec": 9.119,
+          "endSec": 9.41
+        },
+        {
+          "text": "on",
+          "startSec": 9.41,
+          "endSec": 9.607
+        },
+        {
+          "text": "the",
+          "startSec": 9.607,
+          "endSec": 9.723
+        },
+        {
+          "text": "spot.",
+          "startSec": 9.723,
+          "endSec": 11.048
+        },
+        {
+          "text": "Now",
+          "startSec": 11.048,
+          "endSec": 11.479
+        },
+        {
+          "text": "push",
+          "startSec": 11.479,
+          "endSec": 11.769
+        },
+        {
+          "text": "both",
+          "startSec": 11.769,
+          "endSec": 12.113
+        },
+        {
+          "text": "dates",
+          "startSec": 12.113,
+          "endSec": 12.401
+        },
+        {
+          "text": "out",
+          "startSec": 12.401,
+          "endSec": 12.753
+        },
+        {
+          "text": "by",
+          "startSec": 12.753,
+          "endSec": 12.994
+        },
+        {
+          "text": "one",
+          "startSec": 12.994,
+          "endSec": 13.282
+        },
+        {
+          "text": "year:",
+          "startSec": 13.282,
+          "endSec": 14.234
+        },
+        {
+          "text": "one",
+          "startSec": 14.234,
+          "endSec": 14.48
+        },
+        {
+          "text": "hundred",
+          "startSec": 14.48,
+          "endSec": 14.738
+        },
+        {
+          "text": "dollars",
+          "startSec": 14.738,
+          "endSec": 15.067
+        },
+        {
+          "text": "in",
+          "startSec": 15.067,
+          "endSec": 15.339
+        },
+        {
+          "text": "three",
+          "startSec": 15.339,
+          "endSec": 15.573
+        },
+        {
+          "text": "hundred",
+          "startSec": 15.573,
+          "endSec": 15.769
+        },
+        {
+          "text": "and",
+          "startSec": 15.769,
+          "endSec": 15.911
+        },
+        {
+          "text": "sixty-five",
+          "startSec": 15.911,
+          "endSec": 16.581
+        },
+        {
+          "text": "days,",
+          "startSec": 16.581,
+          "endSec": 17.169
+        },
+        {
+          "text": "or",
+          "startSec": 17.169,
+          "endSec": 17.603
+        },
+        {
+          "text": "one",
+          "startSec": 17.603,
+          "endSec": 17.79
+        },
+        {
+          "text": "hundred",
+          "startSec": 17.79,
+          "endSec": 18.033
+        },
+        {
+          "text": "and",
+          "startSec": 18.033,
+          "endSec": 18.198
+        },
+        {
+          "text": "ten",
+          "startSec": 18.198,
+          "endSec": 18.473
+        },
+        {
+          "text": "dollars",
+          "startSec": 18.473,
+          "endSec": 18.739
+        },
+        {
+          "text": "in",
+          "startSec": 18.739,
+          "endSec": 19.202
+        },
+        {
+          "text": "three",
+          "startSec": 19.202,
+          "endSec": 19.433
+        },
+        {
+          "text": "hundred",
+          "startSec": 19.433,
+          "endSec": 19.657
+        },
+        {
+          "text": "and",
+          "startSec": 19.657,
+          "endSec": 19.801
+        },
+        {
+          "text": "sixty-six",
+          "startSec": 19.801,
+          "endSec": 20.461
+        },
+        {
+          "text": "days.",
+          "startSec": 20.461,
+          "endSec": 21.492
+        },
+        {
+          "text": "Almost",
+          "startSec": 21.492,
+          "endSec": 21.95
+        },
+        {
+          "text": "everyone",
+          "startSec": 21.95,
+          "endSec": 22.586
+        },
+        {
+          "text": "waits",
+          "startSec": 22.586,
+          "endSec": 22.963
+        },
+        {
+          "text": "the",
+          "startSec": 22.963,
+          "endSec": 23.153
+        },
+        {
+          "text": "extra",
+          "startSec": 23.153,
+          "endSec": 23.473
+        },
+        {
+          "text": "day.",
+          "startSec": 23.473,
+          "endSec": 24.521
+        },
+        {
+          "text": "It",
+          "startSec": 24.521,
+          "endSec": 24.651
+        },
+        {
+          "text": "is",
+          "startSec": 24.651,
+          "endSec": 24.809
+        },
+        {
+          "text": "the",
+          "startSec": 24.809,
+          "endSec": 25.001
+        },
+        {
+          "text": "exact",
+          "startSec": 25.001,
+          "endSec": 25.463
+        },
+        {
+          "text": "same",
+          "startSec": 25.463,
+          "endSec": 25.897
+        },
+        {
+          "text": "ten-dollar",
+          "startSec": 25.897,
+          "endSec": 26.448
+        },
+        {
+          "text": "bonus",
+          "startSec": 26.448,
+          "endSec": 26.922
+        },
+        {
+          "text": "for",
+          "startSec": 26.922,
+          "endSec": 27.31
+        },
+        {
+          "text": "the",
+          "startSec": 27.31,
+          "endSec": 27.453
+        },
+        {
+          "text": "exact",
+          "startSec": 27.453,
+          "endSec": 27.879
+        },
+        {
+          "text": "same",
+          "startSec": 27.879,
+          "endSec": 28.345
+        },
+        {
+          "text": "twenty-four-hour",
+          "startSec": 28.345,
+          "endSec": 29.245
+        },
+        {
+          "text": "wait,",
+          "startSec": 29.245,
+          "endSec": 30.425
+        },
+        {
+          "text": "yet",
+          "startSec": 30.425,
+          "endSec": 30.64
+        },
+        {
+          "text": "the",
+          "startSec": 30.64,
+          "endSec": 30.759
+        },
+        {
+          "text": "moment",
+          "startSec": 30.759,
+          "endSec": 31.105
+        },
+        {
+          "text": "today",
+          "startSec": 31.105,
+          "endSec": 31.588
+        },
+        {
+          "text": "enters",
+          "startSec": 31.588,
+          "endSec": 31.99
+        },
+        {
+          "text": "the",
+          "startSec": 31.99,
+          "endSec": 32.178
+        },
+        {
+          "text": "choice,",
+          "startSec": 32.178,
+          "endSec": 33.064
+        },
+        {
+          "text": "human",
+          "startSec": 33.064,
+          "endSec": 33.426
+        },
+        {
+          "text": "logic",
+          "startSec": 33.426,
+          "endSec": 33.95
+        },
+        {
+          "text": "flips",
+          "startSec": 33.95,
+          "endSec": 34.365
+        },
+        {
+          "text": "upside",
+          "startSec": 34.365,
+          "endSec": 34.894
+        },
+        {
+          "text": "down.",
+          "startSec": 34.894,
+          "endSec": 36.075
+        },
+        {
+          "text": "Economists",
+          "startSec": 36.075,
+          "endSec": 36.66
+        },
+        {
+          "text": "call",
+          "startSec": 36.66,
+          "endSec": 36.911
+        },
+        {
+          "text": "that",
+          "startSec": 36.911,
+          "endSec": 37.121
+        },
+        {
+          "text": "quirk",
+          "startSec": 37.121,
+          "endSec": 37.717
+        },
+        {
+          "text": "present",
+          "startSec": 37.717,
+          "endSec": 38.097
+        },
+        {
+          "text": "bias,",
+          "startSec": 38.097,
+          "endSec": 39.222
+        },
+        {
+          "text": "and",
+          "startSec": 39.222,
+          "endSec": 39.393
+        },
+        {
+          "text": "across",
+          "startSec": 39.393,
+          "endSec": 39.727
+        },
+        {
+          "text": "Buy",
+          "startSec": 39.727,
+          "endSec": 40.088
+        },
+        {
+          "text": "Now",
+          "startSec": 40.088,
+          "endSec": 40.376
+        },
+        {
+          "text": "Pay",
+          "startSec": 40.376,
+          "endSec": 40.641
+        },
+        {
+          "text": "Later",
+          "startSec": 40.641,
+          "endSec": 40.91
+        },
+        {
+          "text": "apps,",
+          "startSec": 40.91,
+          "endSec": 41.698
+        },
+        {
+          "text": "zero-percent",
+          "startSec": 41.698,
+          "endSec": 42.445
+        },
+        {
+          "text": "credit",
+          "startSec": 42.445,
+          "endSec": 42.768
+        },
+        {
+          "text": "cards,",
+          "startSec": 42.768,
+          "endSec": 43.496
+        },
+        {
+          "text": "and",
+          "startSec": 43.496,
+          "endSec": 43.656
+        },
+        {
+          "text": "auto-renewing",
+          "startSec": 43.656,
+          "endSec": 44.629
+        },
+        {
+          "text": "subscriptions,",
+          "startSec": 44.629,
+          "endSec": 45.979
+        },
+        {
+          "text": "modern",
+          "startSec": 45.979,
+          "endSec": 46.297
+        },
+        {
+          "text": "companies",
+          "startSec": 46.297,
+          "endSec": 46.744
+        },
+        {
+          "text": "have",
+          "startSec": 46.744,
+          "endSec": 47.236
+        },
+        {
+          "text": "engineered",
+          "startSec": 47.236,
+          "endSec": 47.867
+        },
+        {
+          "text": "a",
+          "startSec": 47.867,
+          "endSec": 48.151
+        },
+        {
+          "text": "trillion-dollar",
+          "startSec": 48.151,
+          "endSec": 48.87
+        },
+        {
+          "text": "business",
+          "startSec": 48.87,
+          "endSec": 49.25
+        },
+        {
+          "text": "model",
+          "startSec": 49.25,
+          "endSec": 49.889
+        },
+        {
+          "text": "around",
+          "startSec": 49.889,
+          "endSec": 50.322
+        },
+        {
+          "text": "it",
+          "startSec": 50.322,
+          "endSec": 50.566
+        }
+      ]
+    },
+    {
+      "id": "pb-01-hyperbolic-cliff",
+      "type": "shot_sequence",
+      "chapter": "01 · THE HYPERBOLIC CLIFF",
+      "subPromise": "Why does waiting 24 hours feel painful today but effortless a year from now?",
+      "subPayoff": "Your brain does not discount time smoothly — it drops off a sharp cliff right after 'today,' valuing immediate reward far above next month's bill.",
+      "musicMood": "curious",
+      "transition": "wipe",
+      "postHoldSec": 1,
+      "voiceSpeed": 1.06,
+      "guidanceScale": 2.2,
+      "voiceInstructions": "Clear, first-principles Foundations 101 tone. Explain the cliff analogy cleanly without jargon.",
+      "narration": "Standard economics assumes your brain values time like a smooth staircase. Every extra month you wait trims a steady, predictable sliver off a reward, whether that wait starts today or next November. Real human brains do not use a staircase. They use a cliff. Economists call this hyperbolic discounting, which simply means anything happening right now gets full emotional volume, while everything after today drops off a ledge into the fog. Brain scans even show that when people think about their future selves ten years out, their brains light up almost the same way they do when thinking about a total stranger. That is why a one-hundred-dollar impulse purchase feels like a full hundred dollars of joy right now, while next month's one-hundred-and-fifteen-dollar credit card bill only feels like seventy-five dollars of pain today. On paper, you lose fifteen dollars. Inside your brain's cliff math, it feels like a twenty-five-dollar bargain.",
+      "sfxCues": [
+        {
+          "sound": "tick",
+          "word": "staircase",
+          "volume": 0.24
+        },
+        {
+          "sound": "pop",
+          "word": "cliff",
+          "volume": 0.26
+        },
+        {
+          "sound": "cash",
+          "word": "bargain",
+          "volume": 0.25
+        }
+      ],
+      "shots": [
+        {
+          "atSec": 0,
+          "transition": "cut",
+          "scene": {
+            "id": "pb-01a-chain",
+            "type": "documentary",
+            "mode": "step_chain",
+            "headline": "Textbook Staircase vs. How Your Brain Actually Discounts Time",
+            "yearPill": "HYPERBOLIC DISCOUNTING",
+            "steps": [
+              {
+                "kicker": "DAY 0 · TODAY",
+                "value": "$100",
+                "title": "Full Volume",
+                "subValue": "100% felt right now",
+                "tone": "forest",
+                "word": "today"
+              },
+              {
+                "kicker": "TEXTBOOK · MO 1",
+                "value": "$95",
+                "title": "Smooth Step",
+                "subValue": "Steady 5% trim",
+                "tone": "muted",
+                "word": "staircase"
+              },
+              {
+                "kicker": "REAL BRAIN · MO 1",
+                "value": "$68",
+                "title": "The Cliff",
+                "subValue": "Steep -32% drop",
+                "badge": "PRESENT BIAS",
+                "tone": "danger",
+                "word": "cliff"
+              },
+              {
+                "kicker": "REAL BRAIN · YR 1",
+                "value": "$64",
+                "title": "Future Stranger",
+                "subValue": "Flattens in the fog",
+                "tone": "brass",
+                "word": "stranger"
+              }
+            ],
+            "source": "Laibson (1997), QJE; Ersner-Hershfield et al. (2009), Social Cognitive & Affective Neuroscience",
+            "takeaway": "The sharpest drop happens between right now and literally any time later",
+            "takeawayTone": "danger"
+          }
+        },
+        {
+          "word": "hundred-dollar",
+          "transition": "fade",
+          "scene": {
+            "id": "pb-01b-waterfall",
+            "type": "documentary",
+            "mode": "open_waterfall",
+            "headline": "Why a Bad Deal Feels Like a Bargain at Checkout",
+            "yearPill": "MENTAL ACCOUNTING",
+            "chartTitle": "TODAY-YOU'S EMOTIONAL MATH ($)",
+            "bars": [
+              {
+                "label": "ITEM TODAY",
+                "sublabel": "INSTANT REWARD",
+                "value": 100,
+                "displayValue": "+$100",
+                "tone": "forest",
+                "word": "hundred-dollar"
+              },
+              {
+                "label": "REAL BILL NEXT MO",
+                "sublabel": "$100 + $15 INTEREST",
+                "value": -115,
+                "displayValue": "-$115",
+                "tone": "muted",
+                "dashed": true,
+                "word": "fifteen-dollar"
+              },
+              {
+                "label": "FELT PAIN TODAY",
+                "sublabel": "DISCOUNTED OVER CLIFF",
+                "value": -75,
+                "displayValue": "-$75",
+                "tone": "brass",
+                "word": "seventy-five"
+              },
+              {
+                "label": "ILLUSION OF GAIN",
+                "sublabel": "BRAIN CLICKS BUY",
+                "value": 25,
+                "displayValue": "+$25",
+                "badge": "REAL LOSS: -$15",
+                "tone": "danger",
+                "word": "bargain"
+              }
+            ],
+            "source": "Illustrative Present-Bias Discounting Model (β = 0.65)",
+            "takeaway": "When pain lands next month, your brain discounts it by ~35% before you click Buy",
+            "takeawayTone": "danger"
+          }
+        }
+      ],
+      "audioFile": "projects/economics/present-bias-trap/audio/pb-01-hyperbolic-cliff.mp3",
+      "durationSec": 70.46,
+      "wordTimings": [
+        {
+          "text": "Standard",
+          "startSec": 0,
+          "endSec": 0.554
+        },
+        {
+          "text": "economics",
+          "startSec": 0.554,
+          "endSec": 1.313
+        },
+        {
+          "text": "assumes",
+          "startSec": 1.313,
+          "endSec": 1.761
+        },
+        {
+          "text": "your",
+          "startSec": 1.761,
+          "endSec": 2.01
+        },
+        {
+          "text": "brain",
+          "startSec": 2.01,
+          "endSec": 2.363
+        },
+        {
+          "text": "values",
+          "startSec": 2.363,
+          "endSec": 2.771
+        },
+        {
+          "text": "time",
+          "startSec": 2.771,
+          "endSec": 3.164
+        },
+        {
+          "text": "like",
+          "startSec": 3.164,
+          "endSec": 3.342
+        },
+        {
+          "text": "a",
+          "startSec": 3.342,
+          "endSec": 3.523
+        },
+        {
+          "text": "smooth",
+          "startSec": 3.523,
+          "endSec": 3.981
+        },
+        {
+          "text": "staircase.",
+          "startSec": 3.981,
+          "endSec": 5.378
+        },
+        {
+          "text": "Every",
+          "startSec": 5.378,
+          "endSec": 5.739
+        },
+        {
+          "text": "extra",
+          "startSec": 5.739,
+          "endSec": 6.17
+        },
+        {
+          "text": "month",
+          "startSec": 6.17,
+          "endSec": 6.428
+        },
+        {
+          "text": "you",
+          "startSec": 6.428,
+          "endSec": 6.608
+        },
+        {
+          "text": "wait",
+          "startSec": 6.608,
+          "endSec": 7.094
+        },
+        {
+          "text": "trims",
+          "startSec": 7.094,
+          "endSec": 7.393
+        },
+        {
+          "text": "a",
+          "startSec": 7.393,
+          "endSec": 7.597
+        },
+        {
+          "text": "steady,",
+          "startSec": 7.597,
+          "endSec": 8.158
+        },
+        {
+          "text": "predictable",
+          "startSec": 8.158,
+          "endSec": 8.769
+        },
+        {
+          "text": "sliver",
+          "startSec": 8.769,
+          "endSec": 9.22
+        },
+        {
+          "text": "off",
+          "startSec": 9.22,
+          "endSec": 9.403
+        },
+        {
+          "text": "a",
+          "startSec": 9.403,
+          "endSec": 9.562
+        },
+        {
+          "text": "reward,",
+          "startSec": 9.562,
+          "endSec": 10.627
+        },
+        {
+          "text": "whether",
+          "startSec": 10.627,
+          "endSec": 10.918
+        },
+        {
+          "text": "that",
+          "startSec": 10.918,
+          "endSec": 11.129
+        },
+        {
+          "text": "wait",
+          "startSec": 11.129,
+          "endSec": 11.418
+        },
+        {
+          "text": "starts",
+          "startSec": 11.418,
+          "endSec": 11.812
+        },
+        {
+          "text": "today",
+          "startSec": 11.812,
+          "endSec": 12.355
+        },
+        {
+          "text": "or",
+          "startSec": 12.355,
+          "endSec": 12.919
+        },
+        {
+          "text": "next",
+          "startSec": 12.919,
+          "endSec": 13.239
+        },
+        {
+          "text": "November.",
+          "startSec": 13.239,
+          "endSec": 14.81
+        },
+        {
+          "text": "Real",
+          "startSec": 14.81,
+          "endSec": 15.171
+        },
+        {
+          "text": "human",
+          "startSec": 15.171,
+          "endSec": 15.547
+        },
+        {
+          "text": "brains",
+          "startSec": 15.547,
+          "endSec": 15.996
+        },
+        {
+          "text": "do",
+          "startSec": 15.996,
+          "endSec": 16.494
+        },
+        {
+          "text": "not",
+          "startSec": 16.494,
+          "endSec": 16.755
+        },
+        {
+          "text": "use",
+          "startSec": 16.755,
+          "endSec": 17.074
+        },
+        {
+          "text": "a",
+          "startSec": 17.074,
+          "endSec": 17.272
+        },
+        {
+          "text": "staircase.",
+          "startSec": 17.272,
+          "endSec": 18.415
+        },
+        {
+          "text": "They",
+          "startSec": 18.415,
+          "endSec": 18.631
+        },
+        {
+          "text": "use",
+          "startSec": 18.631,
+          "endSec": 18.992
+        },
+        {
+          "text": "a",
+          "startSec": 18.992,
+          "endSec": 19.3
+        },
+        {
+          "text": "cliff.",
+          "startSec": 19.3,
+          "endSec": 20.743
+        },
+        {
+          "text": "Economists",
+          "startSec": 20.743,
+          "endSec": 21.373
+        },
+        {
+          "text": "call",
+          "startSec": 21.373,
+          "endSec": 21.736
+        },
+        {
+          "text": "this",
+          "startSec": 21.736,
+          "endSec": 22.049
+        },
+        {
+          "text": "hyperbolic",
+          "startSec": 22.049,
+          "endSec": 22.967
+        },
+        {
+          "text": "discounting,",
+          "startSec": 22.967,
+          "endSec": 24.525
+        },
+        {
+          "text": "which",
+          "startSec": 24.525,
+          "endSec": 24.735
+        },
+        {
+          "text": "simply",
+          "startSec": 24.735,
+          "endSec": 25.052
+        },
+        {
+          "text": "means",
+          "startSec": 25.052,
+          "endSec": 25.425
+        },
+        {
+          "text": "anything",
+          "startSec": 25.425,
+          "endSec": 26.249
+        },
+        {
+          "text": "happening",
+          "startSec": 26.249,
+          "endSec": 26.691
+        },
+        {
+          "text": "right",
+          "startSec": 26.691,
+          "endSec": 27.006
+        },
+        {
+          "text": "now",
+          "startSec": 27.006,
+          "endSec": 27.466
+        },
+        {
+          "text": "gets",
+          "startSec": 27.466,
+          "endSec": 27.924
+        },
+        {
+          "text": "full",
+          "startSec": 27.924,
+          "endSec": 28.384
+        },
+        {
+          "text": "emotional",
+          "startSec": 28.384,
+          "endSec": 29.027
+        },
+        {
+          "text": "volume,",
+          "startSec": 29.027,
+          "endSec": 30.257
+        },
+        {
+          "text": "while",
+          "startSec": 30.257,
+          "endSec": 30.463
+        },
+        {
+          "text": "everything",
+          "startSec": 30.463,
+          "endSec": 30.918
+        },
+        {
+          "text": "after",
+          "startSec": 30.918,
+          "endSec": 31.29
+        },
+        {
+          "text": "today",
+          "startSec": 31.29,
+          "endSec": 31.859
+        },
+        {
+          "text": "drops",
+          "startSec": 31.859,
+          "endSec": 32.453
+        },
+        {
+          "text": "off",
+          "startSec": 32.453,
+          "endSec": 32.66
+        },
+        {
+          "text": "a",
+          "startSec": 32.66,
+          "endSec": 32.781
+        },
+        {
+          "text": "ledge",
+          "startSec": 32.781,
+          "endSec": 33.243
+        },
+        {
+          "text": "into",
+          "startSec": 33.243,
+          "endSec": 33.66
+        },
+        {
+          "text": "the",
+          "startSec": 33.66,
+          "endSec": 33.806
+        },
+        {
+          "text": "fog.",
+          "startSec": 33.806,
+          "endSec": 35.025
+        },
+        {
+          "text": "Brain",
+          "startSec": 35.025,
+          "endSec": 35.342
+        },
+        {
+          "text": "scans",
+          "startSec": 35.342,
+          "endSec": 35.798
+        },
+        {
+          "text": "even",
+          "startSec": 35.798,
+          "endSec": 36.171
+        },
+        {
+          "text": "show",
+          "startSec": 36.171,
+          "endSec": 36.663
+        },
+        {
+          "text": "that",
+          "startSec": 36.663,
+          "endSec": 37.081
+        },
+        {
+          "text": "when",
+          "startSec": 37.081,
+          "endSec": 37.298
+        },
+        {
+          "text": "people",
+          "startSec": 37.298,
+          "endSec": 37.643
+        },
+        {
+          "text": "think",
+          "startSec": 37.643,
+          "endSec": 37.913
+        },
+        {
+          "text": "about",
+          "startSec": 37.913,
+          "endSec": 38.185
+        },
+        {
+          "text": "their",
+          "startSec": 38.185,
+          "endSec": 38.39
+        },
+        {
+          "text": "future",
+          "startSec": 38.39,
+          "endSec": 38.819
+        },
+        {
+          "text": "selves",
+          "startSec": 38.819,
+          "endSec": 39.419
+        },
+        {
+          "text": "ten",
+          "startSec": 39.419,
+          "endSec": 39.791
+        },
+        {
+          "text": "years",
+          "startSec": 39.791,
+          "endSec": 40.02
+        },
+        {
+          "text": "out,",
+          "startSec": 40.02,
+          "endSec": 40.912
+        },
+        {
+          "text": "their",
+          "startSec": 40.912,
+          "endSec": 41.114
+        },
+        {
+          "text": "brains",
+          "startSec": 41.114,
+          "endSec": 41.548
+        },
+        {
+          "text": "light",
+          "startSec": 41.548,
+          "endSec": 41.9
+        },
+        {
+          "text": "up",
+          "startSec": 41.9,
+          "endSec": 42.2
+        },
+        {
+          "text": "almost",
+          "startSec": 42.2,
+          "endSec": 42.806
+        },
+        {
+          "text": "the",
+          "startSec": 42.806,
+          "endSec": 43.013
+        },
+        {
+          "text": "same",
+          "startSec": 43.013,
+          "endSec": 43.219
+        },
+        {
+          "text": "way",
+          "startSec": 43.219,
+          "endSec": 43.508
+        },
+        {
+          "text": "they",
+          "startSec": 43.508,
+          "endSec": 43.715
+        },
+        {
+          "text": "do",
+          "startSec": 43.715,
+          "endSec": 44.118
+        },
+        {
+          "text": "when",
+          "startSec": 44.118,
+          "endSec": 44.427
+        },
+        {
+          "text": "thinking",
+          "startSec": 44.427,
+          "endSec": 44.912
+        },
+        {
+          "text": "about",
+          "startSec": 44.912,
+          "endSec": 45.275
+        },
+        {
+          "text": "a",
+          "startSec": 45.275,
+          "endSec": 45.421
+        },
+        {
+          "text": "total",
+          "startSec": 45.421,
+          "endSec": 45.879
+        },
+        {
+          "text": "stranger.",
+          "startSec": 45.879,
+          "endSec": 47.559
+        },
+        {
+          "text": "That",
+          "startSec": 47.559,
+          "endSec": 47.734
+        },
+        {
+          "text": "is",
+          "startSec": 47.734,
+          "endSec": 47.877
+        },
+        {
+          "text": "why",
+          "startSec": 47.877,
+          "endSec": 48.151
+        },
+        {
+          "text": "a",
+          "startSec": 48.151,
+          "endSec": 48.278
+        },
+        {
+          "text": "one-hundred-dollar",
+          "startSec": 48.278,
+          "endSec": 49.14
+        },
+        {
+          "text": "impulse",
+          "startSec": 49.14,
+          "endSec": 49.614
+        },
+        {
+          "text": "purchase",
+          "startSec": 49.614,
+          "endSec": 50.107
+        },
+        {
+          "text": "feels",
+          "startSec": 50.107,
+          "endSec": 50.76
+        },
+        {
+          "text": "like",
+          "startSec": 50.76,
+          "endSec": 50.966
+        },
+        {
+          "text": "a",
+          "startSec": 50.966,
+          "endSec": 51.092
+        },
+        {
+          "text": "full",
+          "startSec": 51.092,
+          "endSec": 51.435
+        },
+        {
+          "text": "hundred",
+          "startSec": 51.435,
+          "endSec": 51.815
+        },
+        {
+          "text": "dollars",
+          "startSec": 51.815,
+          "endSec": 52.127
+        },
+        {
+          "text": "of",
+          "startSec": 52.127,
+          "endSec": 52.349
+        },
+        {
+          "text": "joy",
+          "startSec": 52.349,
+          "endSec": 52.81
+        },
+        {
+          "text": "right",
+          "startSec": 52.81,
+          "endSec": 53.222
+        },
+        {
+          "text": "now,",
+          "startSec": 53.222,
+          "endSec": 54.061
+        },
+        {
+          "text": "while",
+          "startSec": 54.061,
+          "endSec": 54.653
+        },
+        {
+          "text": "next",
+          "startSec": 54.653,
+          "endSec": 54.933
+        },
+        {
+          "text": "month's",
+          "startSec": 54.933,
+          "endSec": 55.262
+        },
+        {
+          "text": "one-hundred-and-fifteen-dollar",
+          "startSec": 55.262,
+          "endSec": 56.784
+        },
+        {
+          "text": "credit",
+          "startSec": 56.784,
+          "endSec": 57.109
+        },
+        {
+          "text": "card",
+          "startSec": 57.109,
+          "endSec": 57.42
+        },
+        {
+          "text": "bill",
+          "startSec": 57.42,
+          "endSec": 57.658
+        },
+        {
+          "text": "only",
+          "startSec": 57.658,
+          "endSec": 58.411
+        },
+        {
+          "text": "feels",
+          "startSec": 58.411,
+          "endSec": 58.739
+        },
+        {
+          "text": "like",
+          "startSec": 58.739,
+          "endSec": 59.07
+        },
+        {
+          "text": "seventy-five",
+          "startSec": 59.07,
+          "endSec": 59.829
+        },
+        {
+          "text": "dollars",
+          "startSec": 59.829,
+          "endSec": 60.054
+        },
+        {
+          "text": "of",
+          "startSec": 60.054,
+          "endSec": 60.284
+        },
+        {
+          "text": "pain",
+          "startSec": 60.284,
+          "endSec": 60.75
+        },
+        {
+          "text": "today.",
+          "startSec": 60.75,
+          "endSec": 62.185
+        },
+        {
+          "text": "On",
+          "startSec": 62.185,
+          "endSec": 62.401
+        },
+        {
+          "text": "paper,",
+          "startSec": 62.401,
+          "endSec": 63.064
+        },
+        {
+          "text": "you",
+          "startSec": 63.064,
+          "endSec": 63.275
+        },
+        {
+          "text": "lose",
+          "startSec": 63.275,
+          "endSec": 63.727
+        },
+        {
+          "text": "fifteen",
+          "startSec": 63.727,
+          "endSec": 64.292
+        },
+        {
+          "text": "dollars.",
+          "startSec": 64.292,
+          "endSec": 65.431
+        },
+        {
+          "text": "Inside",
+          "startSec": 65.431,
+          "endSec": 65.864
+        },
+        {
+          "text": "your",
+          "startSec": 65.864,
+          "endSec": 66.089
+        },
+        {
+          "text": "brain's",
+          "startSec": 66.089,
+          "endSec": 66.537
+        },
+        {
+          "text": "cliff",
+          "startSec": 66.537,
+          "endSec": 66.835
+        },
+        {
+          "text": "math,",
+          "startSec": 66.835,
+          "endSec": 67.505
+        },
+        {
+          "text": "it",
+          "startSec": 67.505,
+          "endSec": 67.801
+        },
+        {
+          "text": "feels",
+          "startSec": 67.801,
+          "endSec": 68.132
+        },
+        {
+          "text": "like",
+          "startSec": 68.132,
+          "endSec": 68.353
+        },
+        {
+          "text": "a",
+          "startSec": 68.353,
+          "endSec": 68.48
+        },
+        {
+          "text": "twenty-five-dollar",
+          "startSec": 68.48,
+          "endSec": 69.376
+        },
+        {
+          "text": "bargain.",
+          "startSec": 69.376,
+          "endSec": 69.962
+        }
+      ]
+    },
+    {
+      "id": "pb-02-bnpl-split",
+      "type": "shot_sequence",
+      "chapter": "02 · BUY NOW, PAY LATER",
+      "subPromise": "How did 'Pay in 4' turn a $2.2 billion niche into a $43.9 billion habit in four years?",
+      "subPayoff": "By cutting today's checkout pain by 75%, Pay-in-4 lifts impulse spending and leads 63% of borrowers to stack multiple simultaneous loans.",
+      "musicMood": "curious",
+      "transition": "wipe",
+      "postHoldSec": 1,
+      "voiceSpeed": 1.06,
+      "guidanceScale": 2.2,
+      "voiceInstructions": "Crisp investigative tone. Highlight the 20x jump and the 63% loan-stacking CFPB finding.",
+      "narration": "No industry weaponized that emotional cliff faster than Buy Now, Pay Later. Look at a two-hundred-dollar jacket at checkout. Paying two hundred dollars right now triggers a sharp jolt of payment pain. Replace that price tag with four interest-free payments of fifty dollars, and today's pain shrinks by seventy-five percent. The other one hundred and fifty dollars gets shoved past the cliff onto Future You. According to the Consumer Financial Protection Bureau, US Pay-in-4 lending jumped nearly twentyfold in four years — from two point two billion dollars in twenty nineteen to forty-three point nine billion dollars in twenty twenty-three, reaching fifty-three million Americans. Even more telling is what happens after the first click. The CFPB found sixty-three percent of borrowers held multiple simultaneous loans during the year, and one in three borrowed across competing apps at once, stacking bills that collide weeks later.",
+      "sfxCues": [
+        {
+          "sound": "shutter",
+          "atSec": 0.25,
+          "volume": 0.25
+        },
+        {
+          "sound": "paper",
+          "word": "Bureau",
+          "volume": 0.26
+        },
+        {
+          "sound": "marker",
+          "word": "sixty-three",
+          "volume": 0.26
+        }
+      ],
+      "shots": [
+        {
+          "atSec": 0,
+          "transition": "cut",
+          "scene": {
+            "id": "pb-02a-photo",
+            "type": "documentary",
+            "mode": "photo_bars",
+            "headline": "US 'Pay-in-4' Volume Surged 20× in Four Years by Cutting Today's Pain 75%",
+            "yearPill": "2019–2023 · 20× BOOM",
+            "chartTitle": "US PAY-IN-4 LOAN VOLUME ($ BILLIONS)",
+            "photo": {
+              "src": "projects/economics/present-bias-trap/media/shopping-mall-retail-store-interior-crowd-2.jpg",
+              "caption": "US RETAIL CHECKOUT · HOLIDAY STACKING PEAK",
+              "credit": "Photo: Random Retail (CC BY 2.0)",
+              "stampText": "$50 NOW, $150 LATER",
+              "stampTone": "brass",
+              "flipStampText": "20× VOLUME SURGE",
+              "flipStampWord": "forty-three"
+            },
+            "bars": [
+              {
+                "label": "2019 VOLUME",
+                "sublabel": "EARLY BNPL NICHE",
+                "value": 2.2,
+                "displayValue": "$2.2B",
+                "tone": "muted",
+                "word": "nineteen"
+              },
+              {
+                "label": "2023 VOLUME",
+                "sublabel": "53.6M US BORROWERS",
+                "value": 43.9,
+                "displayValue": "$43.9B",
+                "badge": "20× GROWTH",
+                "tone": "danger",
+                "word": "forty-three"
+              }
+            ],
+            "source": "Consumer Financial Protection Bureau (CFPB), BNPL Market Report (2025)",
+            "takeaway": "Shrinking today's price tag by 75% turned impulse checkout into a $43.9B habit",
+            "takeawayTone": "danger"
+          }
+        },
+        {
+          "word": "Bureau",
+          "transition": "fade",
+          "scene": {
+            "id": "pb-02b-filing",
+            "type": "documentary",
+            "mode": "primary_filing",
+            "headline": "CFPB Data: 63% of BNPL Users Stack Multiple Simultaneous Loans",
+            "yearPill": "PRIMARY FILING · CFPB",
+            "filing": {
+              "agency": "CONSUMER FINANCIAL PROTECTION BUREAU",
+              "formBadge": "2025 REPORT",
+              "entity": "US BUY NOW, PAY LATER MARKET STUDY",
+              "filingDate": "JAN 2025 · 6 MAJOR LENDERS",
+              "sectionTitle": "Loan Origination & Stacking Findings",
+              "footnote": "CFPB analysis of six major US Pay-in-4 lenders; stacking peaks during Q4 holiday retail.",
+              "rows": [
+                {
+                  "label": "Annual US Pay-in-4 Lending Volume (2023)",
+                  "value": "$43.9B",
+                  "note": "Up from $2.2B in 2019",
+                  "highlightTone": "yellow",
+                  "word": "forty-three"
+                },
+                {
+                  "label": "US Consumers Taking ≥ 1 BNPL Loan",
+                  "value": "53.6M",
+                  "note": "Mainstream checkout default",
+                  "word": "fifty-three"
+                },
+                {
+                  "label": "Borrowers Holding Multiple Simultaneous Loans",
+                  "value": "63%",
+                  "note": "Loan stacking across weeks",
+                  "highlightTone": "danger",
+                  "word": "sixty-three"
+                },
+                {
+                  "label": "Borrowers Using Multiple Competing BNPL Firms",
+                  "value": "33%",
+                  "note": "1 in 3 invisible across apps",
+                  "highlightTone": "danger",
+                  "word": "competing"
+                }
+              ]
+            },
+            "rightStack": {
+              "kicker": "THE STACKING EFFECT",
+              "heroTopValue": "63%",
+              "heroTopSub": "HELD OVERLAPPING LOANS",
+              "heroMidKicker": "MULTI-APP BORROWERS",
+              "heroMidValue": "1 IN 3",
+              "heroMidSub": "USED 2+ BNPL LENDERS",
+              "heroMidRatio": 0.33,
+              "heroMidWord": "competing",
+              "splitTopValue": "75%",
+              "splitTopLabel": "PAIN PUSHED TO FUTURE YOU",
+              "splitBottomLabel": "25% PAID TODAY",
+              "splitTopPct": 75,
+              "splitFooter": "Small $50 slices stack into one big payday collision",
+              "splitWord": "stacking"
+            },
+            "source": "CFPB, Consumer Use of Buy Now, Pay Later and Other Unsecured Debt (Jan 2025)",
+            "takeaway": "Each $50 checkout feels harmless alone — until 4 overlapping plans hit one paycheck",
+            "takeawayTone": "danger"
+          }
+        }
+      ],
+      "audioFile": "projects/economics/present-bias-trap/audio/pb-02-bnpl-split.mp3",
+      "durationSec": 56.95,
+      "wordTimings": [
+        {
+          "text": "No",
+          "startSec": 0,
+          "endSec": 0.302
+        },
+        {
+          "text": "industry",
+          "startSec": 0.302,
+          "endSec": 0.755
+        },
+        {
+          "text": "weaponized",
+          "startSec": 0.755,
+          "endSec": 1.273
+        },
+        {
+          "text": "that",
+          "startSec": 1.273,
+          "endSec": 1.452
+        },
+        {
+          "text": "emotional",
+          "startSec": 1.452,
+          "endSec": 1.93
+        },
+        {
+          "text": "cliff",
+          "startSec": 1.93,
+          "endSec": 2.155
+        },
+        {
+          "text": "faster",
+          "startSec": 2.155,
+          "endSec": 2.704
+        },
+        {
+          "text": "than",
+          "startSec": 2.704,
+          "endSec": 2.918
+        },
+        {
+          "text": "Buy",
+          "startSec": 2.918,
+          "endSec": 3.237
+        },
+        {
+          "text": "Now,",
+          "startSec": 3.237,
+          "endSec": 3.647
+        },
+        {
+          "text": "Pay",
+          "startSec": 3.647,
+          "endSec": 3.943
+        },
+        {
+          "text": "Later.",
+          "startSec": 3.943,
+          "endSec": 4.76
+        },
+        {
+          "text": "Look",
+          "startSec": 4.76,
+          "endSec": 4.909
+        },
+        {
+          "text": "at",
+          "startSec": 4.909,
+          "endSec": 4.998
+        },
+        {
+          "text": "a",
+          "startSec": 4.998,
+          "endSec": 5.085
+        },
+        {
+          "text": "two-hundred-dollar",
+          "startSec": 5.085,
+          "endSec": 5.788
+        },
+        {
+          "text": "jacket",
+          "startSec": 5.788,
+          "endSec": 6.105
+        },
+        {
+          "text": "at",
+          "startSec": 6.105,
+          "endSec": 6.309
+        },
+        {
+          "text": "checkout.",
+          "startSec": 6.309,
+          "endSec": 7.23
+        },
+        {
+          "text": "Paying",
+          "startSec": 7.23,
+          "endSec": 7.513
+        },
+        {
+          "text": "two",
+          "startSec": 7.513,
+          "endSec": 7.752
+        },
+        {
+          "text": "hundred",
+          "startSec": 7.752,
+          "endSec": 8.012
+        },
+        {
+          "text": "dollars",
+          "startSec": 8.012,
+          "endSec": 8.318
+        },
+        {
+          "text": "right",
+          "startSec": 8.318,
+          "endSec": 8.628
+        },
+        {
+          "text": "now",
+          "startSec": 8.628,
+          "endSec": 8.97
+        },
+        {
+          "text": "triggers",
+          "startSec": 8.97,
+          "endSec": 9.272
+        },
+        {
+          "text": "a",
+          "startSec": 9.272,
+          "endSec": 9.404
+        },
+        {
+          "text": "sharp",
+          "startSec": 9.404,
+          "endSec": 9.804
+        },
+        {
+          "text": "jolt",
+          "startSec": 9.804,
+          "endSec": 10.112
+        },
+        {
+          "text": "of",
+          "startSec": 10.112,
+          "endSec": 10.307
+        },
+        {
+          "text": "payment",
+          "startSec": 10.307,
+          "endSec": 10.607
+        },
+        {
+          "text": "pain.",
+          "startSec": 10.607,
+          "endSec": 11.572
+        },
+        {
+          "text": "Replace",
+          "startSec": 11.572,
+          "endSec": 11.925
+        },
+        {
+          "text": "that",
+          "startSec": 11.925,
+          "endSec": 12.13
+        },
+        {
+          "text": "price",
+          "startSec": 12.13,
+          "endSec": 12.385
+        },
+        {
+          "text": "tag",
+          "startSec": 12.385,
+          "endSec": 12.675
+        },
+        {
+          "text": "with",
+          "startSec": 12.675,
+          "endSec": 12.882
+        },
+        {
+          "text": "four",
+          "startSec": 12.882,
+          "endSec": 13.215
+        },
+        {
+          "text": "interest-free",
+          "startSec": 13.215,
+          "endSec": 13.8
+        },
+        {
+          "text": "payments",
+          "startSec": 13.8,
+          "endSec": 14.128
+        },
+        {
+          "text": "of",
+          "startSec": 14.128,
+          "endSec": 14.34
+        },
+        {
+          "text": "fifty",
+          "startSec": 14.34,
+          "endSec": 14.646
+        },
+        {
+          "text": "dollars,",
+          "startSec": 14.646,
+          "endSec": 15.207
+        },
+        {
+          "text": "and",
+          "startSec": 15.207,
+          "endSec": 15.594
+        },
+        {
+          "text": "today's",
+          "startSec": 15.594,
+          "endSec": 15.949
+        },
+        {
+          "text": "pain",
+          "startSec": 15.949,
+          "endSec": 16.311
+        },
+        {
+          "text": "shrinks",
+          "startSec": 16.311,
+          "endSec": 16.653
+        },
+        {
+          "text": "by",
+          "startSec": 16.653,
+          "endSec": 16.952
+        },
+        {
+          "text": "seventy-five",
+          "startSec": 16.952,
+          "endSec": 17.642
+        },
+        {
+          "text": "percent.",
+          "startSec": 17.642,
+          "endSec": 18.624
+        },
+        {
+          "text": "The",
+          "startSec": 18.624,
+          "endSec": 18.728
+        },
+        {
+          "text": "other",
+          "startSec": 18.728,
+          "endSec": 18.901
+        },
+        {
+          "text": "one",
+          "startSec": 18.901,
+          "endSec": 19.056
+        },
+        {
+          "text": "hundred",
+          "startSec": 19.056,
+          "endSec": 19.328
+        },
+        {
+          "text": "and",
+          "startSec": 19.328,
+          "endSec": 19.481
+        },
+        {
+          "text": "fifty",
+          "startSec": 19.481,
+          "endSec": 19.778
+        },
+        {
+          "text": "dollars",
+          "startSec": 19.778,
+          "endSec": 20.064
+        },
+        {
+          "text": "gets",
+          "startSec": 20.064,
+          "endSec": 20.281
+        },
+        {
+          "text": "shoved",
+          "startSec": 20.281,
+          "endSec": 20.684
+        },
+        {
+          "text": "past",
+          "startSec": 20.684,
+          "endSec": 20.996
+        },
+        {
+          "text": "the",
+          "startSec": 20.996,
+          "endSec": 21.147
+        },
+        {
+          "text": "cliff",
+          "startSec": 21.147,
+          "endSec": 21.426
+        },
+        {
+          "text": "onto",
+          "startSec": 21.426,
+          "endSec": 21.804
+        },
+        {
+          "text": "Future",
+          "startSec": 21.804,
+          "endSec": 22.598
+        },
+        {
+          "text": "You.",
+          "startSec": 22.598,
+          "endSec": 24.112
+        },
+        {
+          "text": "According",
+          "startSec": 24.112,
+          "endSec": 24.516
+        },
+        {
+          "text": "to",
+          "startSec": 24.516,
+          "endSec": 24.694
+        },
+        {
+          "text": "the",
+          "startSec": 24.694,
+          "endSec": 24.828
+        },
+        {
+          "text": "Consumer",
+          "startSec": 24.828,
+          "endSec": 25.289
+        },
+        {
+          "text": "Financial",
+          "startSec": 25.289,
+          "endSec": 25.818
+        },
+        {
+          "text": "Protection",
+          "startSec": 25.818,
+          "endSec": 26.29
+        },
+        {
+          "text": "Bureau,",
+          "startSec": 26.29,
+          "endSec": 27.042
+        },
+        {
+          "text": "US",
+          "startSec": 27.042,
+          "endSec": 27.455
+        },
+        {
+          "text": "Pay-in-4",
+          "startSec": 27.455,
+          "endSec": 28.18
+        },
+        {
+          "text": "lending",
+          "startSec": 28.18,
+          "endSec": 28.568
+        },
+        {
+          "text": "jumped",
+          "startSec": 28.568,
+          "endSec": 28.925
+        },
+        {
+          "text": "nearly",
+          "startSec": 28.925,
+          "endSec": 29.236
+        },
+        {
+          "text": "twentyfold",
+          "startSec": 29.236,
+          "endSec": 29.934
+        },
+        {
+          "text": "in",
+          "startSec": 29.934,
+          "endSec": 30.15
+        },
+        {
+          "text": "four",
+          "startSec": 30.15,
+          "endSec": 30.444
+        },
+        {
+          "text": "years",
+          "startSec": 30.444,
+          "endSec": 30.864
+        },
+        {
+          "text": "—",
+          "startSec": 30.864,
+          "endSec": 31.353
+        },
+        {
+          "text": "from",
+          "startSec": 31.353,
+          "endSec": 31.579
+        },
+        {
+          "text": "two",
+          "startSec": 31.579,
+          "endSec": 31.908
+        },
+        {
+          "text": "point",
+          "startSec": 31.908,
+          "endSec": 32.158
+        },
+        {
+          "text": "two",
+          "startSec": 32.158,
+          "endSec": 32.453
+        },
+        {
+          "text": "billion",
+          "startSec": 32.453,
+          "endSec": 32.839
+        },
+        {
+          "text": "dollars",
+          "startSec": 32.839,
+          "endSec": 33.143
+        },
+        {
+          "text": "in",
+          "startSec": 33.143,
+          "endSec": 33.351
+        },
+        {
+          "text": "twenty",
+          "startSec": 33.351,
+          "endSec": 33.66
+        },
+        {
+          "text": "nineteen",
+          "startSec": 33.66,
+          "endSec": 34.19
+        },
+        {
+          "text": "to",
+          "startSec": 34.19,
+          "endSec": 34.716
+        },
+        {
+          "text": "forty-three",
+          "startSec": 34.716,
+          "endSec": 35.342
+        },
+        {
+          "text": "point",
+          "startSec": 35.342,
+          "endSec": 35.626
+        },
+        {
+          "text": "nine",
+          "startSec": 35.626,
+          "endSec": 36.075
+        },
+        {
+          "text": "billion",
+          "startSec": 36.075,
+          "endSec": 36.419
+        },
+        {
+          "text": "dollars",
+          "startSec": 36.419,
+          "endSec": 36.738
+        },
+        {
+          "text": "in",
+          "startSec": 36.738,
+          "endSec": 36.945
+        },
+        {
+          "text": "twenty",
+          "startSec": 36.945,
+          "endSec": 37.154
+        },
+        {
+          "text": "twenty-three,",
+          "startSec": 37.154,
+          "endSec": 38.387
+        },
+        {
+          "text": "reaching",
+          "startSec": 38.387,
+          "endSec": 38.82
+        },
+        {
+          "text": "fifty-three",
+          "startSec": 38.82,
+          "endSec": 39.522
+        },
+        {
+          "text": "million",
+          "startSec": 39.522,
+          "endSec": 39.928
+        },
+        {
+          "text": "Americans.",
+          "startSec": 39.928,
+          "endSec": 41.21
+        },
+        {
+          "text": "Even",
+          "startSec": 41.21,
+          "endSec": 41.471
+        },
+        {
+          "text": "more",
+          "startSec": 41.471,
+          "endSec": 41.751
+        },
+        {
+          "text": "telling",
+          "startSec": 41.751,
+          "endSec": 42.002
+        },
+        {
+          "text": "is",
+          "startSec": 42.002,
+          "endSec": 42.184
+        },
+        {
+          "text": "what",
+          "startSec": 42.184,
+          "endSec": 42.372
+        },
+        {
+          "text": "happens",
+          "startSec": 42.372,
+          "endSec": 42.756
+        },
+        {
+          "text": "after",
+          "startSec": 42.756,
+          "endSec": 43.217
+        },
+        {
+          "text": "the",
+          "startSec": 43.217,
+          "endSec": 43.37
+        },
+        {
+          "text": "first",
+          "startSec": 43.37,
+          "endSec": 43.682
+        },
+        {
+          "text": "click.",
+          "startSec": 43.682,
+          "endSec": 44.536
+        },
+        {
+          "text": "The",
+          "startSec": 44.536,
+          "endSec": 44.739
+        },
+        {
+          "text": "CFPB",
+          "startSec": 44.739,
+          "endSec": 45.464
+        },
+        {
+          "text": "found",
+          "startSec": 45.464,
+          "endSec": 45.855
+        },
+        {
+          "text": "sixty-three",
+          "startSec": 45.855,
+          "endSec": 46.58
+        },
+        {
+          "text": "percent",
+          "startSec": 46.58,
+          "endSec": 46.842
+        },
+        {
+          "text": "of",
+          "startSec": 46.842,
+          "endSec": 47.063
+        },
+        {
+          "text": "borrowers",
+          "startSec": 47.063,
+          "endSec": 47.471
+        },
+        {
+          "text": "held",
+          "startSec": 47.471,
+          "endSec": 48.036
+        },
+        {
+          "text": "multiple",
+          "startSec": 48.036,
+          "endSec": 48.633
+        },
+        {
+          "text": "simultaneous",
+          "startSec": 48.633,
+          "endSec": 49.358
+        },
+        {
+          "text": "loans",
+          "startSec": 49.358,
+          "endSec": 49.73
+        },
+        {
+          "text": "during",
+          "startSec": 49.73,
+          "endSec": 50.046
+        },
+        {
+          "text": "the",
+          "startSec": 50.046,
+          "endSec": 50.185
+        },
+        {
+          "text": "year,",
+          "startSec": 50.185,
+          "endSec": 50.834
+        },
+        {
+          "text": "and",
+          "startSec": 50.834,
+          "endSec": 51.075
+        },
+        {
+          "text": "one",
+          "startSec": 51.075,
+          "endSec": 51.254
+        },
+        {
+          "text": "in",
+          "startSec": 51.254,
+          "endSec": 51.405
+        },
+        {
+          "text": "three",
+          "startSec": 51.405,
+          "endSec": 51.774
+        },
+        {
+          "text": "borrowed",
+          "startSec": 51.774,
+          "endSec": 52.124
+        },
+        {
+          "text": "across",
+          "startSec": 52.124,
+          "endSec": 52.51
+        },
+        {
+          "text": "competing",
+          "startSec": 52.51,
+          "endSec": 52.981
+        },
+        {
+          "text": "apps",
+          "startSec": 52.981,
+          "endSec": 53.277
+        },
+        {
+          "text": "at",
+          "startSec": 53.277,
+          "endSec": 53.456
+        },
+        {
+          "text": "once,",
+          "startSec": 53.456,
+          "endSec": 54.252
+        },
+        {
+          "text": "stacking",
+          "startSec": 54.252,
+          "endSec": 54.641
+        },
+        {
+          "text": "bills",
+          "startSec": 54.641,
+          "endSec": 55.04
+        },
+        {
+          "text": "that",
+          "startSec": 55.04,
+          "endSec": 55.26
+        },
+        {
+          "text": "collide",
+          "startSec": 55.26,
+          "endSec": 55.743
+        },
+        {
+          "text": "weeks",
+          "startSec": 55.743,
+          "endSec": 56.086
+        },
+        {
+          "text": "later",
+          "startSec": 56.086,
+          "endSec": 56.453
+        }
+      ]
+    },
+    {
+      "id": "pb-03-merchant-math",
+      "type": "shot_sequence",
+      "chapter": "03 · WHY 0% ISN'T FREE",
+      "subPromise": "If Pay-in-4 charges zero interest, how do Klarna and Affirm make billions?",
+      "subPayoff": "Retailers gladly pay 4% to 6% merchant fees — double standard card fees — because removing today's price shock lifts average shopping carts by 20% to 40%.",
+      "musicMood": "curious",
+      "transition": "wipe",
+      "postHoldSec": 1,
+      "voiceSpeed": 1.06,
+      "guidanceScale": 2.2,
+      "voiceInstructions": "Crisp business-model breakdown. Walk through the $150 to $200 cart jump cleanly.",
+      "narration": "A natural question pops up immediately: if Pay-in-4 charges you zero percent interest, how do companies like Klarna and Affirm make billions? The secret is that you are not the real payer — the store is. A normal Visa or Mastercard swipe costs a retailer about two percent in processing fees. A Buy Now Pay Later button typically charges that same store four to six percent of the sale. On a two-hundred-dollar checkout, the retailer hands over twelve dollars instead of four. Why would any store willingly pay triple the payment fee? Because present bias makes shoppers spend more. When a customer only feels fifty dollars leaving their account today instead of two hundred, average order sizes jump twenty to forty percent. If a shopper who would have spent one hundred and fifty dollars upgrades to a two-hundred-dollar cart, the store pays eight extra dollars in fees and pockets forty-two extra dollars in revenue. The zero-percent button is not charity. It is a paid conversion machine.",
+      "sfxCues": [
+        {
+          "sound": "tick",
+          "word": "two",
+          "volume": 0.24
+        },
+        {
+          "sound": "cash",
+          "word": "forty-two",
+          "volume": 0.26
+        }
+      ],
+      "shots": [
+        {
+          "atSec": 0,
+          "transition": "cut",
+          "scene": {
+            "id": "pb-03a-waterfall",
+            "type": "documentary",
+            "mode": "open_waterfall",
+            "headline": "Why Retailers Pay 3× Higher Fees for a '0% Interest' Checkout Button",
+            "yearPill": "UNIT ECONOMICS",
+            "chartTitle": "STORE MATH ON A SINGLE SHOPPER ($)",
+            "bars": [
+              {
+                "label": "NORMAL CART",
+                "sublabel": "FULL PAIN TODAY",
+                "value": 150,
+                "displayValue": "$150",
+                "tone": "muted",
+                "word": "hundred"
+              },
+              {
+                "label": "BNPL CART LIFT",
+                "sublabel": "+33% LARGER ORDER",
+                "value": 50,
+                "displayValue": "+$50",
+                "badge": "PRESENT BIAS LIFT",
+                "tone": "forest",
+                "word": "two-hundred-dollar"
+              },
+              {
+                "label": "EXTRA BNPL FEE",
+                "sublabel": "6% vs 2% CARD FEE",
+                "value": 8,
+                "displayValue": "-$8",
+                "tone": "danger",
+                "word": "eight"
+              },
+              {
+                "label": "NET STORE GAIN",
+                "sublabel": "EXTRA REVENUE KEPT",
+                "value": 42,
+                "displayValue": "+$42",
+                "badge": "5× ROI ON FEE",
+                "tone": "brass",
+                "word": "forty-two"
+              }
+            ],
+            "source": "Affirm & Klarna Merchant Disclosures; Harvard Business Review BNPL Conversion Data",
+            "takeaway": "Paying $8 more in fees to trigger a $50 bigger impulse cart is a 5× win for the store",
+            "takeawayTone": "brass"
+          }
+        },
+        {
+          "word": "conversion",
+          "transition": "fade",
+          "scene": {
+            "id": "pb-03b-chain",
+            "type": "documentary",
+            "mode": "step_chain",
+            "headline": "The 0% Conversion Loop: How Everyone Gets Paid Except Future You",
+            "yearPill": "FOLLOW THE MONEY",
+            "steps": [
+              {
+                "kicker": "STEP 1",
+                "value": "$50 NOW",
+                "title": "Pain Cut 75%",
+                "subValue": "Today-You clicks Buy",
+                "tone": "forest",
+                "atSec": 0.2
+              },
+              {
+                "kicker": "STEP 2",
+                "value": "+33%",
+                "title": "Bigger Cart",
+                "subValue": "$150 → $200 checkout",
+                "tone": "brass",
+                "atSec": 1.2
+              },
+              {
+                "kicker": "STEP 3",
+                "value": "4%–6%",
+                "title": "Merchant Fee",
+                "subValue": "Funds '0% free' app",
+                "badge": "PROFIT ENGINE",
+                "tone": "danger",
+                "atSec": 2.2
+              }
+            ],
+            "source": "CFPB BNPL Market Study; Public Merchant Fee Schedules",
+            "takeaway": "0% interest is subsidized by retailers profiting from your larger impulse cart",
+            "takeawayTone": "danger"
+          }
+        }
+      ],
+      "audioFile": "projects/economics/present-bias-trap/audio/pb-03-merchant-math.mp3",
+      "durationSec": 66.76,
+      "wordTimings": [
+        {
+          "text": "A",
+          "startSec": 0,
+          "endSec": 0.188
+        },
+        {
+          "text": "natural",
+          "startSec": 0.188,
+          "endSec": 0.56
+        },
+        {
+          "text": "question",
+          "startSec": 0.56,
+          "endSec": 0.954
+        },
+        {
+          "text": "pops",
+          "startSec": 0.954,
+          "endSec": 1.299
+        },
+        {
+          "text": "up",
+          "startSec": 1.299,
+          "endSec": 1.527
+        },
+        {
+          "text": "immediately:",
+          "startSec": 1.527,
+          "endSec": 2.718
+        },
+        {
+          "text": "if",
+          "startSec": 2.718,
+          "endSec": 2.916
+        },
+        {
+          "text": "Pay-in-4",
+          "startSec": 2.916,
+          "endSec": 3.58
+        },
+        {
+          "text": "charges",
+          "startSec": 3.58,
+          "endSec": 3.998
+        },
+        {
+          "text": "you",
+          "startSec": 3.998,
+          "endSec": 4.225
+        },
+        {
+          "text": "zero",
+          "startSec": 4.225,
+          "endSec": 4.573
+        },
+        {
+          "text": "percent",
+          "startSec": 4.573,
+          "endSec": 4.961
+        },
+        {
+          "text": "interest,",
+          "startSec": 4.961,
+          "endSec": 5.931
+        },
+        {
+          "text": "how",
+          "startSec": 5.931,
+          "endSec": 6.22
+        },
+        {
+          "text": "do",
+          "startSec": 6.22,
+          "endSec": 6.388
+        },
+        {
+          "text": "companies",
+          "startSec": 6.388,
+          "endSec": 6.784
+        },
+        {
+          "text": "like",
+          "startSec": 6.784,
+          "endSec": 7.127
+        },
+        {
+          "text": "Klarna",
+          "startSec": 7.127,
+          "endSec": 7.55
+        },
+        {
+          "text": "and",
+          "startSec": 7.55,
+          "endSec": 7.749
+        },
+        {
+          "text": "Affirm",
+          "startSec": 7.749,
+          "endSec": 8.166
+        },
+        {
+          "text": "make",
+          "startSec": 8.166,
+          "endSec": 8.536
+        },
+        {
+          "text": "billions?",
+          "startSec": 8.536,
+          "endSec": 10.024
+        },
+        {
+          "text": "The",
+          "startSec": 10.024,
+          "endSec": 10.202
+        },
+        {
+          "text": "secret",
+          "startSec": 10.202,
+          "endSec": 10.513
+        },
+        {
+          "text": "is",
+          "startSec": 10.513,
+          "endSec": 10.717
+        },
+        {
+          "text": "that",
+          "startSec": 10.717,
+          "endSec": 10.952
+        },
+        {
+          "text": "you",
+          "startSec": 10.952,
+          "endSec": 11.63
+        },
+        {
+          "text": "are",
+          "startSec": 11.63,
+          "endSec": 11.796
+        },
+        {
+          "text": "not",
+          "startSec": 11.796,
+          "endSec": 12.092
+        },
+        {
+          "text": "the",
+          "startSec": 12.092,
+          "endSec": 12.235
+        },
+        {
+          "text": "real",
+          "startSec": 12.235,
+          "endSec": 12.541
+        },
+        {
+          "text": "payer",
+          "startSec": 12.541,
+          "endSec": 12.922
+        },
+        {
+          "text": "—",
+          "startSec": 12.922,
+          "endSec": 13.498
+        },
+        {
+          "text": "the",
+          "startSec": 13.498,
+          "endSec": 13.639
+        },
+        {
+          "text": "store",
+          "startSec": 13.639,
+          "endSec": 14.025
+        },
+        {
+          "text": "is.",
+          "startSec": 14.025,
+          "endSec": 15.02
+        },
+        {
+          "text": "A",
+          "startSec": 15.02,
+          "endSec": 15.278
+        },
+        {
+          "text": "normal",
+          "startSec": 15.278,
+          "endSec": 15.656
+        },
+        {
+          "text": "Visa",
+          "startSec": 15.656,
+          "endSec": 16.056
+        },
+        {
+          "text": "or",
+          "startSec": 16.056,
+          "endSec": 16.309
+        },
+        {
+          "text": "Mastercard",
+          "startSec": 16.309,
+          "endSec": 16.963
+        },
+        {
+          "text": "swipe",
+          "startSec": 16.963,
+          "endSec": 17.447
+        },
+        {
+          "text": "costs",
+          "startSec": 17.447,
+          "endSec": 18.022
+        },
+        {
+          "text": "a",
+          "startSec": 18.022,
+          "endSec": 18.191
+        },
+        {
+          "text": "retailer",
+          "startSec": 18.191,
+          "endSec": 18.664
+        },
+        {
+          "text": "about",
+          "startSec": 18.664,
+          "endSec": 19.023
+        },
+        {
+          "text": "two",
+          "startSec": 19.023,
+          "endSec": 19.36
+        },
+        {
+          "text": "percent",
+          "startSec": 19.36,
+          "endSec": 19.676
+        },
+        {
+          "text": "in",
+          "startSec": 19.676,
+          "endSec": 19.88
+        },
+        {
+          "text": "processing",
+          "startSec": 19.88,
+          "endSec": 20.377
+        },
+        {
+          "text": "fees.",
+          "startSec": 20.377,
+          "endSec": 21.456
+        },
+        {
+          "text": "A",
+          "startSec": 21.456,
+          "endSec": 21.641
+        },
+        {
+          "text": "Buy",
+          "startSec": 21.641,
+          "endSec": 21.869
+        },
+        {
+          "text": "Now",
+          "startSec": 21.869,
+          "endSec": 22.132
+        },
+        {
+          "text": "Pay",
+          "startSec": 22.132,
+          "endSec": 22.369
+        },
+        {
+          "text": "Later",
+          "startSec": 22.369,
+          "endSec": 22.649
+        },
+        {
+          "text": "button",
+          "startSec": 22.649,
+          "endSec": 23.014
+        },
+        {
+          "text": "typically",
+          "startSec": 23.014,
+          "endSec": 23.682
+        },
+        {
+          "text": "charges",
+          "startSec": 23.682,
+          "endSec": 24.118
+        },
+        {
+          "text": "that",
+          "startSec": 24.118,
+          "endSec": 24.351
+        },
+        {
+          "text": "same",
+          "startSec": 24.351,
+          "endSec": 24.689
+        },
+        {
+          "text": "store",
+          "startSec": 24.689,
+          "endSec": 25.041
+        },
+        {
+          "text": "four",
+          "startSec": 25.041,
+          "endSec": 25.635
+        },
+        {
+          "text": "to",
+          "startSec": 25.635,
+          "endSec": 25.792
+        },
+        {
+          "text": "six",
+          "startSec": 25.792,
+          "endSec": 26.105
+        },
+        {
+          "text": "percent",
+          "startSec": 26.105,
+          "endSec": 26.425
+        },
+        {
+          "text": "of",
+          "startSec": 26.425,
+          "endSec": 26.587
+        },
+        {
+          "text": "the",
+          "startSec": 26.587,
+          "endSec": 26.699
+        },
+        {
+          "text": "sale.",
+          "startSec": 26.699,
+          "endSec": 27.786
+        },
+        {
+          "text": "On",
+          "startSec": 27.786,
+          "endSec": 28.007
+        },
+        {
+          "text": "a",
+          "startSec": 28.007,
+          "endSec": 28.109
+        },
+        {
+          "text": "two-hundred-dollar",
+          "startSec": 28.109,
+          "endSec": 28.83
+        },
+        {
+          "text": "checkout,",
+          "startSec": 28.83,
+          "endSec": 29.549
+        },
+        {
+          "text": "the",
+          "startSec": 29.549,
+          "endSec": 29.775
+        },
+        {
+          "text": "retailer",
+          "startSec": 29.775,
+          "endSec": 30.213
+        },
+        {
+          "text": "hands",
+          "startSec": 30.213,
+          "endSec": 30.501
+        },
+        {
+          "text": "over",
+          "startSec": 30.501,
+          "endSec": 30.781
+        },
+        {
+          "text": "twelve",
+          "startSec": 30.781,
+          "endSec": 31.14
+        },
+        {
+          "text": "dollars",
+          "startSec": 31.14,
+          "endSec": 31.497
+        },
+        {
+          "text": "instead",
+          "startSec": 31.497,
+          "endSec": 31.976
+        },
+        {
+          "text": "of",
+          "startSec": 31.976,
+          "endSec": 32.107
+        },
+        {
+          "text": "four.",
+          "startSec": 32.107,
+          "endSec": 33.202
+        },
+        {
+          "text": "Why",
+          "startSec": 33.202,
+          "endSec": 33.474
+        },
+        {
+          "text": "would",
+          "startSec": 33.474,
+          "endSec": 33.572
+        },
+        {
+          "text": "any",
+          "startSec": 33.572,
+          "endSec": 33.956
+        },
+        {
+          "text": "store",
+          "startSec": 33.956,
+          "endSec": 34.349
+        },
+        {
+          "text": "willingly",
+          "startSec": 34.349,
+          "endSec": 34.766
+        },
+        {
+          "text": "pay",
+          "startSec": 34.766,
+          "endSec": 35.19
+        },
+        {
+          "text": "triple",
+          "startSec": 35.19,
+          "endSec": 35.548
+        },
+        {
+          "text": "the",
+          "startSec": 35.548,
+          "endSec": 35.732
+        },
+        {
+          "text": "payment",
+          "startSec": 35.732,
+          "endSec": 35.98
+        },
+        {
+          "text": "fee?",
+          "startSec": 35.98,
+          "endSec": 36.905
+        },
+        {
+          "text": "Because",
+          "startSec": 36.905,
+          "endSec": 37.172
+        },
+        {
+          "text": "present",
+          "startSec": 37.172,
+          "endSec": 37.599
+        },
+        {
+          "text": "bias",
+          "startSec": 37.599,
+          "endSec": 38.017
+        },
+        {
+          "text": "makes",
+          "startSec": 38.017,
+          "endSec": 38.346
+        },
+        {
+          "text": "shoppers",
+          "startSec": 38.346,
+          "endSec": 38.713
+        },
+        {
+          "text": "spend",
+          "startSec": 38.713,
+          "endSec": 39.134
+        },
+        {
+          "text": "more.",
+          "startSec": 39.134,
+          "endSec": 40.259
+        },
+        {
+          "text": "When",
+          "startSec": 40.259,
+          "endSec": 40.455
+        },
+        {
+          "text": "a",
+          "startSec": 40.455,
+          "endSec": 40.576
+        },
+        {
+          "text": "customer",
+          "startSec": 40.576,
+          "endSec": 40.976
+        },
+        {
+          "text": "only",
+          "startSec": 40.976,
+          "endSec": 41.299
+        },
+        {
+          "text": "feels",
+          "startSec": 41.299,
+          "endSec": 41.727
+        },
+        {
+          "text": "fifty",
+          "startSec": 41.727,
+          "endSec": 42.113
+        },
+        {
+          "text": "dollars",
+          "startSec": 42.113,
+          "endSec": 42.354
+        },
+        {
+          "text": "leaving",
+          "startSec": 42.354,
+          "endSec": 42.699
+        },
+        {
+          "text": "their",
+          "startSec": 42.699,
+          "endSec": 42.93
+        },
+        {
+          "text": "account",
+          "startSec": 42.93,
+          "endSec": 43.212
+        },
+        {
+          "text": "today",
+          "startSec": 43.212,
+          "endSec": 43.814
+        },
+        {
+          "text": "instead",
+          "startSec": 43.814,
+          "endSec": 44.406
+        },
+        {
+          "text": "of",
+          "startSec": 44.406,
+          "endSec": 44.605
+        },
+        {
+          "text": "two",
+          "startSec": 44.605,
+          "endSec": 44.855
+        },
+        {
+          "text": "hundred,",
+          "startSec": 44.855,
+          "endSec": 45.863
+        },
+        {
+          "text": "average",
+          "startSec": 45.863,
+          "endSec": 46.359
+        },
+        {
+          "text": "order",
+          "startSec": 46.359,
+          "endSec": 46.662
+        },
+        {
+          "text": "sizes",
+          "startSec": 46.662,
+          "endSec": 47.154
+        },
+        {
+          "text": "jump",
+          "startSec": 47.154,
+          "endSec": 47.546
+        },
+        {
+          "text": "twenty",
+          "startSec": 47.546,
+          "endSec": 47.962
+        },
+        {
+          "text": "to",
+          "startSec": 47.962,
+          "endSec": 48.196
+        },
+        {
+          "text": "forty",
+          "startSec": 48.196,
+          "endSec": 48.533
+        },
+        {
+          "text": "percent.",
+          "startSec": 48.533,
+          "endSec": 49.749
+        },
+        {
+          "text": "If",
+          "startSec": 49.749,
+          "endSec": 49.946
+        },
+        {
+          "text": "a",
+          "startSec": 49.946,
+          "endSec": 50.065
+        },
+        {
+          "text": "shopper",
+          "startSec": 50.065,
+          "endSec": 50.4
+        },
+        {
+          "text": "who",
+          "startSec": 50.4,
+          "endSec": 50.593
+        },
+        {
+          "text": "would",
+          "startSec": 50.593,
+          "endSec": 50.727
+        },
+        {
+          "text": "have",
+          "startSec": 50.727,
+          "endSec": 50.853
+        },
+        {
+          "text": "spent",
+          "startSec": 50.853,
+          "endSec": 51.153
+        },
+        {
+          "text": "one",
+          "startSec": 51.153,
+          "endSec": 51.459
+        },
+        {
+          "text": "hundred",
+          "startSec": 51.459,
+          "endSec": 51.631
+        },
+        {
+          "text": "and",
+          "startSec": 51.631,
+          "endSec": 51.777
+        },
+        {
+          "text": "fifty",
+          "startSec": 51.777,
+          "endSec": 52.074
+        },
+        {
+          "text": "dollars",
+          "startSec": 52.074,
+          "endSec": 52.401
+        },
+        {
+          "text": "upgrades",
+          "startSec": 52.401,
+          "endSec": 53.295
+        },
+        {
+          "text": "to",
+          "startSec": 53.295,
+          "endSec": 53.434
+        },
+        {
+          "text": "a",
+          "startSec": 53.434,
+          "endSec": 53.541
+        },
+        {
+          "text": "two-hundred-dollar",
+          "startSec": 53.541,
+          "endSec": 54.251
+        },
+        {
+          "text": "cart,",
+          "startSec": 54.251,
+          "endSec": 55.124
+        },
+        {
+          "text": "the",
+          "startSec": 55.124,
+          "endSec": 55.297
+        },
+        {
+          "text": "store",
+          "startSec": 55.297,
+          "endSec": 55.693
+        },
+        {
+          "text": "pays",
+          "startSec": 55.693,
+          "endSec": 56.023
+        },
+        {
+          "text": "eight",
+          "startSec": 56.023,
+          "endSec": 56.42
+        },
+        {
+          "text": "extra",
+          "startSec": 56.42,
+          "endSec": 56.901
+        },
+        {
+          "text": "dollars",
+          "startSec": 56.901,
+          "endSec": 57.155
+        },
+        {
+          "text": "in",
+          "startSec": 57.155,
+          "endSec": 57.372
+        },
+        {
+          "text": "fees",
+          "startSec": 57.372,
+          "endSec": 57.701
+        },
+        {
+          "text": "and",
+          "startSec": 57.701,
+          "endSec": 58.351
+        },
+        {
+          "text": "pockets",
+          "startSec": 58.351,
+          "endSec": 58.724
+        },
+        {
+          "text": "forty-two",
+          "startSec": 58.724,
+          "endSec": 59.405
+        },
+        {
+          "text": "extra",
+          "startSec": 59.405,
+          "endSec": 59.712
+        },
+        {
+          "text": "dollars",
+          "startSec": 59.712,
+          "endSec": 59.987
+        },
+        {
+          "text": "in",
+          "startSec": 59.987,
+          "endSec": 60.134
+        },
+        {
+          "text": "revenue.",
+          "startSec": 60.134,
+          "endSec": 61.559
+        },
+        {
+          "text": "The",
+          "startSec": 61.559,
+          "endSec": 61.739
+        },
+        {
+          "text": "zero-percent",
+          "startSec": 61.739,
+          "endSec": 62.459
+        },
+        {
+          "text": "button",
+          "startSec": 62.459,
+          "endSec": 62.871
+        },
+        {
+          "text": "is",
+          "startSec": 62.871,
+          "endSec": 63.103
+        },
+        {
+          "text": "not",
+          "startSec": 63.103,
+          "endSec": 63.352
+        },
+        {
+          "text": "charity.",
+          "startSec": 63.352,
+          "endSec": 64.303
+        },
+        {
+          "text": "It",
+          "startSec": 64.303,
+          "endSec": 64.475
+        },
+        {
+          "text": "is",
+          "startSec": 64.475,
+          "endSec": 64.631
+        },
+        {
+          "text": "a",
+          "startSec": 64.631,
+          "endSec": 64.735
+        },
+        {
+          "text": "paid",
+          "startSec": 64.735,
+          "endSec": 65.156
+        },
+        {
+          "text": "conversion",
+          "startSec": 65.156,
+          "endSec": 65.751
+        },
+        {
+          "text": "machine.",
+          "startSec": 65.751,
+          "endSec": 66.264
+        }
+      ]
+    },
+    {
+      "id": "pb-04-credit-card-cliff",
+      "type": "shot_sequence",
+      "chapter": "04 · THE 22.3% CARD CLIFF",
+      "subPromise": "Why do credit card banks happily give you 15 months at 0% interest?",
+      "subPayoff": "Present bias convinces you Future You will clear the balance before month 16, yet unpaid balances snap to a 22.3% average APR and fuel $1.28 trillion in US card debt.",
+      "musicMood": "tension",
+      "transition": "wipe",
+      "postHoldSec": 1,
+      "voiceSpeed": 1.06,
+      "guidanceScale": 2.2,
+      "voiceInstructions": "Darker investigative tension. Land the 22.3% APR and $1.28 trillion figures with quiet gravity.",
+      "narration": "Buy Now Pay Later is only the appetizer. Credit card banks perfected this math decades earlier with the zero-percent introductory offer. Spend five thousand dollars on a couch or holiday trip today, pay zero interest for fifteen months, and swear you will clear it before the deadline. Today-You genuinely believes Future-You will be disciplined. Every month, though, paying down that balance means giving up cash right now for a reward months away, so you pay the minimum and promise next month will be different. Then month sixteen arrives. According to the Federal Reserve, the average interest rate on credit cards carrying a balance sits at twenty-two point three percent. Across America, total credit card debt has hit a record one point two eight trillion dollars, with the average cardholder owing over six thousand six hundred dollars. Banks do not lose money on fifteen-month zero-percent teasers. They are buying a front-row seat to month sixteen.",
+      "sfxCues": [
+        {
+          "sound": "riser",
+          "atSec": 0.1,
+          "volume": 0.26
+        },
+        {
+          "sound": "shutter",
+          "atSec": 0.35,
+          "volume": 0.25
+        },
+        {
+          "sound": "stamp",
+          "word": "twenty-two",
+          "volume": 0.3
+        },
+        {
+          "sound": "paper",
+          "word": "trillion",
+          "volume": 0.25
+        }
+      ],
+      "shots": [
+        {
+          "atSec": 0,
+          "transition": "cut",
+          "scene": {
+            "id": "pb-04a-dark-photo",
+            "type": "documentary",
+            "mode": "photo_bars",
+            "stage": "dark-ink",
+            "headline": "The 0% Teaser Trap: 15 Months of Calm, Then a 22.3% APR Cliff",
+            "yearPill": "DARK TWIST · MONTH 16",
+            "chartTitle": "CREDIT CARD INTEREST RATE (APR)",
+            "photo": {
+              "src": "projects/economics/present-bias-trap/media/credit-card-payment-terminal-retail-1.jpg",
+              "caption": "RETAIL PAYMENT TERMINAL · INSTANT SWIPE, DELAYED BILL",
+              "credit": "Photo: bellaellaboutique (CC BY-SA 2.0)",
+              "stampText": "0% FOR 15 MONTHS",
+              "stampTone": "forest",
+              "flipStampText": "22.3% APR SNAP",
+              "flipStampWord": "sixteen"
+            },
+            "bars": [
+              {
+                "label": "MONTHS 1 TO 15",
+                "sublabel": "INTRO TEASER RATE",
+                "value": 0.8,
+                "displayValue": "0.0%",
+                "tone": "forest",
+                "word": "fifteen"
+              },
+              {
+                "label": "MONTH 16+ SNAP",
+                "sublabel": "US FED AVERAGE APR",
+                "value": 22.3,
+                "displayValue": "22.3%",
+                "badge": "INTEREST CLIFF",
+                "tone": "danger",
+                "word": "twenty-two"
+              }
+            ],
+            "source": "Federal Reserve Board Consumer Credit Release G.19 (Q4 2025 – 2026)",
+            "takeaway": "Today-You swears Future-You will pay it off by Month 15 — banks bet on Month 16",
+            "takeawayTone": "danger"
+          }
+        },
+        {
+          "word": "Federal",
+          "transition": "fade",
+          "scene": {
+            "id": "pb-04b-dark-filing",
+            "type": "documentary",
+            "mode": "primary_filing",
+            "stage": "dark-ink",
+            "headline": "Federal Reserve Ledger: $1.28 Trillion in US Credit Card Balances",
+            "yearPill": "PRIMARY FILING · FED G.19",
+            "filing": {
+              "agency": "FEDERAL RESERVE BOARD & NY FED",
+              "formBadge": "G.19 / HHDC",
+              "entity": "US REVOLVING CREDIT CARD DEBT",
+              "filingDate": "2025–2026 DATA",
+              "sectionTitle": "Aggregate Balances & Interest Rates",
+              "footnote": "Federal Reserve Bank of New York Household Debt Report & Fed Board G.19 Commercial Bank APRs.",
+              "rows": [
+                {
+                  "label": "Average APR on Interest-Accruing Accounts",
+                  "value": "22.3%",
+                  "note": "Up ~5 pts since 2019",
+                  "highlightTone": "danger",
+                  "word": "twenty-two"
+                },
+                {
+                  "label": "Total US Credit Card Balances",
+                  "value": "$1.28T",
+                  "note": "All-time nominal high",
+                  "highlightTone": "danger",
+                  "word": "trillion"
+                },
+                {
+                  "label": "Average Balance Per US Cardholder",
+                  "value": "$6,659",
+                  "note": "~$1,485/yr at 22.3% APR",
+                  "highlightTone": "yellow",
+                  "word": "six"
+                }
+              ]
+            },
+            "rightStack": {
+              "kicker": "THE TEASER BET",
+              "heroTopValue": "$1.28T",
+              "heroTopSub": "US CREDIT CARD BALANCES",
+              "heroMidKicker": "AVERAGE APR",
+              "heroMidValue": "22.3%",
+              "heroMidSub": "COMPOUNDING DAILY",
+              "heroMidRatio": 0.78,
+              "heroMidWord": "trillion",
+              "splitTopValue": "$1,485",
+              "splitTopLabel": "ANNUAL INTEREST ON $6,659",
+              "splitBottomLabel": "0% PROMISE AT SIGN-UP",
+              "splitTopPct": 72,
+              "splitFooter": "Teaser rates monetize over-optimism about Future You",
+              "splitWord": "sixteen"
+            },
+            "source": "Federal Reserve Board G.19; Federal Reserve Bank of New York; Experian (2026)",
+            "takeaway": "0% promos are customer acquisition tools engineered around present bias",
+            "takeawayTone": "danger"
+          }
+        }
+      ],
+      "audioFile": "projects/economics/present-bias-trap/audio/pb-04-credit-card-cliff.mp3",
+      "durationSec": 63.52,
+      "wordTimings": [
+        {
+          "text": "Buy",
+          "startSec": 0,
+          "endSec": 0.302
+        },
+        {
+          "text": "Now",
+          "startSec": 0.302,
+          "endSec": 0.543
+        },
+        {
+          "text": "Pay",
+          "startSec": 0.543,
+          "endSec": 0.784
+        },
+        {
+          "text": "Later",
+          "startSec": 0.784,
+          "endSec": 1.104
+        },
+        {
+          "text": "is",
+          "startSec": 1.104,
+          "endSec": 1.306
+        },
+        {
+          "text": "only",
+          "startSec": 1.306,
+          "endSec": 1.529
+        },
+        {
+          "text": "the",
+          "startSec": 1.529,
+          "endSec": 1.736
+        },
+        {
+          "text": "appetizer.",
+          "startSec": 1.736,
+          "endSec": 3.044
+        },
+        {
+          "text": "Credit",
+          "startSec": 3.044,
+          "endSec": 3.307
+        },
+        {
+          "text": "card",
+          "startSec": 3.307,
+          "endSec": 3.593
+        },
+        {
+          "text": "banks",
+          "startSec": 3.593,
+          "endSec": 3.923
+        },
+        {
+          "text": "perfected",
+          "startSec": 3.923,
+          "endSec": 4.374
+        },
+        {
+          "text": "this",
+          "startSec": 4.374,
+          "endSec": 4.557
+        },
+        {
+          "text": "math",
+          "startSec": 4.557,
+          "endSec": 4.991
+        },
+        {
+          "text": "decades",
+          "startSec": 4.991,
+          "endSec": 5.665
+        },
+        {
+          "text": "earlier",
+          "startSec": 5.665,
+          "endSec": 6.179
+        },
+        {
+          "text": "with",
+          "startSec": 6.179,
+          "endSec": 6.572
+        },
+        {
+          "text": "the",
+          "startSec": 6.572,
+          "endSec": 6.687
+        },
+        {
+          "text": "zero-percent",
+          "startSec": 6.687,
+          "endSec": 7.454
+        },
+        {
+          "text": "introductory",
+          "startSec": 7.454,
+          "endSec": 8.065
+        },
+        {
+          "text": "offer.",
+          "startSec": 8.065,
+          "endSec": 9.238
+        },
+        {
+          "text": "Spend",
+          "startSec": 9.238,
+          "endSec": 9.512
+        },
+        {
+          "text": "five",
+          "startSec": 9.512,
+          "endSec": 9.886
+        },
+        {
+          "text": "thousand",
+          "startSec": 9.886,
+          "endSec": 10.248
+        },
+        {
+          "text": "dollars",
+          "startSec": 10.248,
+          "endSec": 10.558
+        },
+        {
+          "text": "on",
+          "startSec": 10.558,
+          "endSec": 10.726
+        },
+        {
+          "text": "a",
+          "startSec": 10.726,
+          "endSec": 10.831
+        },
+        {
+          "text": "couch",
+          "startSec": 10.831,
+          "endSec": 11.166
+        },
+        {
+          "text": "or",
+          "startSec": 11.166,
+          "endSec": 11.369
+        },
+        {
+          "text": "holiday",
+          "startSec": 11.369,
+          "endSec": 11.755
+        },
+        {
+          "text": "trip",
+          "startSec": 11.755,
+          "endSec": 12.046
+        },
+        {
+          "text": "today,",
+          "startSec": 12.046,
+          "endSec": 13.01
+        },
+        {
+          "text": "pay",
+          "startSec": 13.01,
+          "endSec": 13.364
+        },
+        {
+          "text": "zero",
+          "startSec": 13.364,
+          "endSec": 13.774
+        },
+        {
+          "text": "interest",
+          "startSec": 13.774,
+          "endSec": 14.171
+        },
+        {
+          "text": "for",
+          "startSec": 14.171,
+          "endSec": 14.372
+        },
+        {
+          "text": "fifteen",
+          "startSec": 14.372,
+          "endSec": 14.822
+        },
+        {
+          "text": "months,",
+          "startSec": 14.822,
+          "endSec": 15.356
+        },
+        {
+          "text": "and",
+          "startSec": 15.356,
+          "endSec": 15.845
+        },
+        {
+          "text": "swear",
+          "startSec": 15.845,
+          "endSec": 16.245
+        },
+        {
+          "text": "you",
+          "startSec": 16.245,
+          "endSec": 16.372
+        },
+        {
+          "text": "will",
+          "startSec": 16.372,
+          "endSec": 16.549
+        },
+        {
+          "text": "clear",
+          "startSec": 16.549,
+          "endSec": 16.779
+        },
+        {
+          "text": "it",
+          "startSec": 16.779,
+          "endSec": 16.964
+        },
+        {
+          "text": "before",
+          "startSec": 16.964,
+          "endSec": 17.265
+        },
+        {
+          "text": "the",
+          "startSec": 17.265,
+          "endSec": 17.408
+        },
+        {
+          "text": "deadline.",
+          "startSec": 17.408,
+          "endSec": 18.663
+        },
+        {
+          "text": "Today-You",
+          "startSec": 18.663,
+          "endSec": 19.395
+        },
+        {
+          "text": "genuinely",
+          "startSec": 19.395,
+          "endSec": 19.9
+        },
+        {
+          "text": "believes",
+          "startSec": 19.9,
+          "endSec": 20.56
+        },
+        {
+          "text": "Future-You",
+          "startSec": 20.56,
+          "endSec": 21.585
+        },
+        {
+          "text": "will",
+          "startSec": 21.585,
+          "endSec": 21.7
+        },
+        {
+          "text": "be",
+          "startSec": 21.7,
+          "endSec": 21.926
+        },
+        {
+          "text": "disciplined.",
+          "startSec": 21.926,
+          "endSec": 23.478
+        },
+        {
+          "text": "Every",
+          "startSec": 23.478,
+          "endSec": 23.785
+        },
+        {
+          "text": "month,",
+          "startSec": 23.785,
+          "endSec": 24.075
+        },
+        {
+          "text": "though,",
+          "startSec": 24.075,
+          "endSec": 24.528
+        },
+        {
+          "text": "paying",
+          "startSec": 24.528,
+          "endSec": 24.96
+        },
+        {
+          "text": "down",
+          "startSec": 24.96,
+          "endSec": 25.208
+        },
+        {
+          "text": "that",
+          "startSec": 25.208,
+          "endSec": 25.397
+        },
+        {
+          "text": "balance",
+          "startSec": 25.397,
+          "endSec": 25.783
+        },
+        {
+          "text": "means",
+          "startSec": 25.783,
+          "endSec": 26.137
+        },
+        {
+          "text": "giving",
+          "startSec": 26.137,
+          "endSec": 26.415
+        },
+        {
+          "text": "up",
+          "startSec": 26.415,
+          "endSec": 26.624
+        },
+        {
+          "text": "cash",
+          "startSec": 26.624,
+          "endSec": 26.988
+        },
+        {
+          "text": "right",
+          "startSec": 26.988,
+          "endSec": 27.295
+        },
+        {
+          "text": "now",
+          "startSec": 27.295,
+          "endSec": 27.683
+        },
+        {
+          "text": "for",
+          "startSec": 27.683,
+          "endSec": 28.139
+        },
+        {
+          "text": "a",
+          "startSec": 28.139,
+          "endSec": 28.249
+        },
+        {
+          "text": "reward",
+          "startSec": 28.249,
+          "endSec": 28.717
+        },
+        {
+          "text": "months",
+          "startSec": 28.717,
+          "endSec": 29.143
+        },
+        {
+          "text": "away,",
+          "startSec": 29.143,
+          "endSec": 30.194
+        },
+        {
+          "text": "so",
+          "startSec": 30.194,
+          "endSec": 30.376
+        },
+        {
+          "text": "you",
+          "startSec": 30.376,
+          "endSec": 30.534
+        },
+        {
+          "text": "pay",
+          "startSec": 30.534,
+          "endSec": 30.795
+        },
+        {
+          "text": "the",
+          "startSec": 30.795,
+          "endSec": 30.909
+        },
+        {
+          "text": "minimum",
+          "startSec": 30.909,
+          "endSec": 31.292
+        },
+        {
+          "text": "and",
+          "startSec": 31.292,
+          "endSec": 31.81
+        },
+        {
+          "text": "promise",
+          "startSec": 31.81,
+          "endSec": 32.164
+        },
+        {
+          "text": "next",
+          "startSec": 32.164,
+          "endSec": 32.464
+        },
+        {
+          "text": "month",
+          "startSec": 32.464,
+          "endSec": 32.744
+        },
+        {
+          "text": "will",
+          "startSec": 32.744,
+          "endSec": 32.961
+        },
+        {
+          "text": "be",
+          "startSec": 32.961,
+          "endSec": 33.11
+        },
+        {
+          "text": "different.",
+          "startSec": 33.11,
+          "endSec": 34.489
+        },
+        {
+          "text": "Then",
+          "startSec": 34.489,
+          "endSec": 34.747
+        },
+        {
+          "text": "month",
+          "startSec": 34.747,
+          "endSec": 35.178
+        },
+        {
+          "text": "sixteen",
+          "startSec": 35.178,
+          "endSec": 35.726
+        },
+        {
+          "text": "arrives.",
+          "startSec": 35.726,
+          "endSec": 37.08
+        },
+        {
+          "text": "According",
+          "startSec": 37.08,
+          "endSec": 37.451
+        },
+        {
+          "text": "to",
+          "startSec": 37.451,
+          "endSec": 37.627
+        },
+        {
+          "text": "the",
+          "startSec": 37.627,
+          "endSec": 37.689
+        },
+        {
+          "text": "Federal",
+          "startSec": 37.689,
+          "endSec": 38.036
+        },
+        {
+          "text": "Reserve,",
+          "startSec": 38.036,
+          "endSec": 38.777
+        },
+        {
+          "text": "the",
+          "startSec": 38.777,
+          "endSec": 38.94
+        },
+        {
+          "text": "average",
+          "startSec": 38.94,
+          "endSec": 39.277
+        },
+        {
+          "text": "interest",
+          "startSec": 39.277,
+          "endSec": 39.698
+        },
+        {
+          "text": "rate",
+          "startSec": 39.698,
+          "endSec": 39.874
+        },
+        {
+          "text": "on",
+          "startSec": 39.874,
+          "endSec": 40.076
+        },
+        {
+          "text": "credit",
+          "startSec": 40.076,
+          "endSec": 40.345
+        },
+        {
+          "text": "cards",
+          "startSec": 40.345,
+          "endSec": 40.752
+        },
+        {
+          "text": "carrying",
+          "startSec": 40.752,
+          "endSec": 41.135
+        },
+        {
+          "text": "a",
+          "startSec": 41.135,
+          "endSec": 41.303
+        },
+        {
+          "text": "balance",
+          "startSec": 41.303,
+          "endSec": 41.625
+        },
+        {
+          "text": "sits",
+          "startSec": 41.625,
+          "endSec": 42.147
+        },
+        {
+          "text": "at",
+          "startSec": 42.147,
+          "endSec": 42.376
+        },
+        {
+          "text": "twenty-two",
+          "startSec": 42.376,
+          "endSec": 42.981
+        },
+        {
+          "text": "point",
+          "startSec": 42.981,
+          "endSec": 43.211
+        },
+        {
+          "text": "three",
+          "startSec": 43.211,
+          "endSec": 43.609
+        },
+        {
+          "text": "percent.",
+          "startSec": 43.609,
+          "endSec": 45.011
+        },
+        {
+          "text": "Across",
+          "startSec": 45.011,
+          "endSec": 45.336
+        },
+        {
+          "text": "America,",
+          "startSec": 45.336,
+          "endSec": 46.186
+        },
+        {
+          "text": "total",
+          "startSec": 46.186,
+          "endSec": 46.542
+        },
+        {
+          "text": "credit",
+          "startSec": 46.542,
+          "endSec": 46.829
+        },
+        {
+          "text": "card",
+          "startSec": 46.829,
+          "endSec": 47.147
+        },
+        {
+          "text": "debt",
+          "startSec": 47.147,
+          "endSec": 47.437
+        },
+        {
+          "text": "has",
+          "startSec": 47.437,
+          "endSec": 47.612
+        },
+        {
+          "text": "hit",
+          "startSec": 47.612,
+          "endSec": 47.768
+        },
+        {
+          "text": "a",
+          "startSec": 47.768,
+          "endSec": 47.89
+        },
+        {
+          "text": "record",
+          "startSec": 47.89,
+          "endSec": 48.306
+        },
+        {
+          "text": "one",
+          "startSec": 48.306,
+          "endSec": 48.909
+        },
+        {
+          "text": "point",
+          "startSec": 48.909,
+          "endSec": 49.155
+        },
+        {
+          "text": "two",
+          "startSec": 49.155,
+          "endSec": 49.51
+        },
+        {
+          "text": "eight",
+          "startSec": 49.51,
+          "endSec": 49.812
+        },
+        {
+          "text": "trillion",
+          "startSec": 49.812,
+          "endSec": 50.356
+        },
+        {
+          "text": "dollars,",
+          "startSec": 50.356,
+          "endSec": 51.369
+        },
+        {
+          "text": "with",
+          "startSec": 51.369,
+          "endSec": 51.522
+        },
+        {
+          "text": "the",
+          "startSec": 51.522,
+          "endSec": 51.615
+        },
+        {
+          "text": "average",
+          "startSec": 51.615,
+          "endSec": 52.011
+        },
+        {
+          "text": "cardholder",
+          "startSec": 52.011,
+          "endSec": 52.652
+        },
+        {
+          "text": "owing",
+          "startSec": 52.652,
+          "endSec": 52.981
+        },
+        {
+          "text": "over",
+          "startSec": 52.981,
+          "endSec": 53.244
+        },
+        {
+          "text": "six",
+          "startSec": 53.244,
+          "endSec": 53.555
+        },
+        {
+          "text": "thousand",
+          "startSec": 53.555,
+          "endSec": 53.973
+        },
+        {
+          "text": "six",
+          "startSec": 53.973,
+          "endSec": 54.331
+        },
+        {
+          "text": "hundred",
+          "startSec": 54.331,
+          "endSec": 54.698
+        },
+        {
+          "text": "dollars.",
+          "startSec": 54.698,
+          "endSec": 55.997
+        },
+        {
+          "text": "Banks",
+          "startSec": 55.997,
+          "endSec": 56.288
+        },
+        {
+          "text": "do",
+          "startSec": 56.288,
+          "endSec": 56.476
+        },
+        {
+          "text": "not",
+          "startSec": 56.476,
+          "endSec": 56.686
+        },
+        {
+          "text": "lose",
+          "startSec": 56.686,
+          "endSec": 56.939
+        },
+        {
+          "text": "money",
+          "startSec": 56.939,
+          "endSec": 57.198
+        },
+        {
+          "text": "on",
+          "startSec": 57.198,
+          "endSec": 57.388
+        },
+        {
+          "text": "fifteen-month",
+          "startSec": 57.388,
+          "endSec": 58.117
+        },
+        {
+          "text": "zero-percent",
+          "startSec": 58.117,
+          "endSec": 58.816
+        },
+        {
+          "text": "teasers.",
+          "startSec": 58.816,
+          "endSec": 60.229
+        },
+        {
+          "text": "They",
+          "startSec": 60.229,
+          "endSec": 60.383
+        },
+        {
+          "text": "are",
+          "startSec": 60.383,
+          "endSec": 60.54
+        },
+        {
+          "text": "buying",
+          "startSec": 60.54,
+          "endSec": 60.814
+        },
+        {
+          "text": "a",
+          "startSec": 60.814,
+          "endSec": 60.959
+        },
+        {
+          "text": "front-row",
+          "startSec": 60.959,
+          "endSec": 61.483
+        },
+        {
+          "text": "seat",
+          "startSec": 61.483,
+          "endSec": 61.755
+        },
+        {
+          "text": "to",
+          "startSec": 61.755,
+          "endSec": 62.057
+        },
+        {
+          "text": "month",
+          "startSec": 62.057,
+          "endSec": 62.386
+        },
+        {
+          "text": "sixteen.",
+          "startSec": 62.386,
+          "endSec": 63.019
+        }
+      ]
+    },
+    {
+      "id": "pb-05-subscription-friction",
+      "type": "shot_sequence",
+      "chapter": "05 · PAYING NOT TO CANCEL",
+      "subPromise": "Why do people keep paying for gyms and apps months after they stop using them?",
+      "subPayoff": "Canceling costs effort today for a savings payoff next month, so tiny friction makes gym members pay $17 per visit and delay canceling by 2.31 months.",
+      "musicMood": "tension",
+      "transition": "wipe",
+      "postHoldSec": 1,
+      "voiceSpeed": 1.06,
+      "guidanceScale": 2.2,
+      "voiceInstructions": "Crisp storytelling cadence. Deliver DellaVigna and Malmendier's gym numbers with dry wit.",
+      "narration": "Present bias does not just make you buy too early. It makes you cancel way too late. In a landmark American Economic Review study, economists Stefano DellaVigna and Ulrike Malmendier tracked seven thousand seven hundred and fifty-two members at three US health clubs. Members on flat-rate plans costing over seventy dollars a month went an average of just four point three times per month — paying over seventeen dollars per workout at clubs where a pay-per-visit pass cost ten dollars. Over their membership, they overpaid by roughly six hundred dollars. Even wilder was what happened after they quit going. To cancel, members simply had to drop off a note or mail a letter. Because that tiny chore happens today while saving seventy dollars happens next month, members delayed an average of two point three one months after their last visit, burning one hundred and eighty-seven dollars on an empty treadmill.",
+      "sfxCues": [
+        {
+          "sound": "shutter",
+          "atSec": 0.25,
+          "volume": 0.25
+        },
+        {
+          "sound": "paper",
+          "word": "study",
+          "volume": 0.26
+        },
+        {
+          "sound": "marker",
+          "word": "seventeen",
+          "volume": 0.25
+        },
+        {
+          "sound": "stamp",
+          "word": "eighty-seven",
+          "volume": 0.28
+        }
+      ],
+      "shots": [
+        {
+          "atSec": 0,
+          "transition": "cut",
+          "scene": {
+            "id": "pb-05a-photo-timeline",
+            "type": "documentary",
+            "mode": "photo_timeline",
+            "headline": "The Anatomy of an Auto-Renewing Gym Membership (7,752 US Members)",
+            "yearPill": "SUBSCRIPTION FRICTION",
+            "photo": {
+              "src": "projects/economics/present-bias-trap/media/fitness-gym-treadmills-workout-club-2.jpg",
+              "caption": "EMPTY GYM FLOOR · AUTO-RENEWAL PROFIT MODEL",
+              "credit": "Photo: deanetr (CC BY 2.0)",
+              "stampText": "$70/MO AUTO-RENEW",
+              "stampTone": "brass",
+              "flipStampText": "+$187 WASTED",
+              "flipStampWord": "eighty-seven"
+            },
+            "timelineNodes": [
+              {
+                "label": "MO 1 · JOIN",
+                "sub": "Plans 9.5/mo",
+                "locked": false
+              },
+              {
+                "label": "MO 3 · DRIFT",
+                "sub": "$17/visit",
+                "locked": true
+              },
+              {
+                "label": "MO 5 · QUIT",
+                "sub": "Last visit",
+                "locked": true
+              },
+              {
+                "label": "MO 7.3 · END",
+                "sub": "+$187 wasted",
+                "locked": true
+              }
+            ],
+            "penaltyCallout": {
+              "kicker": "THE CANCEL FRICTION TAX",
+              "headline": "2.31 MONTHS DELAYED",
+              "sub": "Effort today (10 mins) loses to $70 saved next month",
+              "word": "two"
+            },
+            "source": "DellaVigna & Malmendier (2006), American Economic Review, Vol. 96 No. 3",
+            "takeaway": "Adding 10 minutes of cancel friction turns present bias into months of free revenue",
+            "takeawayTone": "danger"
+          }
+        },
+        {
+          "word": "seventeen",
+          "transition": "fade",
+          "scene": {
+            "id": "pb-05b-filing",
+            "type": "documentary",
+            "mode": "primary_filing",
+            "headline": "American Economic Review: 'Paying Not to Go to the Gym' (2006)",
+            "yearPill": "PRIMARY STUDY · AER",
+            "filing": {
+              "agency": "AMERICAN ECONOMIC REVIEW · VOL. 96",
+              "formBadge": "PEER REVIEW",
+              "entity": "DELLAVIGNA & MALMENDIER (3 US CLUBS)",
+              "filingDate": "7,752 MEMBERS · 3 YRS",
+              "sectionTitle": "Flat-Rate Contract vs. Pay-Per-Visit Reality",
+              "footnote": "Members on auto-renewing monthly plans were 17% more likely to stay enrolled after 14 months than annual members.",
+              "rows": [
+                {
+                  "label": "Flat Monthly Contract Price",
+                  "value": "$70+/mo",
+                  "note": "Auto-renews until canceled",
+                  "word": "seventy"
+                },
+                {
+                  "label": "Actual Attendance & Implied Cost",
+                  "value": "$17/visit",
+                  "note": "4.3 visits/mo vs $10 day pass",
+                  "highlightTone": "yellow",
+                  "word": "seventeen"
+                },
+                {
+                  "label": "Average Overpayment Over Membership",
+                  "value": "$600",
+                  "note": "Compared to 10-visit pass",
+                  "highlightTone": "danger",
+                  "word": "six"
+                },
+                {
+                  "label": "Avg Cancel Delay After Final Visit",
+                  "value": "2.31 mos",
+                  "note": "$187 paid after quitting",
+                  "highlightTone": "danger",
+                  "word": "eighty-seven"
+                }
+              ]
+            },
+            "rightStack": {
+              "kicker": "FRICTION ECONOMICS",
+              "heroTopValue": "$17",
+              "heroTopSub": "ACTUAL COST PER VISIT",
+              "heroMidKicker": "PAY-PER-VISIT PASS",
+              "heroMidValue": "$10",
+              "heroMidSub": "70% CHEAPER PER WORKOUT",
+              "heroMidRatio": 0.59,
+              "heroMidWord": "ten",
+              "splitTopValue": "2.31 MOS",
+              "splitTopLabel": "PROCRASTINATION GAP",
+              "splitBottomLabel": "10-MIN CANCEL LETTER",
+              "splitTopPct": 78,
+              "splitFooter": "Same math powers streaming trials & app subscriptions",
+              "splitWord": "treadmill"
+            },
+            "source": "DellaVigna & Malmendier (2006), Paying Not to Go to the Gym, AER 96(3)",
+            "takeaway": "Every 'free trial' that requires canceling later bets on the exact same 2.3-month delay",
+            "takeawayTone": "danger"
+          }
+        }
+      ],
+      "audioFile": "projects/economics/present-bias-trap/audio/pb-05-subscription-friction.mp3",
+      "durationSec": 59.15,
+      "wordTimings": [
+        {
+          "text": "Present",
+          "startSec": 0,
+          "endSec": 0.355
+        },
+        {
+          "text": "bias",
+          "startSec": 0.355,
+          "endSec": 0.649
+        },
+        {
+          "text": "does",
+          "startSec": 0.649,
+          "endSec": 0.845
+        },
+        {
+          "text": "not",
+          "startSec": 0.845,
+          "endSec": 1.057
+        },
+        {
+          "text": "just",
+          "startSec": 1.057,
+          "endSec": 1.217
+        },
+        {
+          "text": "make",
+          "startSec": 1.217,
+          "endSec": 1.399
+        },
+        {
+          "text": "you",
+          "startSec": 1.399,
+          "endSec": 1.552
+        },
+        {
+          "text": "buy",
+          "startSec": 1.552,
+          "endSec": 1.795
+        },
+        {
+          "text": "too",
+          "startSec": 1.795,
+          "endSec": 1.982
+        },
+        {
+          "text": "early.",
+          "startSec": 1.982,
+          "endSec": 2.78
+        },
+        {
+          "text": "It",
+          "startSec": 2.78,
+          "endSec": 2.958
+        },
+        {
+          "text": "makes",
+          "startSec": 2.958,
+          "endSec": 3.165
+        },
+        {
+          "text": "you",
+          "startSec": 3.165,
+          "endSec": 3.35
+        },
+        {
+          "text": "cancel",
+          "startSec": 3.35,
+          "endSec": 3.913
+        },
+        {
+          "text": "way",
+          "startSec": 3.913,
+          "endSec": 4.274
+        },
+        {
+          "text": "too",
+          "startSec": 4.274,
+          "endSec": 4.517
+        },
+        {
+          "text": "late.",
+          "startSec": 4.517,
+          "endSec": 5.356
+        },
+        {
+          "text": "In",
+          "startSec": 5.356,
+          "endSec": 5.512
+        },
+        {
+          "text": "a",
+          "startSec": 5.512,
+          "endSec": 5.626
+        },
+        {
+          "text": "landmark",
+          "startSec": 5.626,
+          "endSec": 6.165
+        },
+        {
+          "text": "American",
+          "startSec": 6.165,
+          "endSec": 6.62
+        },
+        {
+          "text": "Economic",
+          "startSec": 6.62,
+          "endSec": 7.139
+        },
+        {
+          "text": "Review",
+          "startSec": 7.139,
+          "endSec": 7.544
+        },
+        {
+          "text": "study,",
+          "startSec": 7.544,
+          "endSec": 8.513
+        },
+        {
+          "text": "economists",
+          "startSec": 8.513,
+          "endSec": 8.972
+        },
+        {
+          "text": "Stefano",
+          "startSec": 8.972,
+          "endSec": 9.645
+        },
+        {
+          "text": "DellaVigna",
+          "startSec": 9.645,
+          "endSec": 10.315
+        },
+        {
+          "text": "and",
+          "startSec": 10.315,
+          "endSec": 10.901
+        },
+        {
+          "text": "Ulrike",
+          "startSec": 10.901,
+          "endSec": 11.363
+        },
+        {
+          "text": "Malmendier",
+          "startSec": 11.363,
+          "endSec": 12.065
+        },
+        {
+          "text": "tracked",
+          "startSec": 12.065,
+          "endSec": 12.832
+        },
+        {
+          "text": "seven",
+          "startSec": 12.832,
+          "endSec": 13.136
+        },
+        {
+          "text": "thousand",
+          "startSec": 13.136,
+          "endSec": 13.603
+        },
+        {
+          "text": "seven",
+          "startSec": 13.603,
+          "endSec": 13.925
+        },
+        {
+          "text": "hundred",
+          "startSec": 13.925,
+          "endSec": 14.217
+        },
+        {
+          "text": "and",
+          "startSec": 14.217,
+          "endSec": 14.374
+        },
+        {
+          "text": "fifty-two",
+          "startSec": 14.374,
+          "endSec": 14.909
+        },
+        {
+          "text": "members",
+          "startSec": 14.909,
+          "endSec": 15.27
+        },
+        {
+          "text": "at",
+          "startSec": 15.27,
+          "endSec": 15.8
+        },
+        {
+          "text": "three",
+          "startSec": 15.8,
+          "endSec": 16.242
+        },
+        {
+          "text": "US",
+          "startSec": 16.242,
+          "endSec": 16.627
+        },
+        {
+          "text": "health",
+          "startSec": 16.627,
+          "endSec": 17.001
+        },
+        {
+          "text": "clubs.",
+          "startSec": 17.001,
+          "endSec": 17.978
+        },
+        {
+          "text": "Members",
+          "startSec": 17.978,
+          "endSec": 18.278
+        },
+        {
+          "text": "on",
+          "startSec": 18.278,
+          "endSec": 18.5
+        },
+        {
+          "text": "flat-rate",
+          "startSec": 18.5,
+          "endSec": 19.007
+        },
+        {
+          "text": "plans",
+          "startSec": 19.007,
+          "endSec": 19.413
+        },
+        {
+          "text": "costing",
+          "startSec": 19.413,
+          "endSec": 19.819
+        },
+        {
+          "text": "over",
+          "startSec": 19.819,
+          "endSec": 20.068
+        },
+        {
+          "text": "seventy",
+          "startSec": 20.068,
+          "endSec": 20.45
+        },
+        {
+          "text": "dollars",
+          "startSec": 20.45,
+          "endSec": 20.729
+        },
+        {
+          "text": "a",
+          "startSec": 20.729,
+          "endSec": 20.878
+        },
+        {
+          "text": "month",
+          "startSec": 20.878,
+          "endSec": 21.291
+        },
+        {
+          "text": "went",
+          "startSec": 21.291,
+          "endSec": 21.712
+        },
+        {
+          "text": "an",
+          "startSec": 21.712,
+          "endSec": 21.85
+        },
+        {
+          "text": "average",
+          "startSec": 21.85,
+          "endSec": 22.204
+        },
+        {
+          "text": "of",
+          "startSec": 22.204,
+          "endSec": 22.644
+        },
+        {
+          "text": "just",
+          "startSec": 22.644,
+          "endSec": 22.863
+        },
+        {
+          "text": "four",
+          "startSec": 22.863,
+          "endSec": 23.17
+        },
+        {
+          "text": "point",
+          "startSec": 23.17,
+          "endSec": 23.459
+        },
+        {
+          "text": "three",
+          "startSec": 23.459,
+          "endSec": 23.77
+        },
+        {
+          "text": "times",
+          "startSec": 23.77,
+          "endSec": 24.127
+        },
+        {
+          "text": "per",
+          "startSec": 24.127,
+          "endSec": 24.382
+        },
+        {
+          "text": "month",
+          "startSec": 24.382,
+          "endSec": 24.689
+        },
+        {
+          "text": "—",
+          "startSec": 24.689,
+          "endSec": 25.109
+        },
+        {
+          "text": "paying",
+          "startSec": 25.109,
+          "endSec": 25.362
+        },
+        {
+          "text": "over",
+          "startSec": 25.362,
+          "endSec": 25.639
+        },
+        {
+          "text": "seventeen",
+          "startSec": 25.639,
+          "endSec": 26.204
+        },
+        {
+          "text": "dollars",
+          "startSec": 26.204,
+          "endSec": 26.504
+        },
+        {
+          "text": "per",
+          "startSec": 26.504,
+          "endSec": 26.762
+        },
+        {
+          "text": "workout",
+          "startSec": 26.762,
+          "endSec": 27.221
+        },
+        {
+          "text": "at",
+          "startSec": 27.221,
+          "endSec": 27.761
+        },
+        {
+          "text": "clubs",
+          "startSec": 27.761,
+          "endSec": 28.087
+        },
+        {
+          "text": "where",
+          "startSec": 28.087,
+          "endSec": 28.309
+        },
+        {
+          "text": "a",
+          "startSec": 28.309,
+          "endSec": 28.418
+        },
+        {
+          "text": "pay-per-visit",
+          "startSec": 28.418,
+          "endSec": 29.135
+        },
+        {
+          "text": "pass",
+          "startSec": 29.135,
+          "endSec": 29.458
+        },
+        {
+          "text": "cost",
+          "startSec": 29.458,
+          "endSec": 29.84
+        },
+        {
+          "text": "ten",
+          "startSec": 29.84,
+          "endSec": 30.143
+        },
+        {
+          "text": "dollars.",
+          "startSec": 30.143,
+          "endSec": 31.48
+        },
+        {
+          "text": "Over",
+          "startSec": 31.48,
+          "endSec": 31.727
+        },
+        {
+          "text": "their",
+          "startSec": 31.727,
+          "endSec": 31.908
+        },
+        {
+          "text": "membership,",
+          "startSec": 31.908,
+          "endSec": 32.718
+        },
+        {
+          "text": "they",
+          "startSec": 32.718,
+          "endSec": 32.881
+        },
+        {
+          "text": "overpaid",
+          "startSec": 32.881,
+          "endSec": 33.54
+        },
+        {
+          "text": "by",
+          "startSec": 33.54,
+          "endSec": 33.786
+        },
+        {
+          "text": "roughly",
+          "startSec": 33.786,
+          "endSec": 34.16
+        },
+        {
+          "text": "six",
+          "startSec": 34.16,
+          "endSec": 34.54
+        },
+        {
+          "text": "hundred",
+          "startSec": 34.54,
+          "endSec": 34.905
+        },
+        {
+          "text": "dollars.",
+          "startSec": 34.905,
+          "endSec": 35.924
+        },
+        {
+          "text": "Even",
+          "startSec": 35.924,
+          "endSec": 36.187
+        },
+        {
+          "text": "wilder",
+          "startSec": 36.187,
+          "endSec": 36.728
+        },
+        {
+          "text": "was",
+          "startSec": 36.728,
+          "endSec": 37.031
+        },
+        {
+          "text": "what",
+          "startSec": 37.031,
+          "endSec": 37.18
+        },
+        {
+          "text": "happened",
+          "startSec": 37.18,
+          "endSec": 37.601
+        },
+        {
+          "text": "after",
+          "startSec": 37.601,
+          "endSec": 38.007
+        },
+        {
+          "text": "they",
+          "startSec": 38.007,
+          "endSec": 38.201
+        },
+        {
+          "text": "quit",
+          "startSec": 38.201,
+          "endSec": 38.491
+        },
+        {
+          "text": "going.",
+          "startSec": 38.491,
+          "endSec": 39.542
+        },
+        {
+          "text": "To",
+          "startSec": 39.542,
+          "endSec": 39.698
+        },
+        {
+          "text": "cancel,",
+          "startSec": 39.698,
+          "endSec": 40.371
+        },
+        {
+          "text": "members",
+          "startSec": 40.371,
+          "endSec": 40.752
+        },
+        {
+          "text": "simply",
+          "startSec": 40.752,
+          "endSec": 41.102
+        },
+        {
+          "text": "had",
+          "startSec": 41.102,
+          "endSec": 41.288
+        },
+        {
+          "text": "to",
+          "startSec": 41.288,
+          "endSec": 41.448
+        },
+        {
+          "text": "drop",
+          "startSec": 41.448,
+          "endSec": 41.653
+        },
+        {
+          "text": "off",
+          "startSec": 41.653,
+          "endSec": 41.793
+        },
+        {
+          "text": "a",
+          "startSec": 41.793,
+          "endSec": 41.914
+        },
+        {
+          "text": "note",
+          "startSec": 41.914,
+          "endSec": 42.26
+        },
+        {
+          "text": "or",
+          "startSec": 42.26,
+          "endSec": 42.499
+        },
+        {
+          "text": "mail",
+          "startSec": 42.499,
+          "endSec": 42.721
+        },
+        {
+          "text": "a",
+          "startSec": 42.721,
+          "endSec": 42.846
+        },
+        {
+          "text": "letter.",
+          "startSec": 42.846,
+          "endSec": 43.851
+        },
+        {
+          "text": "Because",
+          "startSec": 43.851,
+          "endSec": 44.134
+        },
+        {
+          "text": "that",
+          "startSec": 44.134,
+          "endSec": 44.366
+        },
+        {
+          "text": "tiny",
+          "startSec": 44.366,
+          "endSec": 44.815
+        },
+        {
+          "text": "chore",
+          "startSec": 44.815,
+          "endSec": 45.251
+        },
+        {
+          "text": "happens",
+          "startSec": 45.251,
+          "endSec": 45.611
+        },
+        {
+          "text": "today",
+          "startSec": 45.611,
+          "endSec": 46.237
+        },
+        {
+          "text": "while",
+          "startSec": 46.237,
+          "endSec": 46.755
+        },
+        {
+          "text": "saving",
+          "startSec": 46.755,
+          "endSec": 47.152
+        },
+        {
+          "text": "seventy",
+          "startSec": 47.152,
+          "endSec": 47.624
+        },
+        {
+          "text": "dollars",
+          "startSec": 47.624,
+          "endSec": 47.97
+        },
+        {
+          "text": "happens",
+          "startSec": 47.97,
+          "endSec": 48.649
+        },
+        {
+          "text": "next",
+          "startSec": 48.649,
+          "endSec": 49.043
+        },
+        {
+          "text": "month,",
+          "startSec": 49.043,
+          "endSec": 50.11
+        },
+        {
+          "text": "members",
+          "startSec": 50.11,
+          "endSec": 50.426
+        },
+        {
+          "text": "delayed",
+          "startSec": 50.426,
+          "endSec": 50.869
+        },
+        {
+          "text": "an",
+          "startSec": 50.869,
+          "endSec": 51.033
+        },
+        {
+          "text": "average",
+          "startSec": 51.033,
+          "endSec": 51.396
+        },
+        {
+          "text": "of",
+          "startSec": 51.396,
+          "endSec": 51.575
+        },
+        {
+          "text": "two",
+          "startSec": 51.575,
+          "endSec": 51.962
+        },
+        {
+          "text": "point",
+          "startSec": 51.962,
+          "endSec": 52.256
+        },
+        {
+          "text": "three",
+          "startSec": 52.256,
+          "endSec": 52.611
+        },
+        {
+          "text": "one",
+          "startSec": 52.611,
+          "endSec": 52.853
+        },
+        {
+          "text": "months",
+          "startSec": 52.853,
+          "endSec": 53.28
+        },
+        {
+          "text": "after",
+          "startSec": 53.28,
+          "endSec": 53.854
+        },
+        {
+          "text": "their",
+          "startSec": 53.854,
+          "endSec": 54.02
+        },
+        {
+          "text": "last",
+          "startSec": 54.02,
+          "endSec": 54.327
+        },
+        {
+          "text": "visit,",
+          "startSec": 54.327,
+          "endSec": 55.105
+        },
+        {
+          "text": "burning",
+          "startSec": 55.105,
+          "endSec": 55.434
+        },
+        {
+          "text": "one",
+          "startSec": 55.434,
+          "endSec": 55.856
+        },
+        {
+          "text": "hundred",
+          "startSec": 55.856,
+          "endSec": 56.091
+        },
+        {
+          "text": "and",
+          "startSec": 56.091,
+          "endSec": 56.235
+        },
+        {
+          "text": "eighty-seven",
+          "startSec": 56.235,
+          "endSec": 56.863
+        },
+        {
+          "text": "dollars",
+          "startSec": 56.863,
+          "endSec": 57.164
+        },
+        {
+          "text": "on",
+          "startSec": 57.164,
+          "endSec": 57.585
+        },
+        {
+          "text": "an",
+          "startSec": 57.585,
+          "endSec": 57.697
+        },
+        {
+          "text": "empty",
+          "startSec": 57.697,
+          "endSec": 58.057
+        },
+        {
+          "text": "treadmill.",
+          "startSec": 58.057,
+          "endSec": 58.642
+        }
+      ]
+    },
+    {
+      "id": "pb-06-save-more-tomorrow",
+      "type": "shot_sequence",
+      "chapter": "06 · FLIPPING THE DEFAULT",
+      "subPromise": "If willpower always loses to 'today,' how did economists nearly quadruple worker savings without raising pay?",
+      "subPayoff": "By locking in future pay raises where present bias disappears, Save More Tomorrow lifted savings from 3.5% to 13.6% and auto-enrollment pushed 401(k) sign-ups to 94%.",
+      "musicMood": "resolve",
+      "transition": "wipe",
+      "postHoldSec": 1,
+      "voiceSpeed": 1.06,
+      "guidanceScale": 2.2,
+      "voiceInstructions": "Warm, illuminating resolution tone. Celebrate the cleverness of Save More Tomorrow.",
+      "narration": "If present bias is hardwired into our brains, willpower lectures fail every time. Instead, Nobel economist Richard Thaler and Shlomo Benartzi asked how to use present bias to build wealth. In their famous Save More Tomorrow study, they never asked workers to cut today's paycheck. They only asked workers to commit today to saving a slice of their next future pay raise. Because the sacrifice sat past the cliff, seventy-eight percent of workers joined. Over four raises — about forty months — their average savings rate nearly quadrupled, jumping from three point five percent to thirteen point six percent. The same psychology reshaped American retirement. Vanguard data shows ninety-four percent of workers join 401k plans with automatic enrollment, versus just sixty-four percent with voluntary opt-in. In twenty twenty-two, Congress wrote auto-enrollment and annual escalations into federal law under the SECURE 2.0 Act.",
+      "sfxCues": [
+        {
+          "sound": "shutter",
+          "atSec": 0.25,
+          "volume": 0.25
+        },
+        {
+          "sound": "pop",
+          "word": "seventy-eight",
+          "volume": 0.25
+        },
+        {
+          "sound": "cash",
+          "word": "thirteen",
+          "volume": 0.26
+        },
+        {
+          "sound": "paper",
+          "word": "Vanguard",
+          "volume": 0.25
+        }
+      ],
+      "shots": [
+        {
+          "atSec": 0,
+          "transition": "cut",
+          "scene": {
+            "id": "pb-06a-photo",
+            "type": "documentary",
+            "mode": "photo_bars",
+            "headline": "Save More Tomorrow: Quadrupling Savings Without Shrinking Today's Paycheck",
+            "yearPill": "THE COMMITMENT FIX",
+            "chartTitle": "AVERAGE SAVINGS RATE (% OF SALARY)",
+            "photo": {
+              "src": "projects/economics/present-bias-trap/media/fed-building.jpg",
+              "caption": "WASHINGTON, D.C. · SECURE 2.0 AUTO-ENROLLMENT ERA",
+              "credit": "Photo: G. Edward Johnson (CC BY 4.0)",
+              "stampText": "78% SIGNED UP",
+              "stampTone": "forest",
+              "flipStampText": "3.9× SAVINGS JUMP",
+              "flipStampWord": "thirteen"
+            },
+            "bars": [
+              {
+                "label": "BEFORE SMarT PLAN",
+                "sublabel": "WILLPOWER / OPT-IN",
+                "value": 3.5,
+                "displayValue": "3.5%",
+                "tone": "muted",
+                "word": "three"
+              },
+              {
+                "label": "AFTER 4 PAY RAISES",
+                "sublabel": "40 MONTHS · AUTO-ESCALATED",
+                "value": 13.6,
+                "displayValue": "13.6%",
+                "badge": "3.9× HIGHER",
+                "tone": "forest",
+                "word": "thirteen"
+              }
+            ],
+            "source": "Thaler & Benartzi (2004), Journal of Political Economy; SECURE 2.0 Act (2022)",
+            "takeaway": "Workers gladly commit future raises — because Today-You feels zero paycheck cut",
+            "takeawayTone": "forest"
+          }
+        },
+        {
+          "word": "Vanguard",
+          "transition": "fade",
+          "scene": {
+            "id": "pb-06b-filing",
+            "type": "documentary",
+            "mode": "primary_filing",
+            "headline": "Default Power: Auto-Enrollment Lifts 401(k) Participation From 64% to 94%",
+            "yearPill": "PRIMARY DATA · JPE & VANGUARD",
+            "filing": {
+              "agency": "JOURNAL OF POLITICAL ECONOMY & VANGUARD",
+              "formBadge": "FIELD DATA",
+              "entity": "COMMITMENT DEVICES AT NATIONAL SCALE",
+              "filingDate": "2004–2024 EVIDENCE",
+              "sectionTitle": "Voluntary Willpower vs. Automatic Defaults",
+              "footnote": "Under the US SECURE 2.0 Act (2022), most new 401(k) plans must auto-enroll workers and auto-escalate annually.",
+              "rows": [
+                {
+                  "label": "Save More Tomorrow (SMarT) Acceptance Rate",
+                  "value": "78%",
+                  "note": "Committed future pay raises",
+                  "highlightTone": "forest",
+                  "word": "seventy-eight"
+                },
+                {
+                  "label": "Participant Savings Rate (40 Months)",
+                  "value": "3.5% → 13.6%",
+                  "note": "+10.1 pts with zero pay cut",
+                  "highlightTone": "forest",
+                  "word": "thirteen"
+                },
+                {
+                  "label": "401(k) Participation: Voluntary Opt-In",
+                  "value": "64%",
+                  "note": "Requires action today",
+                  "highlightTone": "yellow",
+                  "word": "sixty-four"
+                },
+                {
+                  "label": "401(k) Participation: Auto-Enrollment",
+                  "value": "94%",
+                  "note": "+30 pts via default inertia",
+                  "highlightTone": "forest",
+                  "word": "ninety-four"
+                }
+              ]
+            },
+            "rightStack": {
+              "kicker": "INERTIA FLIPPED",
+              "heroTopValue": "94%",
+              "heroTopSub": "AUTO-ENROLL PARTICIPATION",
+              "heroMidKicker": "VOLUNTARY OPT-IN",
+              "heroMidValue": "64%",
+              "heroMidSub": "30-POINT INERTIA GAP",
+              "heroMidRatio": 0.68,
+              "heroMidWord": "sixty-four",
+              "splitTopValue": "SECURE 2.0",
+              "splitTopLabel": "FEDERAL AUTO-ESCALATE LAW",
+              "splitBottomLabel": "ENACTED DEC 2022",
+              "splitTopPct": 70,
+              "splitFooter": "Put present bias on your own payroll instead of fighting it",
+              "splitWord": "Congress"
+            },
+            "source": "Thaler & Benartzi (2004), JPE; Vanguard How America Saves (2024); SECURE 2.0 Act",
+            "takeaway": "The same inertia that keeps you paying for unused gyms can build your retirement",
+            "takeawayTone": "forest"
+          }
+        }
+      ],
+      "audioFile": "projects/economics/present-bias-trap/audio/pb-06-save-more-tomorrow.mp3",
+      "durationSec": 61.63,
+      "wordTimings": [
+        {
+          "text": "If",
+          "startSec": 0,
+          "endSec": 0.196
+        },
+        {
+          "text": "present",
+          "startSec": 0.196,
+          "endSec": 0.584
+        },
+        {
+          "text": "bias",
+          "startSec": 0.584,
+          "endSec": 0.924
+        },
+        {
+          "text": "is",
+          "startSec": 0.924,
+          "endSec": 1.146
+        },
+        {
+          "text": "hardwired",
+          "startSec": 1.146,
+          "endSec": 1.809
+        },
+        {
+          "text": "into",
+          "startSec": 1.809,
+          "endSec": 2.017
+        },
+        {
+          "text": "our",
+          "startSec": 2.017,
+          "endSec": 2.264
+        },
+        {
+          "text": "brains,",
+          "startSec": 2.264,
+          "endSec": 3.23
+        },
+        {
+          "text": "willpower",
+          "startSec": 3.23,
+          "endSec": 3.751
+        },
+        {
+          "text": "lectures",
+          "startSec": 3.751,
+          "endSec": 4.17
+        },
+        {
+          "text": "fail",
+          "startSec": 4.17,
+          "endSec": 4.703
+        },
+        {
+          "text": "every",
+          "startSec": 4.703,
+          "endSec": 5.11
+        },
+        {
+          "text": "time.",
+          "startSec": 5.11,
+          "endSec": 6.29
+        },
+        {
+          "text": "Instead,",
+          "startSec": 6.29,
+          "endSec": 6.959
+        },
+        {
+          "text": "Nobel",
+          "startSec": 6.959,
+          "endSec": 7.438
+        },
+        {
+          "text": "economist",
+          "startSec": 7.438,
+          "endSec": 7.883
+        },
+        {
+          "text": "Richard",
+          "startSec": 7.883,
+          "endSec": 8.302
+        },
+        {
+          "text": "Thaler",
+          "startSec": 8.302,
+          "endSec": 8.745
+        },
+        {
+          "text": "and",
+          "startSec": 8.745,
+          "endSec": 9.163
+        },
+        {
+          "text": "Shlomo",
+          "startSec": 9.163,
+          "endSec": 9.585
+        },
+        {
+          "text": "Benartzi",
+          "startSec": 9.585,
+          "endSec": 10.249
+        },
+        {
+          "text": "asked",
+          "startSec": 10.249,
+          "endSec": 10.942
+        },
+        {
+          "text": "how",
+          "startSec": 10.942,
+          "endSec": 11.16
+        },
+        {
+          "text": "to",
+          "startSec": 11.16,
+          "endSec": 11.263
+        },
+        {
+          "text": "use",
+          "startSec": 11.263,
+          "endSec": 11.633
+        },
+        {
+          "text": "present",
+          "startSec": 11.633,
+          "endSec": 11.966
+        },
+        {
+          "text": "bias",
+          "startSec": 11.966,
+          "endSec": 12.31
+        },
+        {
+          "text": "to",
+          "startSec": 12.31,
+          "endSec": 12.492
+        },
+        {
+          "text": "build",
+          "startSec": 12.492,
+          "endSec": 12.751
+        },
+        {
+          "text": "wealth.",
+          "startSec": 12.751,
+          "endSec": 13.56
+        },
+        {
+          "text": "In",
+          "startSec": 13.56,
+          "endSec": 13.712
+        },
+        {
+          "text": "their",
+          "startSec": 13.712,
+          "endSec": 13.885
+        },
+        {
+          "text": "famous",
+          "startSec": 13.885,
+          "endSec": 14.233
+        },
+        {
+          "text": "Save",
+          "startSec": 14.233,
+          "endSec": 14.631
+        },
+        {
+          "text": "More",
+          "startSec": 14.631,
+          "endSec": 14.849
+        },
+        {
+          "text": "Tomorrow",
+          "startSec": 14.849,
+          "endSec": 15.245
+        },
+        {
+          "text": "study,",
+          "startSec": 15.245,
+          "endSec": 15.872
+        },
+        {
+          "text": "they",
+          "startSec": 15.872,
+          "endSec": 16.093
+        },
+        {
+          "text": "never",
+          "startSec": 16.093,
+          "endSec": 16.327
+        },
+        {
+          "text": "asked",
+          "startSec": 16.327,
+          "endSec": 16.618
+        },
+        {
+          "text": "workers",
+          "startSec": 16.618,
+          "endSec": 17.033
+        },
+        {
+          "text": "to",
+          "startSec": 17.033,
+          "endSec": 17.232
+        },
+        {
+          "text": "cut",
+          "startSec": 17.232,
+          "endSec": 17.511
+        },
+        {
+          "text": "today's",
+          "startSec": 17.511,
+          "endSec": 17.864
+        },
+        {
+          "text": "paycheck.",
+          "startSec": 17.864,
+          "endSec": 19.017
+        },
+        {
+          "text": "They",
+          "startSec": 19.017,
+          "endSec": 19.183
+        },
+        {
+          "text": "only",
+          "startSec": 19.183,
+          "endSec": 19.526
+        },
+        {
+          "text": "asked",
+          "startSec": 19.526,
+          "endSec": 19.828
+        },
+        {
+          "text": "workers",
+          "startSec": 19.828,
+          "endSec": 20.159
+        },
+        {
+          "text": "to",
+          "startSec": 20.159,
+          "endSec": 20.377
+        },
+        {
+          "text": "commit",
+          "startSec": 20.377,
+          "endSec": 20.632
+        },
+        {
+          "text": "today",
+          "startSec": 20.632,
+          "endSec": 21.075
+        },
+        {
+          "text": "to",
+          "startSec": 21.075,
+          "endSec": 21.464
+        },
+        {
+          "text": "saving",
+          "startSec": 21.464,
+          "endSec": 21.854
+        },
+        {
+          "text": "a",
+          "startSec": 21.854,
+          "endSec": 22.024
+        },
+        {
+          "text": "slice",
+          "startSec": 22.024,
+          "endSec": 22.347
+        },
+        {
+          "text": "of",
+          "startSec": 22.347,
+          "endSec": 22.505
+        },
+        {
+          "text": "their",
+          "startSec": 22.505,
+          "endSec": 22.667
+        },
+        {
+          "text": "next",
+          "startSec": 22.667,
+          "endSec": 23.003
+        },
+        {
+          "text": "future",
+          "startSec": 23.003,
+          "endSec": 23.429
+        },
+        {
+          "text": "pay",
+          "startSec": 23.429,
+          "endSec": 23.702
+        },
+        {
+          "text": "raise.",
+          "startSec": 23.702,
+          "endSec": 24.531
+        },
+        {
+          "text": "Because",
+          "startSec": 24.531,
+          "endSec": 24.833
+        },
+        {
+          "text": "the",
+          "startSec": 24.833,
+          "endSec": 25.027
+        },
+        {
+          "text": "sacrifice",
+          "startSec": 25.027,
+          "endSec": 25.546
+        },
+        {
+          "text": "sat",
+          "startSec": 25.546,
+          "endSec": 25.838
+        },
+        {
+          "text": "past",
+          "startSec": 25.838,
+          "endSec": 26.132
+        },
+        {
+          "text": "the",
+          "startSec": 26.132,
+          "endSec": 26.274
+        },
+        {
+          "text": "cliff,",
+          "startSec": 26.274,
+          "endSec": 26.884
+        },
+        {
+          "text": "seventy-eight",
+          "startSec": 26.884,
+          "endSec": 27.517
+        },
+        {
+          "text": "percent",
+          "startSec": 27.517,
+          "endSec": 27.832
+        },
+        {
+          "text": "of",
+          "startSec": 27.832,
+          "endSec": 27.979
+        },
+        {
+          "text": "workers",
+          "startSec": 27.979,
+          "endSec": 28.378
+        },
+        {
+          "text": "joined.",
+          "startSec": 28.378,
+          "endSec": 29.192
+        },
+        {
+          "text": "Over",
+          "startSec": 29.192,
+          "endSec": 29.435
+        },
+        {
+          "text": "four",
+          "startSec": 29.435,
+          "endSec": 29.789
+        },
+        {
+          "text": "raises",
+          "startSec": 29.789,
+          "endSec": 30.246
+        },
+        {
+          "text": "—",
+          "startSec": 30.246,
+          "endSec": 30.582
+        },
+        {
+          "text": "about",
+          "startSec": 30.582,
+          "endSec": 30.867
+        },
+        {
+          "text": "forty",
+          "startSec": 30.867,
+          "endSec": 31.245
+        },
+        {
+          "text": "months",
+          "startSec": 31.245,
+          "endSec": 31.56
+        },
+        {
+          "text": "—",
+          "startSec": 31.56,
+          "endSec": 32
+        },
+        {
+          "text": "their",
+          "startSec": 32,
+          "endSec": 32.22
+        },
+        {
+          "text": "average",
+          "startSec": 32.22,
+          "endSec": 32.624
+        },
+        {
+          "text": "savings",
+          "startSec": 32.624,
+          "endSec": 32.998
+        },
+        {
+          "text": "rate",
+          "startSec": 32.998,
+          "endSec": 33.294
+        },
+        {
+          "text": "nearly",
+          "startSec": 33.294,
+          "endSec": 33.562
+        },
+        {
+          "text": "quadrupled,",
+          "startSec": 33.562,
+          "endSec": 34.727
+        },
+        {
+          "text": "jumping",
+          "startSec": 34.727,
+          "endSec": 35.036
+        },
+        {
+          "text": "from",
+          "startSec": 35.036,
+          "endSec": 35.277
+        },
+        {
+          "text": "three",
+          "startSec": 35.277,
+          "endSec": 35.551
+        },
+        {
+          "text": "point",
+          "startSec": 35.551,
+          "endSec": 35.793
+        },
+        {
+          "text": "five",
+          "startSec": 35.793,
+          "endSec": 36.142
+        },
+        {
+          "text": "percent",
+          "startSec": 36.142,
+          "endSec": 36.462
+        },
+        {
+          "text": "to",
+          "startSec": 36.462,
+          "endSec": 36.963
+        },
+        {
+          "text": "thirteen",
+          "startSec": 36.963,
+          "endSec": 37.46
+        },
+        {
+          "text": "point",
+          "startSec": 37.46,
+          "endSec": 37.744
+        },
+        {
+          "text": "six",
+          "startSec": 37.744,
+          "endSec": 38.047
+        },
+        {
+          "text": "percent.",
+          "startSec": 38.047,
+          "endSec": 39.171
+        },
+        {
+          "text": "The",
+          "startSec": 39.171,
+          "endSec": 39.337
+        },
+        {
+          "text": "same",
+          "startSec": 39.337,
+          "endSec": 39.571
+        },
+        {
+          "text": "psychology",
+          "startSec": 39.571,
+          "endSec": 40.198
+        },
+        {
+          "text": "reshaped",
+          "startSec": 40.198,
+          "endSec": 40.788
+        },
+        {
+          "text": "American",
+          "startSec": 40.788,
+          "endSec": 41.313
+        },
+        {
+          "text": "retirement.",
+          "startSec": 41.313,
+          "endSec": 42.187
+        },
+        {
+          "text": "Vanguard",
+          "startSec": 42.187,
+          "endSec": 42.653
+        },
+        {
+          "text": "data",
+          "startSec": 42.653,
+          "endSec": 43.107
+        },
+        {
+          "text": "shows",
+          "startSec": 43.107,
+          "endSec": 43.631
+        },
+        {
+          "text": "ninety-four",
+          "startSec": 43.631,
+          "endSec": 44.292
+        },
+        {
+          "text": "percent",
+          "startSec": 44.292,
+          "endSec": 44.553
+        },
+        {
+          "text": "of",
+          "startSec": 44.553,
+          "endSec": 44.704
+        },
+        {
+          "text": "workers",
+          "startSec": 44.704,
+          "endSec": 45.111
+        },
+        {
+          "text": "join",
+          "startSec": 45.111,
+          "endSec": 45.49
+        },
+        {
+          "text": "401k",
+          "startSec": 45.49,
+          "endSec": 46.441
+        },
+        {
+          "text": "plans",
+          "startSec": 46.441,
+          "endSec": 46.813
+        },
+        {
+          "text": "with",
+          "startSec": 46.813,
+          "endSec": 47.281
+        },
+        {
+          "text": "automatic",
+          "startSec": 47.281,
+          "endSec": 47.846
+        },
+        {
+          "text": "enrollment,",
+          "startSec": 47.846,
+          "endSec": 48.869
+        },
+        {
+          "text": "versus",
+          "startSec": 48.869,
+          "endSec": 49.251
+        },
+        {
+          "text": "just",
+          "startSec": 49.251,
+          "endSec": 49.713
+        },
+        {
+          "text": "sixty-four",
+          "startSec": 49.713,
+          "endSec": 50.355
+        },
+        {
+          "text": "percent",
+          "startSec": 50.355,
+          "endSec": 50.714
+        },
+        {
+          "text": "with",
+          "startSec": 50.714,
+          "endSec": 51.2
+        },
+        {
+          "text": "voluntary",
+          "startSec": 51.2,
+          "endSec": 51.635
+        },
+        {
+          "text": "opt-in.",
+          "startSec": 51.635,
+          "endSec": 52.987
+        },
+        {
+          "text": "In",
+          "startSec": 52.987,
+          "endSec": 53.182
+        },
+        {
+          "text": "twenty",
+          "startSec": 53.182,
+          "endSec": 53.516
+        },
+        {
+          "text": "twenty-two,",
+          "startSec": 53.516,
+          "endSec": 54.654
+        },
+        {
+          "text": "Congress",
+          "startSec": 54.654,
+          "endSec": 55.107
+        },
+        {
+          "text": "wrote",
+          "startSec": 55.107,
+          "endSec": 55.424
+        },
+        {
+          "text": "auto-enrollment",
+          "startSec": 55.424,
+          "endSec": 56.359
+        },
+        {
+          "text": "and",
+          "startSec": 56.359,
+          "endSec": 56.716
+        },
+        {
+          "text": "annual",
+          "startSec": 56.716,
+          "endSec": 57.059
+        },
+        {
+          "text": "escalations",
+          "startSec": 57.059,
+          "endSec": 57.669
+        },
+        {
+          "text": "into",
+          "startSec": 57.669,
+          "endSec": 58.247
+        },
+        {
+          "text": "federal",
+          "startSec": 58.247,
+          "endSec": 58.613
+        },
+        {
+          "text": "law",
+          "startSec": 58.613,
+          "endSec": 59.019
+        },
+        {
+          "text": "under",
+          "startSec": 59.019,
+          "endSec": 59.371
+        },
+        {
+          "text": "the",
+          "startSec": 59.371,
+          "endSec": 59.505
+        },
+        {
+          "text": "SECURE",
+          "startSec": 59.505,
+          "endSec": 60.016
+        },
+        {
+          "text": "2.",
+          "startSec": 60.016,
+          "endSec": 60.527
+        },
+        {
+          "text": "0",
+          "startSec": 60.527,
+          "endSec": 60.905
+        },
+        {
+          "text": "Act",
+          "startSec": 60.905,
+          "endSec": 61.132
+        }
+      ]
+    },
+    {
+      "id": "pb-07-verdict",
+      "type": "shot_sequence",
+      "chapter": "07 · THE VERDICT",
+      "subPromise": "What separates people drained by present bias from people who turn it into an automatic wealth engine?",
+      "subPayoff": "Never fight today's impulse with willpower — add friction to instant spending and make saving automatic before money ever reaches your checking account.",
+      "musicMood": "resolve",
+      "transition": "wipe",
+      "postHoldSec": 1,
+      "voiceSpeed": 1.06,
+      "guidanceScale": 2.2,
+      "voiceInstructions": "Crisp, decisive synthesis verdict. Land the two-column playbook cleanly.",
+      "narration": "So here is the verdict on present bias. Every time a company shrinks today's price tag — splitting a checkout into four, dangling fifteen months at zero percent, or auto-renewing a membership you have to mail a letter to quit — it is profiting from the exact same gap between Today-You and Future-You. Trying to beat a billion-dollar checkout algorithm with raw willpower is a losing game. The people who win do not have superhuman discipline; they flip the friction in the opposite direction. Put speed bumps in front of spending — delete saved cards, enforce a forty-eight-hour cooling rule, and cancel free trials the same minute you sign up. Then remove every ounce of friction from saving by automating payday transfers and retirement escalations before Today-You ever sees the cash.",
+      "sfxCues": [
+        {
+          "sound": "shutter",
+          "atSec": 0.2,
+          "volume": 0.24
+        },
+        {
+          "sound": "pop",
+          "word": "flip",
+          "volume": 0.26
+        },
+        {
+          "sound": "stamp",
+          "word": "automating",
+          "volume": 0.25
+        }
+      ],
+      "shots": [
+        {
+          "atSec": 0,
+          "transition": "cut",
+          "scene": {
+            "id": "pb-07a-photo",
+            "type": "documentary",
+            "mode": "photo_bars",
+            "headline": "The Friction Rule: Slow Down Spending, Automate Saving",
+            "yearPill": "THE VERDICT",
+            "chartTitle": "DESIGNING AROUND YOUR OWN BRAIN",
+            "photo": {
+              "src": "projects/economics/present-bias-trap/media/dollar-bills-cash-wallet-3.jpg",
+              "caption": "US CURRENCY · WHO CONTROLS YOUR DEFAULT?",
+              "credit": "Photo: quinn.anya (CC BY-SA 2.0)",
+              "stampText": "WILLPOWER LOSES",
+              "stampTone": "danger",
+              "flipStampText": "DEFAULTS WIN",
+              "flipStampWord": "flip"
+            },
+            "bars": [
+              {
+                "label": "SPENDING FRICTION",
+                "sublabel": "48-HR RULE · NO SAVED CARDS",
+                "value": 85,
+                "displayValue": "HIGH",
+                "badge": "SLOW IMPULSE",
+                "tone": "danger",
+                "word": "speed"
+              },
+              {
+                "label": "SAVING FRICTION",
+                "sublabel": "AUTO-PAYDAY · AUTO-ESCALATE",
+                "value": 15,
+                "displayValue": "ZERO",
+                "badge": "AUTO WEALTH",
+                "tone": "forest",
+                "word": "automating"
+              }
+            ],
+            "source": "Behavioral Economics Field Synthesis (CFPB, Fed, AER, JPE)",
+            "takeaway": "You cannot out-willpower present bias — you out-design it with defaults",
+            "takeawayTone": "forest"
+          }
+        },
+        {
+          "word": "flip",
+          "transition": "fade",
+          "scene": {
+            "id": "pb-07b-scorecard",
+            "type": "documentary",
+            "mode": "scorecard",
+            "headline": "Present Bias Scorecard: Corporate Trap vs. Commitment Playbook",
+            "yearPill": "FINAL SCORECARD",
+            "scorecard": {
+              "leftKicker": "HOW YOU FLIP THE DEFAULT",
+              "leftMetricA": {
+                "value": "94%",
+                "sub": "AUTO-ENROLL 401(k) RATE"
+              },
+              "leftMetricB": {
+                "value": "48 HRS",
+                "sub": "CART COOLING SPEED BUMP"
+              },
+              "leftTitle": "ZERO FRICTION TO SAVE",
+              "leftFooter": "Auto-transfer on payday · Cancel trials immediately",
+              "rightKicker": "HOW COMPANIES MONETIZE YOU",
+              "rightMetricA": {
+                "value": "63%",
+                "sub": "BNPL USERS STACK LOANS"
+              },
+              "rightMetricB": {
+                "value": "22.3%",
+                "sub": "POST-TEASER CARD APR"
+              },
+              "rightTitle": "ZERO FRICTION TO SPEND",
+              "rightFooter": "Pain pushed past the cliff · Canceling buried in friction",
+              "rightWord": "speed"
+            },
+            "source": "CFPB (2025); Federal Reserve G.19; DellaVigna & Malmendier (2006); Vanguard (2024)",
+            "takeaway": "Whoever owns the default owns Future You's paycheck",
+            "takeawayTone": "forest"
+          }
+        }
+      ],
+      "audioFile": "projects/economics/present-bias-trap/audio/pb-07-verdict.mp3",
+      "durationSec": 54.31,
+      "wordTimings": [
+        {
+          "text": "So",
+          "startSec": 0,
+          "endSec": 0.302
+        },
+        {
+          "text": "here",
+          "startSec": 0.302,
+          "endSec": 0.586
+        },
+        {
+          "text": "is",
+          "startSec": 0.586,
+          "endSec": 0.755
+        },
+        {
+          "text": "the",
+          "startSec": 0.755,
+          "endSec": 0.876
+        },
+        {
+          "text": "verdict",
+          "startSec": 0.876,
+          "endSec": 1.273
+        },
+        {
+          "text": "on",
+          "startSec": 1.273,
+          "endSec": 1.526
+        },
+        {
+          "text": "present",
+          "startSec": 1.526,
+          "endSec": 1.884
+        },
+        {
+          "text": "bias.",
+          "startSec": 1.884,
+          "endSec": 3.374
+        },
+        {
+          "text": "Every",
+          "startSec": 3.374,
+          "endSec": 3.706
+        },
+        {
+          "text": "time",
+          "startSec": 3.706,
+          "endSec": 4.014
+        },
+        {
+          "text": "a",
+          "startSec": 4.014,
+          "endSec": 4.162
+        },
+        {
+          "text": "company",
+          "startSec": 4.162,
+          "endSec": 4.532
+        },
+        {
+          "text": "shrinks",
+          "startSec": 4.532,
+          "endSec": 4.986
+        },
+        {
+          "text": "today's",
+          "startSec": 4.986,
+          "endSec": 5.52
+        },
+        {
+          "text": "price",
+          "startSec": 5.52,
+          "endSec": 5.786
+        },
+        {
+          "text": "tag",
+          "startSec": 5.786,
+          "endSec": 6.217
+        },
+        {
+          "text": "—",
+          "startSec": 6.217,
+          "endSec": 6.794
+        },
+        {
+          "text": "splitting",
+          "startSec": 6.794,
+          "endSec": 7.094
+        },
+        {
+          "text": "a",
+          "startSec": 7.094,
+          "endSec": 7.26
+        },
+        {
+          "text": "checkout",
+          "startSec": 7.26,
+          "endSec": 7.693
+        },
+        {
+          "text": "into",
+          "startSec": 7.693,
+          "endSec": 7.951
+        },
+        {
+          "text": "four,",
+          "startSec": 7.951,
+          "endSec": 8.774
+        },
+        {
+          "text": "dangling",
+          "startSec": 8.774,
+          "endSec": 9.299
+        },
+        {
+          "text": "fifteen",
+          "startSec": 9.299,
+          "endSec": 9.738
+        },
+        {
+          "text": "months",
+          "startSec": 9.738,
+          "endSec": 10.123
+        },
+        {
+          "text": "at",
+          "startSec": 10.123,
+          "endSec": 10.405
+        },
+        {
+          "text": "zero",
+          "startSec": 10.405,
+          "endSec": 10.746
+        },
+        {
+          "text": "percent,",
+          "startSec": 10.746,
+          "endSec": 11.47
+        },
+        {
+          "text": "or",
+          "startSec": 11.47,
+          "endSec": 11.951
+        },
+        {
+          "text": "auto-renewing",
+          "startSec": 11.951,
+          "endSec": 12.741
+        },
+        {
+          "text": "a",
+          "startSec": 12.741,
+          "endSec": 12.889
+        },
+        {
+          "text": "membership",
+          "startSec": 12.889,
+          "endSec": 13.364
+        },
+        {
+          "text": "you",
+          "startSec": 13.364,
+          "endSec": 13.817
+        },
+        {
+          "text": "have",
+          "startSec": 13.817,
+          "endSec": 13.973
+        },
+        {
+          "text": "to",
+          "startSec": 13.973,
+          "endSec": 14.108
+        },
+        {
+          "text": "mail",
+          "startSec": 14.108,
+          "endSec": 14.347
+        },
+        {
+          "text": "a",
+          "startSec": 14.347,
+          "endSec": 14.473
+        },
+        {
+          "text": "letter",
+          "startSec": 14.473,
+          "endSec": 14.745
+        },
+        {
+          "text": "to",
+          "startSec": 14.745,
+          "endSec": 14.936
+        },
+        {
+          "text": "quit",
+          "startSec": 14.936,
+          "endSec": 15.237
+        },
+        {
+          "text": "—",
+          "startSec": 15.237,
+          "endSec": 15.908
+        },
+        {
+          "text": "it",
+          "startSec": 15.908,
+          "endSec": 16.022
+        },
+        {
+          "text": "is",
+          "startSec": 16.022,
+          "endSec": 16.192
+        },
+        {
+          "text": "profiting",
+          "startSec": 16.192,
+          "endSec": 16.644
+        },
+        {
+          "text": "from",
+          "startSec": 16.644,
+          "endSec": 17.112
+        },
+        {
+          "text": "the",
+          "startSec": 17.112,
+          "endSec": 17.251
+        },
+        {
+          "text": "exact",
+          "startSec": 17.251,
+          "endSec": 17.676
+        },
+        {
+          "text": "same",
+          "startSec": 17.676,
+          "endSec": 18.038
+        },
+        {
+          "text": "gap",
+          "startSec": 18.038,
+          "endSec": 18.432
+        },
+        {
+          "text": "between",
+          "startSec": 18.432,
+          "endSec": 19
+        },
+        {
+          "text": "Today-You",
+          "startSec": 19,
+          "endSec": 19.715
+        },
+        {
+          "text": "and",
+          "startSec": 19.715,
+          "endSec": 20.079
+        },
+        {
+          "text": "Future-You.",
+          "startSec": 20.079,
+          "endSec": 21.483
+        },
+        {
+          "text": "Trying",
+          "startSec": 21.483,
+          "endSec": 21.825
+        },
+        {
+          "text": "to",
+          "startSec": 21.825,
+          "endSec": 21.989
+        },
+        {
+          "text": "beat",
+          "startSec": 21.989,
+          "endSec": 22.189
+        },
+        {
+          "text": "a",
+          "startSec": 22.189,
+          "endSec": 22.371
+        },
+        {
+          "text": "billion-dollar",
+          "startSec": 22.371,
+          "endSec": 23.07
+        },
+        {
+          "text": "checkout",
+          "startSec": 23.07,
+          "endSec": 23.539
+        },
+        {
+          "text": "algorithm",
+          "startSec": 23.539,
+          "endSec": 24.022
+        },
+        {
+          "text": "with",
+          "startSec": 24.022,
+          "endSec": 24.441
+        },
+        {
+          "text": "raw",
+          "startSec": 24.441,
+          "endSec": 24.77
+        },
+        {
+          "text": "willpower",
+          "startSec": 24.77,
+          "endSec": 25.33
+        },
+        {
+          "text": "is",
+          "startSec": 25.33,
+          "endSec": 25.741
+        },
+        {
+          "text": "a",
+          "startSec": 25.741,
+          "endSec": 25.852
+        },
+        {
+          "text": "losing",
+          "startSec": 25.852,
+          "endSec": 26.198
+        },
+        {
+          "text": "game.",
+          "startSec": 26.198,
+          "endSec": 27.192
+        },
+        {
+          "text": "The",
+          "startSec": 27.192,
+          "endSec": 27.39
+        },
+        {
+          "text": "people",
+          "startSec": 27.39,
+          "endSec": 27.675
+        },
+        {
+          "text": "who",
+          "startSec": 27.675,
+          "endSec": 27.886
+        },
+        {
+          "text": "win",
+          "startSec": 27.886,
+          "endSec": 28.211
+        },
+        {
+          "text": "do",
+          "startSec": 28.211,
+          "endSec": 28.653
+        },
+        {
+          "text": "not",
+          "startSec": 28.653,
+          "endSec": 28.84
+        },
+        {
+          "text": "have",
+          "startSec": 28.84,
+          "endSec": 29.064
+        },
+        {
+          "text": "superhuman",
+          "startSec": 29.064,
+          "endSec": 29.726
+        },
+        {
+          "text": "discipline;",
+          "startSec": 29.726,
+          "endSec": 30.933
+        },
+        {
+          "text": "they",
+          "startSec": 30.933,
+          "endSec": 31.096
+        },
+        {
+          "text": "flip",
+          "startSec": 31.096,
+          "endSec": 31.364
+        },
+        {
+          "text": "the",
+          "startSec": 31.364,
+          "endSec": 31.552
+        },
+        {
+          "text": "friction",
+          "startSec": 31.552,
+          "endSec": 31.935
+        },
+        {
+          "text": "in",
+          "startSec": 31.935,
+          "endSec": 32.349
+        },
+        {
+          "text": "the",
+          "startSec": 32.349,
+          "endSec": 32.486
+        },
+        {
+          "text": "opposite",
+          "startSec": 32.486,
+          "endSec": 32.901
+        },
+        {
+          "text": "direction.",
+          "startSec": 32.901,
+          "endSec": 34.215
+        },
+        {
+          "text": "Put",
+          "startSec": 34.215,
+          "endSec": 34.494
+        },
+        {
+          "text": "speed",
+          "startSec": 34.494,
+          "endSec": 34.868
+        },
+        {
+          "text": "bumps",
+          "startSec": 34.868,
+          "endSec": 35.121
+        },
+        {
+          "text": "in",
+          "startSec": 35.121,
+          "endSec": 35.423
+        },
+        {
+          "text": "front",
+          "startSec": 35.423,
+          "endSec": 35.741
+        },
+        {
+          "text": "of",
+          "startSec": 35.741,
+          "endSec": 35.925
+        },
+        {
+          "text": "spending",
+          "startSec": 35.925,
+          "endSec": 36.32
+        },
+        {
+          "text": "—",
+          "startSec": 36.32,
+          "endSec": 36.824
+        },
+        {
+          "text": "delete",
+          "startSec": 36.824,
+          "endSec": 37.148
+        },
+        {
+          "text": "saved",
+          "startSec": 37.148,
+          "endSec": 37.556
+        },
+        {
+          "text": "cards,",
+          "startSec": 37.556,
+          "endSec": 38.329
+        },
+        {
+          "text": "enforce",
+          "startSec": 38.329,
+          "endSec": 38.743
+        },
+        {
+          "text": "a",
+          "startSec": 38.743,
+          "endSec": 38.914
+        },
+        {
+          "text": "forty-eight-hour",
+          "startSec": 38.914,
+          "endSec": 39.602
+        },
+        {
+          "text": "cooling",
+          "startSec": 39.602,
+          "endSec": 40.008
+        },
+        {
+          "text": "rule,",
+          "startSec": 40.008,
+          "endSec": 40.437
+        },
+        {
+          "text": "and",
+          "startSec": 40.437,
+          "endSec": 40.792
+        },
+        {
+          "text": "cancel",
+          "startSec": 40.792,
+          "endSec": 41.272
+        },
+        {
+          "text": "free",
+          "startSec": 41.272,
+          "endSec": 41.594
+        },
+        {
+          "text": "trials",
+          "startSec": 41.594,
+          "endSec": 42.004
+        },
+        {
+          "text": "the",
+          "startSec": 42.004,
+          "endSec": 42.523
+        },
+        {
+          "text": "same",
+          "startSec": 42.523,
+          "endSec": 42.851
+        },
+        {
+          "text": "minute",
+          "startSec": 42.851,
+          "endSec": 43.168
+        },
+        {
+          "text": "you",
+          "startSec": 43.168,
+          "endSec": 43.388
+        },
+        {
+          "text": "sign",
+          "startSec": 43.388,
+          "endSec": 43.658
+        },
+        {
+          "text": "up.",
+          "startSec": 43.658,
+          "endSec": 44.679
+        },
+        {
+          "text": "Then",
+          "startSec": 44.679,
+          "endSec": 44.965
+        },
+        {
+          "text": "remove",
+          "startSec": 44.965,
+          "endSec": 45.383
+        },
+        {
+          "text": "every",
+          "startSec": 45.383,
+          "endSec": 45.772
+        },
+        {
+          "text": "ounce",
+          "startSec": 45.772,
+          "endSec": 46.043
+        },
+        {
+          "text": "of",
+          "startSec": 46.043,
+          "endSec": 46.224
+        },
+        {
+          "text": "friction",
+          "startSec": 46.224,
+          "endSec": 46.605
+        },
+        {
+          "text": "from",
+          "startSec": 46.605,
+          "endSec": 46.826
+        },
+        {
+          "text": "saving",
+          "startSec": 46.826,
+          "endSec": 47.317
+        },
+        {
+          "text": "by",
+          "startSec": 47.317,
+          "endSec": 47.806
+        },
+        {
+          "text": "automating",
+          "startSec": 47.806,
+          "endSec": 48.359
+        },
+        {
+          "text": "payday",
+          "startSec": 48.359,
+          "endSec": 48.84
+        },
+        {
+          "text": "transfers",
+          "startSec": 48.84,
+          "endSec": 49.425
+        },
+        {
+          "text": "and",
+          "startSec": 49.425,
+          "endSec": 49.87
+        },
+        {
+          "text": "retirement",
+          "startSec": 49.87,
+          "endSec": 50.335
+        },
+        {
+          "text": "escalations",
+          "startSec": 50.335,
+          "endSec": 51.116
+        },
+        {
+          "text": "before",
+          "startSec": 51.116,
+          "endSec": 51.869
+        },
+        {
+          "text": "Today-You",
+          "startSec": 51.869,
+          "endSec": 52.487
+        },
+        {
+          "text": "ever",
+          "startSec": 52.487,
+          "endSec": 52.826
+        },
+        {
+          "text": "sees",
+          "startSec": 52.826,
+          "endSec": 53.167
+        },
+        {
+          "text": "the",
+          "startSec": 53.167,
+          "endSec": 53.332
+        },
+        {
+          "text": "cash",
+          "startSec": 53.332,
+          "endSec": 53.811
+        }
+      ]
+    },
+    {
+      "id": "pb-08-bridge",
+      "type": "documentary",
+      "mode": "binge_bridge",
+      "stage": "dark-forest",
+      "chapter": "08 · NEXT INVESTIGATION",
+      "headline": "Even When You Pay On Time, Someone Still Pays for Your Points",
+      "musicMood": "resolve",
+      "transition": "wipe",
+      "postHoldSec": 2,
+      "voiceSpeed": 1.06,
+      "guidanceScale": 2.2,
+      "voiceInstructions": "Crisp, intriguing handoff into the next video. Zero farewells.",
+      "narration": "Even if you beat present bias and pay your credit card in full every single month, someone is still funding those free flights and two-percent cash-back rewards. Click the video on screen to follow the hidden interchange tax that actually pays for credit card points.",
+      "bridge": {
+        "kicker": "NEXT INVESTIGATION",
+        "bridgeQuestion": "If disciplined cardholders pay $0 interest, who actually funds the billions in 'free' points and airport lounges?",
+        "nextEpisodeTitle": "Who Actually Pays for 'Free' Credit Card Rewards?",
+        "nextEpisodeTag": "WATCH NEXT · CLICK ABOVE"
+      },
+      "audioFile": "projects/economics/present-bias-trap/audio/pb-08-bridge.mp3",
+      "durationSec": 16.72,
+      "wordTimings": [
+        {
+          "text": "Even",
+          "startSec": 0,
+          "endSec": 0.302
+        },
+        {
+          "text": "if",
+          "startSec": 0.302,
+          "endSec": 0.453
+        },
+        {
+          "text": "you",
+          "startSec": 0.453,
+          "endSec": 0.58
+        },
+        {
+          "text": "beat",
+          "startSec": 0.58,
+          "endSec": 0.891
+        },
+        {
+          "text": "present",
+          "startSec": 0.891,
+          "endSec": 1.26
+        },
+        {
+          "text": "bias",
+          "startSec": 1.26,
+          "endSec": 1.678
+        },
+        {
+          "text": "and",
+          "startSec": 1.678,
+          "endSec": 2.175
+        },
+        {
+          "text": "pay",
+          "startSec": 2.175,
+          "endSec": 2.418
+        },
+        {
+          "text": "your",
+          "startSec": 2.418,
+          "endSec": 2.614
+        },
+        {
+          "text": "credit",
+          "startSec": 2.614,
+          "endSec": 2.89
+        },
+        {
+          "text": "card",
+          "startSec": 2.89,
+          "endSec": 3.163
+        },
+        {
+          "text": "in",
+          "startSec": 3.163,
+          "endSec": 3.327
+        },
+        {
+          "text": "full",
+          "startSec": 3.327,
+          "endSec": 3.722
+        },
+        {
+          "text": "every",
+          "startSec": 3.722,
+          "endSec": 4.157
+        },
+        {
+          "text": "single",
+          "startSec": 4.157,
+          "endSec": 4.541
+        },
+        {
+          "text": "month,",
+          "startSec": 4.541,
+          "endSec": 5.333
+        },
+        {
+          "text": "someone",
+          "startSec": 5.333,
+          "endSec": 5.707
+        },
+        {
+          "text": "is",
+          "startSec": 5.707,
+          "endSec": 5.887
+        },
+        {
+          "text": "still",
+          "startSec": 5.887,
+          "endSec": 6.177
+        },
+        {
+          "text": "funding",
+          "startSec": 6.177,
+          "endSec": 6.614
+        },
+        {
+          "text": "those",
+          "startSec": 6.614,
+          "endSec": 6.928
+        },
+        {
+          "text": "free",
+          "startSec": 6.928,
+          "endSec": 7.25
+        },
+        {
+          "text": "flights",
+          "startSec": 7.25,
+          "endSec": 7.616
+        },
+        {
+          "text": "and",
+          "startSec": 7.616,
+          "endSec": 7.863
+        },
+        {
+          "text": "two-percent",
+          "startSec": 7.863,
+          "endSec": 8.515
+        },
+        {
+          "text": "cash-back",
+          "startSec": 8.515,
+          "endSec": 9.157
+        },
+        {
+          "text": "rewards.",
+          "startSec": 9.157,
+          "endSec": 10.259
+        },
+        {
+          "text": "Click",
+          "startSec": 10.259,
+          "endSec": 10.455
+        },
+        {
+          "text": "the",
+          "startSec": 10.455,
+          "endSec": 10.573
+        },
+        {
+          "text": "video",
+          "startSec": 10.573,
+          "endSec": 10.866
+        },
+        {
+          "text": "on",
+          "startSec": 10.866,
+          "endSec": 11.095
+        },
+        {
+          "text": "screen",
+          "startSec": 11.095,
+          "endSec": 11.473
+        },
+        {
+          "text": "to",
+          "startSec": 11.473,
+          "endSec": 11.684
+        },
+        {
+          "text": "follow",
+          "startSec": 11.684,
+          "endSec": 11.978
+        },
+        {
+          "text": "the",
+          "startSec": 11.978,
+          "endSec": 12.174
+        },
+        {
+          "text": "hidden",
+          "startSec": 12.174,
+          "endSec": 12.543
+        },
+        {
+          "text": "interchange",
+          "startSec": 12.543,
+          "endSec": 13.199
+        },
+        {
+          "text": "tax",
+          "startSec": 13.199,
+          "endSec": 13.871
+        },
+        {
+          "text": "that",
+          "startSec": 13.871,
+          "endSec": 14.091
+        },
+        {
+          "text": "actually",
+          "startSec": 14.091,
+          "endSec": 14.486
+        },
+        {
+          "text": "pays",
+          "startSec": 14.486,
+          "endSec": 14.994
+        },
+        {
+          "text": "for",
+          "startSec": 14.994,
+          "endSec": 15.194
+        },
+        {
+          "text": "credit",
+          "startSec": 15.194,
+          "endSec": 15.443
+        },
+        {
+          "text": "card",
+          "startSec": 15.443,
+          "endSec": 15.786
+        },
+        {
+          "text": "points.",
+          "startSec": 15.786,
+          "endSec": 16.226
+        }
+      ]
+    }
+  ]
+}

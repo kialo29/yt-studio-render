@@ -63,6 +63,8 @@ export type MusicMood = z.infer<typeof MusicMoodSchema>;
 const BaseSceneSchema = z.object({
   id: z.string(),
   chapter: z.string().optional(),
+  subPromise: z.string().optional(),
+  subPayoff: z.string().optional(),
   narration: z.string().optional(),
   spokenText: z.string().optional(),
   voiceInstructions: z.string().optional(),
@@ -816,6 +818,32 @@ export const PublishStatusSchema = z.enum([
 ]);
 export type PublishStatus = z.infer<typeof PublishStatusSchema>;
 
+export const EpisodeFormatSchema = z.enum([
+  "concept-mechanics",
+  "business-paradox",
+  "news-breakdown",
+  "crisis-story",
+  "exam-masterclass",
+]);
+export type EpisodeFormat = z.infer<typeof EpisodeFormatSchema>;
+
+export const DepthTierSchema = z.enum([
+  "foundations",
+  "advanced-plumbing",
+]);
+export type DepthTier = z.infer<typeof DepthTierSchema>;
+
+export const CurrencyLockSchema = z.enum(["USD", "GBP", "EUR", "MULTI"]);
+export type CurrencyLock = z.infer<typeof CurrencyLockSchema>;
+
+export const PromiseContractSchema = z.object({
+  hookReceipt: z.string().optional(),
+  hookParadox: z.string().optional(),
+  mainPromise: z.string(),
+  verdictSummary: z.string().optional(),
+});
+export type PromiseContract = z.infer<typeof PromiseContractSchema>;
+
 export const VideoProjectSchema = z.object({
   slug: z.string(),
   channel: z.string().optional(),
@@ -826,6 +854,10 @@ export const VideoProjectSchema = z.object({
   resolution: ResolutionSchema.optional().default("1080p"),
   visualStyle: VisualStyleSchema.optional().default("visual-first"),
   videoType: VideoTypeSchema.optional(),
+  episodeFormat: EpisodeFormatSchema.optional(),
+  depthTier: DepthTierSchema.optional(),
+  currencyLock: CurrencyLockSchema.optional(),
+  promiseContract: PromiseContractSchema.optional(),
   pillar: z.string().optional(),
   parentSlug: z.string().optional(),
   status: PublishStatusSchema.optional(),

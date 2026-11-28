@@ -20,6 +20,14 @@ import {
   isPrivateProject,
   syncSlugsToPublicWorker,
 } from "./public-worker.mjs";
+import {
+  CURRENCY_LOCKS,
+  DEPTH_TIERS,
+  EPISODE_FORMATS,
+  auditProjectAgainstShowBible,
+  cmdAudit,
+  printAuditReport,
+} from "./rulebook-linter.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 
@@ -43,6 +51,7 @@ const BOOLEAN_FLAGS = new Set([
   "offline",
   "with-short",
   "private",
+  "skip-audit",
 ]);
 
 function parseArgs(argv) {
@@ -303,6 +312,49 @@ function cmdNew(slug, flags) {
     process.exit(1);
   }
 
+  // Inherit classification from parent long-form episode if scaffolding a paired Short
+  let parentProject = null;
+  if (flags.parent) {
+    const parentPath = path.join(ROOT, "projects", String(flags.parent), "project.json");
+    if (fs.existsSync(parentPath)) {
+      try {
+        parentProject = JSON.parse(fs.readFileSync(parentPath, "utf8"));
+      } catch {}
+    }
+  }
+
+  const episodeFormat = flags["episode-format"]
+    ? String(flags["episode-format"])
+    : parentProject?.episodeFormat || (channelId === "private-channel" ? "exam-masterclass" : undefined);
+  const depthTier = flags.tier
+    ? String(flags.tier)
+    : parentProject?.depthTier || undefined;
+  const currencyLock = flags.currency
+    ? String(flags.currency).toUpperCase()
+    : parentProject?.currencyLock || (channelId === "private-channel" ? "GBP" : "USD");
+
+  if (!flags.force && (!episodeFormat || !depthTier)) {
+    console.error(`\n✗ Pre-Flight Intake Required (see SHOW_BIBLE.md Section 1 & AGENTS.md):`);
+    console.error(`  Before scaffolding a new episode, confirm with the user via ask_question and pass:`);
+    console.error(`    --episode-format <${Object.keys(EPISODE_FORMATS).join("|")}>`);
+    console.error(`    --tier           <${Object.keys(DEPTH_TIERS).join("|")}>`);
+    console.error(`    --currency       <USD|GBP|EUR|MULTI>`);
+    console.error(`    --type           <standard|quick-explainer|flagship-deep-dive|short-viral|tiktok-rewards>\n`);
+    process.exit(1);
+  }
+  if (episodeFormat && !EPISODE_FORMATS[episodeFormat]) {
+    console.error(`Unknown --episode-format "${episodeFormat}". Valid: ${Object.keys(EPISODE_FORMATS).join(", ")}`);
+    process.exit(1);
+  }
+  if (depthTier && !DEPTH_TIERS[depthTier]) {
+    console.error(`Unknown --tier "${depthTier}". Valid: ${Object.keys(DEPTH_TIERS).join(", ")}`);
+    process.exit(1);
+  }
+  if (!CURRENCY_LOCKS.has(currencyLock)) {
+    console.error(`Unknown --currency "${currencyLock}". Valid: USD, GBP, EUR, MULTI`);
+    process.exit(1);
+  }
+
   const dir = path.join(ROOT, "projects", resolvedSlug);
   if (fs.existsSync(path.join(dir, "project.json")) && !flags.force) {
     console.error(`Project "${resolvedSlug}" already exists. Pass --force to overwrite.`);
@@ -343,6 +395,10 @@ function cmdNew(slug, flags) {
     .join(" ")
     .toUpperCase();
 
+  const mainPromise = flags.promise
+    ? String(flags.promise)
+    : parentProject?.promiseContract?.mainPromise || `TODO: State the central question "${title}" promises to answer`;
+
   const template = {
     slug: resolvedSlug,
     ...(channelId ? { channel: channelId } : {}),
@@ -352,6 +408,18 @@ function cmdNew(slug, flags) {
     resolution: channelCfg?.resolution || "1080p",
     visualStyle,
     ...(videoType ? { videoType } : {}),
+    ...(episodeFormat ? { episodeFormat } : {}),
+    ...(depthTier ? { depthTier } : {}),
+    currencyLock,
+    promiseContract:
+      format === "9:16"
+        ? { mainPromise }
+        : {
+            hookReceipt: "TODO: Real company, date & dollar/pound receipt in 0:00-0:12",
+            hookParadox: "TODO: Why the surface 1-sentence cliché fails in 0:12-0:25",
+            mainPromise,
+            verdictSummary: "TODO: Two-sided synthesis verdict proven in Act N-2",
+          },
     ...(flags.pillar ? { pillar: String(flags.pillar) } : {}),
     ...(flags.parent ? { parentSlug: String(flags.parent) } : {}),
     status: "draft",
@@ -1326,9 +1394,28 @@ async function cmdQaStills(slug, flags = {}) {
  */
 async function cmdPrep(slug, flags = {}) {
   if (!slug) {
-    console.error("Usage: npm run studio -- prep <slug> [--with-short] [--out /tmp/qa]");
+    console.error("Usage: npm run studio -- prep <slug> [--with-short] [--out /tmp/qa] [--skip-audit]");
     process.exit(1);
   }
+  const shortSlug = `${slug}-short`;
+  const hasShort = Boolean(flags["with-short"]) || fs.existsSync(getProjectPath(shortSlug));
+
+  if (!flags["skip-audit"]) {
+    console.log(`==> [0/3] Auditing episode against SHOW_BIBLE.md...`);
+    const auditRes = auditProjectAgainstShowBible(slug);
+    if (!auditRes.isLegacyExempt) {
+      printAuditReport(auditRes);
+      if (!auditRes.ok) process.exit(1);
+    }
+    if (hasShort && fs.existsSync(getProjectPath(shortSlug))) {
+      const shortAudit = auditProjectAgainstShowBible(shortSlug);
+      if (!shortAudit.isLegacyExempt) {
+        printAuditReport(shortAudit);
+        if (!shortAudit.ok) process.exit(1);
+      }
+    }
+  }
+
   console.log(`==> [1/3] Running TypeScript build check...`);
   const tscBin = path.join(ROOT, "node_modules", ".bin", "tsc");
   const check = spawnSync(tscBin, ["--noEmit"], { cwd: ROOT, stdio: "inherit" });
@@ -1343,8 +1430,6 @@ async function cmdPrep(slug, flags = {}) {
 
   console.log(`==> [2/3] Building single shared Remotion bundle for thumbnails + QA stills...`);
   const tempBundle = buildTempBundle(remotionBin, env);
-  const shortSlug = `${slug}-short`;
-  const hasShort = Boolean(flags["with-short"]) || fs.existsSync(getProjectPath(shortSlug));
 
   try {
     const project = JSON.parse(fs.readFileSync(getProjectPath(slug), "utf8"));
@@ -1421,6 +1506,9 @@ async function main() {
     case "new":
       cmdNew(slug, flags);
       break;
+    case "audit":
+      cmdAudit(slug, flags);
+      break;
     case "storyboard":
       cmdStoryboard(slug);
       break;
@@ -1456,11 +1544,27 @@ async function main() {
       break;
     case "render-ci": {
       if (!slug) {
-        console.error("Usage: npm run studio -- render-ci <slug> [--with-short] [--chunks auto] [--private] [--draft] [--no-thumbs] [--no-preview]");
+        console.error("Usage: npm run studio -- render-ci <slug> [--with-short] [--chunks auto] [--private] [--draft] [--no-thumbs] [--no-preview] [--skip-audit]");
         process.exit(1);
       }
       const shortSlug = `${slug}-short`;
       const includeShort = Boolean(flags["with-short"]) && fs.existsSync(getProjectPath(shortSlug));
+
+      if (!flags["skip-audit"]) {
+        const mainAudit = auditProjectAgainstShowBible(slug);
+        if (!mainAudit.isLegacyExempt && !mainAudit.ok) {
+          printAuditReport(mainAudit);
+          process.exit(1);
+        }
+        if (includeShort) {
+          const shortAudit = auditProjectAgainstShowBible(shortSlug);
+          if (!shortAudit.isLegacyExempt && !shortAudit.ok) {
+            printAuditReport(shortAudit);
+            process.exit(1);
+          }
+        }
+      }
+
       const usePrivate = Boolean(flags.private) || isPrivateProject(slug);
       const draft = flags.draft ? "true" : "false";
       const renderThumbs = flags["no-thumbs"] ? "false" : "true";
@@ -1596,8 +1700,9 @@ Commands:
   vault-download <slug> [--out <dir>]              Download latest Master MP4 + Preview + A/B/C Thumbnails for a video
   vault-status <slug> <status> [--youtube url]     Update status (idea|draft|rendered|scheduled|published), pillar, or variety
   assets                                           List shared & per-channel visual asset banks + documentary modes
-  new <slug> [--channel <id>] [--type <variety>] [--pillar "..."] [--style visual-first|deep-dive]  Scaffold project
-  prep <slug> [--with-short] [--out /tmp/qa]       Single-bundle tsc + A/B/C thumbnails + fast JPEG QA stills + chapters
+  new <slug> --episode-format <...> --tier <...>   Scaffold project (requires Pre-Flight Intake classification!)
+  audit <slug> [--with-short]                      Validate episode against SHOW_BIBLE.md (promise tree, photos, endings)
+  prep <slug> [--with-short] [--out /tmp/qa]       Run audit + tsc + single-bundle A/B/C thumbs + QA stills + chapters
   audio-assets                                     Generate royalty-free editorial SFX & ambient music beds
   storyboard <slug>                                Preview timing, mid-roll eligibility & export YouTube chapters
   fetch <slug> --query "..." [--type ...]          Download free stock images/video (Openverse/Wikimedia/Pexels/Pixabay)
