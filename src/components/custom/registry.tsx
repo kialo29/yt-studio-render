@@ -293,19 +293,6 @@ import {
   ShortCcr4Loop,
 } from "./CreditCardRewardsShortScenes";
 import {
-import {
-import {
-  Grp0Paradigm,
-  Grp1Materiality,
-  Grp2Scoping,
-  Grp3ComponentAuditors,
-  Grp4FrControlGoodwill,
-import {
-  Grp5FrIntragroupFx,
-  Grp6GoodwillImpairment,
-  Grp7GroupReport,
-  Grp8ExamChecklist,
-import {
   Neg0Hook,
   Neg1ScissorsCurves,
   Neg284MonthIllusion,
@@ -625,15 +612,6 @@ export const CUSTOM_SCENES: Record<
   "short-ccr-4-loop": ShortCcr4Loop,
 
 
-  "grp-0-paradigm": Grp0Paradigm,
-  "grp-1-materiality": Grp1Materiality,
-  "grp-2-scoping": Grp2Scoping,
-  "grp-3-component-auditors": Grp3ComponentAuditors,
-  "grp-4-fr-control-goodwill": Grp4FrControlGoodwill,
-  "grp-5-fr-intragroup-fx": Grp5FrIntragroupFx,
-  "grp-6-goodwill-impairment": Grp6GoodwillImpairment,
-  "grp-7-group-report": Grp7GroupReport,
-  "grp-8-exam-checklist": Grp8ExamChecklist,
 
   // MARGINAL V2.1 Public Ep. 03 (16:9 + 9:16) — Trapped Underwater: Negative Equity
   "neg-0-hook": Neg0Hook,

@@ -1277,7 +1277,8 @@ async function cmdQaStills(slug, flags = {}) {
 
   const usePng = Boolean(flags.png);
   const ext = usePng ? "png" : "jpg";
-  const workers = Math.max(1, Math.min(Number(flags.concurrency) || 6, jobs.length));
+  const defaultWorkers = Math.min(4, os.cpus().length + 1);
+  const workers = Math.max(1, Math.min(Number(flags.concurrency) || defaultWorkers, jobs.length));
   console.log(`Rendering ${jobs.length} QA stills in parallel (${workers} workers, ${ext.toUpperCase()}) → ${outDir} ...`);
 
   let nextIdx = 0;
