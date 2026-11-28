@@ -1,0 +1,25 @@
+{
+  "name": "yt-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free, code-driven YouTube faceless explainer video studio powered by Remotion & FFmpeg",
+  "scripts": {
+    "studio": "node scripts/studio.mjs",
+    "dev": "remotion studio src/index.ts",
+    "build:check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.280",
+    "@remotion/media-utils": "^4.0.280",
+    "@remotion/transitions": "^4.0.280",
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.280",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "typescript": "^5.7.2"
+  }
+}

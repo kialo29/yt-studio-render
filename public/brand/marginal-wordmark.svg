@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420">
+  <rect width="1600" height="420" fill="#F7F3EA"/>
+  <!-- Left Stamp Monogram -->
+  <rect x="72" y="80" width="260" height="260" rx="28" fill="#0F3D2E"/>
+  <text x="184" y="266" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="168" font-weight="700" fill="#F7F3EA">M</text>
+  <rect x="272" y="242" width="24" height="24" rx="4" fill="#D97706"/>
+
+  <!-- Editorial Wordmark -->
+  <text x="388" y="226"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="146" font-weight="700" fill="#141414" letter-spacing="10">MARGINAL</text>
+  <!-- Brass period after wordmark -->
+  <rect x="1306" y="198" width="28" height="28" rx="5" fill="#D97706"/>
+  <!-- Tagline -->
+  <text x="394" y="294"
+        font-family="'Inter', 'Segoe UI', system-ui, sans-serif"
+        font-size="34" font-weight="700" fill="#52525B" letter-spacing="7">ECONOMICS  •  INCENTIVES  •  HIDDEN MATH</text>
+</svg>

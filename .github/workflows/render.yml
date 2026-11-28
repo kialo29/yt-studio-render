@@ -1,0 +1,315 @@
+name: Render Video (Parallel Cloud Pipeline)
+
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Project slug under projects/<slug>/project.json (e.g. economics/nationwide-99-mortgage)"
+        required: true
+        type: string
+      chunks:
+        description: "Parallel runners ('auto' = 16 on public repo / 8 on private repo, or explicit 1-20)"
+        required: false
+        default: "auto"
+        type: string
+      draft:
+        description: "Fast 540p draft preview instead of 1080p HD"
+        required: false
+        default: false
+        type: boolean
+      render_thumbnails:
+        description: "Also render 3 A/B/C YouTube thumbnails (1280x720) inside the plan job"
+        required: false
+        default: true
+        type: boolean
+      render_preview:
+        description: "Also build a <18 MB 720p inline preview MP4 in CI"
+        required: false
+        default: true
+        type: boolean
+      publish_release:
+        description: "Attach final mastered MP4 + preview + thumbnails to a GitHub Release for 1-click download"
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  plan:
+    name: Plan Chunks, Cache Deps & Build Bundle
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.calc.outputs.matrix }}
+      total_frames: ${{ steps.calc.outputs.total_frames }}
+      chunk_count: ${{ steps.calc.outputs.chunk_count }}
+      safe_slug: ${{ steps.calc.outputs.safe_slug }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - id: calc
+        name: Compute exact frame ranges & adaptive chunk count
+        run: |
+          node -e '
+            const fs = require("fs");
+            const slug = process.env.SLUG;
+            const safeSlug = slug.replace(/[\\/]+/g, "-");
+            const rawChunks = (process.env.CHUNKS || "auto").trim().toLowerCase();
+            const isPrivate = process.env.IS_PRIVATE === "true";
+            const defaultChunks = isPrivate ? 8 : 16;
+            const requested = rawChunks === "auto"
+              ? defaultChunks
+              : Math.max(1, Math.min(20, parseInt(rawChunks, 10) || defaultChunks));
+            const p = JSON.parse(fs.readFileSync(`projects/${slug}/project.json`, "utf8"));
+            const fps = p.fps || 30;
+            const t = p.transitionFrames ?? 14;
+            let total = 0;
+            p.scenes.forEach((s, i) => {
+              let sec;
+              if (s.durationSec && s.durationSec > 0) {
+                sec = s.durationSec + (s.postHoldSec ?? 0);
+              } else {
+                const words = s.narration ? s.narration.trim().split(/\s+/).filter(Boolean).length : 0;
+                sec = words > 0 ? Math.max(3.5, Math.min(18, Math.round((words / 2.6 + 1.0) * 10) / 10)) : 5.5;
+              }
+              const f = Math.max(fps * 2, Math.round(sec * fps));
+              total += f;
+              if (i > 0 && s.transition !== "none") total -= Math.min(t, Math.floor(f / 3));
+            });
+            total = Math.max(fps, total);
+            const count = Math.min(requested, Math.max(1, Math.ceil(total / 120)));
+            const per = Math.ceil(total / count);
+            const chunks = [];
+            for (let i = 0; i < count; i++) {
+              const start = i * per;
+              const end = Math.min(total - 1, (i + 1) * per - 1);
+              if (start <= end) {
+                chunks.push({ idx: String(i + 1).padStart(2, "0"), start, end });
+              }
+            }
+            const out = process.env.GITHUB_OUTPUT;
+            fs.appendFileSync(out, `total_frames=${total}\n`);
+            fs.appendFileSync(out, `chunk_count=${chunks.length}\n`);
+            fs.appendFileSync(out, `safe_slug=${safeSlug}\n`);
+            fs.appendFileSync(out, `matrix=${JSON.stringify({ include: chunks })}\n`);
+            console.log(`Planned ${chunks.length} parallel chunks for ${slug} (${total} frames total, private=${isPrivate}):`, chunks);
+          '
+        env:
+          SLUG: ${{ inputs.slug }}
+          CHUNKS: ${{ inputs.chunks }}
+          IS_PRIVATE: ${{ github.event.repository.private }}
+      - name: Cache node_modules + Remotion Headless Browser
+        id: deps-cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            node_modules
+            ~/.cache/remotion
+          key: yt-studio-deps-browser-v1-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+      - name: Install dependencies & warm Chrome Headless Shell (on cache miss)
+        if: steps.deps-cache.outputs.cache-hit != 'true'
+        run: |
+          npm ci --prefer-offline --no-audit --no-fund
+          npx remotion browser ensure
+      - name: Build lightweight shared Remotion bundle (once for all runners)
+        run: |
+          mkdir -p /tmp/empty-pub /tmp/remotion-bundle
+          npx remotion bundle src/index.ts --public-dir /tmp/empty-pub --out-dir /tmp/remotion-bundle --log=error
+          du -sh /tmp/remotion-bundle
+      - name: Upload shared Remotion bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: remotion-bundle
+          path: /tmp/remotion-bundle
+          retention-days: 1
+      - name: Render A/B/C Thumbnails inside warm plan job (saves a full VM spin-up)
+        if: ${{ inputs.render_thumbnails }}
+        run: |
+          command -v ffmpeg >/dev/null 2>&1 || (sudo apt-get update -qq -o Dir::Etc::sourceparts="-" -o APT::Get::List-Cleanup="0" -o Acquire::http::Timeout=15 && sudo apt-get install -y -qq --no-install-recommends ffmpeg)
+          npm run studio -- thumbnails "${{ inputs.slug }}" --bundle /tmp/remotion-bundle
+      - name: Upload thumbnail artifacts
+        if: ${{ inputs.render_thumbnails }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: rendered-thumbnails
+          path: |
+            output/${{ steps.calc.outputs.safe_slug }}-thumb-*.png
+            output/${{ steps.calc.outputs.safe_slug }}-thumbs-compare.png
+          retention-days: 1
+
+  render-chunk:
+    name: Render Chunk ${{ matrix.idx }} (${{ matrix.start }}-${{ matrix.end }})
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: true
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Restore cached node_modules + Remotion Headless Browser
+        id: deps-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            node_modules
+            ~/.cache/remotion
+          key: yt-studio-deps-browser-v1-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+      - name: Fallback npm ci (only if cache missed)
+        if: steps.deps-cache.outputs.cache-hit != 'true'
+        run: npm ci --prefer-offline --no-audit --no-fund
+      - name: Download shared Remotion bundle
+        uses: actions/download-artifact@v4
+        with:
+          name: remotion-bundle
+          path: /tmp/remotion-bundle
+      - name: Render chunk ${{ matrix.idx }}
+        run: |
+          DRAFT_FLAG=""
+          if [ "${{ inputs.draft }}" = "true" ]; then
+            DRAFT_FLAG="--draft"
+          fi
+          for attempt in 1 2; do
+            if npm run studio -- render "${{ inputs.slug }}" \
+              --bundle /tmp/remotion-bundle \
+              --frames "${{ matrix.start }}-${{ matrix.end }}" \
+              --out "output/chunk-${{ matrix.idx }}.mp4" \
+              $DRAFT_FLAG; then
+              exit 0
+            fi
+            echo "Chunk ${{ matrix.idx }} attempt $attempt failed; retrying..."
+            sleep 4
+          done
+          exit 1
+      - name: Upload chunk artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.idx }}
+          path: output/chunk-${{ matrix.idx }}.mp4
+          retention-days: 1
+
+  assemble:
+    name: Stitch (-c:v copy), Master (-14 LUFS), Preview & Publish
+    needs: [plan, render-chunk]
+    if: ${{ always() && needs.plan.result == 'success' && needs.render-chunk.result == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Ensure ffmpeg is available
+        run: command -v ffmpeg >/dev/null 2>&1 || (sudo apt-get update -qq -o Dir::Etc::sourceparts="-" -o APT::Get::List-Cleanup="0" -o Acquire::http::Timeout=15 && sudo apt-get install -y -qq --no-install-recommends ffmpeg)
+      - name: Download all rendered chunks
+        uses: actions/download-artifact@v4
+        with:
+          path: output/chunks-in
+          pattern: chunk-*
+          merge-multiple: true
+      - name: Download rendered thumbnails (if enabled)
+        if: ${{ inputs.render_thumbnails }}
+        uses: actions/download-artifact@v4
+        with:
+          name: rendered-thumbnails
+          path: output
+      - name: Single-pass lossless MP4 concat stitch + -14 LUFS master, then parallel sheet & 720p preview
+        run: |
+          set -euo pipefail
+          SAFE="${{ needs.plan.outputs.safe_slug }}"
+          PARTS=$(ls -1 output/chunks-in/chunk-*.mp4 | sort)
+          echo "Stitching parts (MP4 concat demuxer + -14 LUFS audio master):"
+          echo "$PARTS"
+          COUNT=$(echo "$PARTS" | wc -l)
+          mkdir -p output
+          if [ "$COUNT" -eq 1 ]; then
+            cp $PARTS "output/${SAFE}.mp4"
+            node scripts/studio.mjs master "${{ inputs.slug }}"
+          else
+            node scripts/studio.mjs stitch "${{ inputs.slug }}" --master $PARTS
+          fi
+
+          ffmpeg -v error -i "output/${SAFE}-master.mp4" -f null - &
+          PID_VERIFY=$!
+
+          node scripts/studio.mjs sheet "${{ inputs.slug }}" --in "output/${SAFE}-master.mp4" &
+          PID_SHEET=$!
+
+          if [ "${{ inputs.render_preview }}" = "true" ]; then
+            node scripts/studio.mjs preview "${{ inputs.slug }}" --in "output/${SAFE}-master.mp4" &
+            PID_PREVIEW=$!
+          fi
+
+          wait "$PID_VERIFY"
+          echo "✓ Master 1080p decode check passed (0 errors)"
+          wait "$PID_SHEET"
+          if [ "${{ inputs.render_preview }}" = "true" ]; then
+            wait "$PID_PREVIEW"
+          fi
+      - name: Upload final workflow artifacts (only when release publishing is disabled)
+        if: ${{ !inputs.publish_release }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ needs.plan.outputs.safe_slug }}-deliverables
+          path: |
+            output/${{ needs.plan.outputs.safe_slug }}-master.mp4
+            output/${{ needs.plan.outputs.safe_slug }}-preview-720p.mp4
+            output/${{ needs.plan.outputs.safe_slug }}-sheet.png
+            output/${{ needs.plan.outputs.safe_slug }}-thumb-*.png
+            output/${{ needs.plan.outputs.safe_slug }}-thumbs-compare.png
+          retention-days: 1
+      - name: Publish GitHub Release with 1-click downloads
+        if: ${{ inputs.publish_release }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          SAFE="${{ needs.plan.outputs.safe_slug }}"
+          TAG="render-${SAFE}-r${{ github.run_number }}"
+          FILES="output/${SAFE}-master.mp4 output/${SAFE}-sheet.png"
+          for f in "output/${SAFE}-preview-720p.mp4" output/${SAFE}-thumb-*.png "output/${SAFE}-thumbs-compare.png"; do
+            if [ -f "$f" ]; then FILES="$FILES $f"; fi
+          done
+          gh release create "$TAG" \
+            --title "Render: ${{ inputs.slug }} (Run #${{ github.run_number }})" \
+            --notes "Rendered in parallel across ${{ needs.plan.outputs.chunk_count }} GitHub Actions runners (${{ needs.plan.outputs.total_frames }} frames), stitched losslessly (MP4 concat demuxer), mastered to YouTube -14 LUFS (48 kHz AAC), decode-verified (0 errors), with ready-to-stream 720p preview & A/B/C thumbnails." \
+            $FILES
+      - name: Purge temporary chunk & bundle workflow artifacts (keeps Actions storage at 0 MB)
+        if: ${{ inputs.publish_release }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          IDS=$(gh api "/repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts?per_page=100" --jq '.artifacts[].id' || true)
+          for id in $IDS; do
+            gh api -X DELETE "/repos/${{ github.repository }}/actions/artifacts/$id" >/dev/null 2>&1 || true
+          done
+          echo "✓ Purged temporary run artifacts (Release assets remain permanently stored for free)"
+      - name: Auto-sync Video Vault (vault/) when running inside master vault repository
+        if: ${{ inputs.publish_release && hashFiles('vault/README.md') != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          SAFE="${{ needs.plan.outputs.safe_slug }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git checkout -B main origin/main
+            node scripts/studio.mjs vault --only-previews "${{ inputs.slug }}" --local-output output
+            git add vault/
+            if git diff --cached --quiet; then
+              echo "Vault already up to date."
+              exit 0
+            fi
+            git commit -m "chore(vault): auto-sync ${SAFE} release r${{ github.run_number }} [skip ci]"
+            if git push origin main; then
+              echo "✓ Synced vault/ on main"
+              exit 0
+            fi
+            sleep 3
+          done

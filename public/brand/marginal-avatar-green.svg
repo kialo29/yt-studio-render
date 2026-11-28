@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Deep British Forest Green archival background -->
+  <rect width="1024" height="1024" fill="#0F3D2E"/>
+  <!-- Subtle inset editorial frame (safe inside circular YouTube/TikTok crops) -->
+  <circle cx="512" cy="512" r="446" fill="none" stroke="#F7F3EA" stroke-opacity="0.16" stroke-width="6"/>
+  <!-- Top micro margin rule -->
+  <rect x="432" y="218" width="160" height="8" rx="4" fill="#D97706"/>
+  <!-- Bold editorial serif M -->
+  <text x="466" y="675" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="490" font-weight="700" fill="#F7F3EA" letter-spacing="-18">M</text>
+  <!-- Iconic brass editorial period (the "margin" mark) -->
+  <rect x="724" y="610" width="64" height="64" rx="9" fill="#D97706"/>
+  <!-- Bottom subtle baseline bar -->
+  <rect x="332" y="758" width="360" height="6" rx="3" fill="#F7F3EA" fill-opacity="0.28"/>
+</svg>
